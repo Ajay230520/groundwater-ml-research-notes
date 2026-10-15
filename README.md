@@ -12,6 +12,11 @@ A structured learning and research workspace for an M.E. Software Engineering pr
 
 The proposal title is **Spatio-Temporal Groundwater Level Forecasting Using Wavelet-Enhanced Gradient Boosting and Explainable Artificial Intelligence (XAI)**. A more descriptive title under consideration is **Hydrogeologically Informed Spatiotemporal Groundwater-Level Forecasting Using Causal Wavelet Features, Gradient Boosting and Explainable AI**. The latter remains provisional until data feasibility and the research gap are verified.
 
+## Supervisor progress package
+
+- [Research progress report (15 October 2026)](docs/research-progress-report-2026-10-15.md)
+- [Annotated research-paper reading notes](literature/annotated-reading-notes.md)
+
 ## Start here
 
 - docs/research-overview.md — scope and decisions
