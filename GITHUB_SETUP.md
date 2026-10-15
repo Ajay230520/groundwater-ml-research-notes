@@ -1,32 +1,25 @@
-# Publish this folder as a new GitHub repository
+# GitHub Repository Status
 
-The connected GitHub tool available in the current session does not expose repository creation. The files are prepared locally.
+Repository: https://github.com/Ajay230520/groundwater-ml-research-notes
 
-## Option A: Create repository in the browser
+The starter documentation has been published to the `main` branch through GitHub. This file is retained as a short setup/status note; the original upload instructions are no longer needed.
 
-1. Open https://github.com/new
-2. Repository name: `groundwater-ml-research-notes`
-3. Description: `Structured learning notes, research planning, data inventory and experiment protocol for groundwater-level forecasting with ML and XAI.`
-4. Choose **Public** if you want open research notes, or **Private** if you prefer to keep drafts private.
-5. Do not initialize with a README or licence, because this folder already includes a README.
-6. Create the repository.
-7. From this folder, run:
+## Current status
+
+- Documentation structure is committed.
+- The repository is private at the time it was checked.
+- The literature matrix contains candidate leads only. Verify paper metadata, DOI and full text before citing.
+- No real groundwater dataset is included, and no model has been trained or evaluated on verified real observations.
+
+## Local clone
 
 ```bash
-git init
-git add .
-git commit -m "Add structured groundwater ML research notes"
-git branch -M main
-git remote add origin https://github.com/Ajay230520/groundwater-ml-research-notes.git
-git push -u origin main
+git clone https://github.com/Ajay230520/groundwater-ml-research-notes.git
+cd groundwater-ml-research-notes
 ```
 
-If you already initialized a Git repository in this folder, skip `git init`.
+To make the repository public, open the repository's **Settings → General → Danger Zone → Change repository visibility** and follow GitHub's confirmation steps. Do this only if you intend to share the notes publicly.
 
-## Option B: Upload files in the browser
+## Safety before future commits
 
-Create the repository at https://github.com/new, then use **Add file → Upload files** to upload the files in this folder.
-
-## Before publishing
-
-Review whether you want your student/project details in a public repository. No raw groundwater data, credentials, tokens, or restricted datasets are included in this starter pack.
+Never commit API keys, passwords, private tokens, restricted datasets, or personal information that should not be public. Keep raw data out of version control unless its licence and terms explicitly permit redistribution.
