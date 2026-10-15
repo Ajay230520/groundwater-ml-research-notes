@@ -1,31 +1,34 @@
 # Data Inventory and Feasibility Checklist
 
-**Status:** Pending; no dataset is verified in this repository.
+**Updated:** 15 October 2026  
+**Status:** Candidate sources located; data files have not yet been downloaded and inspected for this project.
 
-## Record for each candidate
+## Candidate official groundwater sources
 
-Dataset/source title and official URL; provider; access date; licence/terms; geographic coverage and coordinates; frequency and date range; number of wells/stations; variable, units and datum; missingness/duplicates; observed vs estimated status; spatial resolution; file format/retrieval steps; version/hash; decision to use, use for sensitivity only, or reject.
-
-## Candidate source categories
-
-| Data | Candidate | Status and caution |
+| Source | What the official page indicates | Next verification needed |
 |---|---|---|
-| Groundwater observations | CGWB and India-WRIS portals | Verify well count, frequency, units, access and licence |
-| National monthly dataset | Solanki et al. (2026), DOI 10.1038/s41597-026-08089-z; Zenodo record 19806950 | Verify files, Gujarat coverage and licence; monthly values may be reconstructed from quarterly data |
-| Rainfall | IMD gridded data or other open products | Align spatially and temporally |
-| Temperature / evapotranspiration | Verified public meteorological or satellite products | Record units, resolution and period |
-| Terrain | Public DEM products such as SRTM, subject to terms | Include only if useful |
-| Geology/aquifer | Official maps or expert-validated data | Consult domain expert |
-| Land cover | Suitable public remote-sensing products | Optional; include only if resolution and period align |
+| [CGWB Ground Water Level Monitoring](https://www.cgwb.gov.in/ground-water-level-monitoring) | Monitoring-well data, state yearbooks and compiled quarterly measurements; describes depth below ground level | Obtain actual Gujarat/Vadodara files, confirm years, well identifiers, units, licence and missingness |
+| [CGWB data access page](https://cgwb.gov.in/old_website/GW-data-access.html) | Links to India-WRIS and historical data extracts | Check whether direct downloads still work and record retrieval date |
+| [National Water Data Portal — manual quarterly GWL](https://nwdp.nwic.gov.in/dataset/gwl-manual-quarterly-central-ground-water-board-department) | Catalogue lists Gujarat-related quarterly groundwater resources, including historic and newer period entries | Download actual relevant resource, inspect dates, schema, units, station count and provenance |
+| [Solanki et al. (2026) monthly India dataset](https://doi.org/10.1038/s41597-026-08089-z), [Zenodo record](https://zenodo.org/records/19806950) | Monthly dataset for 1996–2021 based on quarterly observations from 4,514 wells; missing values imputed and quarterly data disaggregated | Check state/district coverage, exact files, licence, observed vs estimated fields, and whether the dataset is suitable for primary or sensitivity use |
 
-## Feasibility gates
+## Important frequency decision
 
-1. Can observations be accessed legally and freely?
-2. Are there enough observations per well for the forecast horizon?
-3. Are there enough wells for a held-out-well test?
-4. Are units, datums and frequency consistent?
-5. Are predictors available for matching periods and locations?
-6. How much missingness exists, and can it be handled without leakage?
-7. Can directly observed values be separated from reconstructed estimates?
+Do not assume that monthly values reconstructed from quarterly observations are equivalent to monthly field measurements. If the main data are quarterly, the honest primary task may be forecasting the next quarterly observation. Monthly reconstructed data could be used for exploratory/sensitivity analysis only if their construction is clearly documented.
 
-Prefer genuine observed groundwater measurements for the primary test set. If reconstructed data are used, label them and perform sensitivity analysis where feasible.
+## Data audit template
+
+For every candidate file, record:
+- Exact title, URL, provider and access date.
+- Licence/terms of use and redistribution conditions.
+- File name, file format, version/checksum and download method.
+- State, district, coordinates and number of unique wells.
+- Start/end dates and actual observation frequency.
+- Target variable definition, units and datum (depth below ground level vs elevation).
+- Missing values, duplicate records, impossible values and gaps by well.
+- Whether records are observed, imputed, interpolated or temporally disaggregated.
+- Decision: primary candidate, sensitivity-only, or rejected, with reason.
+
+## Feasibility gate
+
+No model training should begin until at least one dataset has been obtained and its contents, provenance, units, coverage and temporal structure have been verified.
