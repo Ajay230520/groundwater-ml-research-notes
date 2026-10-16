@@ -25,6 +25,7 @@ The proposal title is **Spatio-Temporal Groundwater Level Forecasting Using Wave
 - learning/notes/correlation-covariance.md — latest statistics lesson
 - research/data-inventory.md — dataset feasibility checklist
 - research/experiment-protocol.md — proposed evaluation design
+- research/evidence-synthesis.md — cross-paper findings and implications
 - literature/literature-matrix.csv — candidate literature leads
 
 ## Research integrity
