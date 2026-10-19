@@ -1,0 +1,4 @@
+# Literature Additions — 19 October 2026
+
+- Gupta & Peterson (2026), EGUsphere preprint, DOI 10.5194/egusphere-2026-3346. Full text checked; under discussion, not confirmed peer-reviewed. North Gujarat; 92 wells selected from 493; quarterly records; HydroSight; later-period evaluation. See the dedicated paper note for reviewer caveats.
+- Ram et al. (2026), CINE 2026, DOI 10.1109/CINE68769.2026.11502929. Publisher abstract checked; full text not accessible. Seasonal groundwater prediction across Gujarat, Haryana and Rajasthan; reported regional ExtraTrees R2 0.97/0.98. Sample size and split design are not stated in the abstract.
