@@ -1,0 +1,3 @@
+# Cross-Paper Synthesis — 19 October 2026
+
+Two regional studies newly discovered in this run reinforce that hydroclimatic predictors and tree-based ML are established approaches. Wavelet + ML + SHAP alone is not sufficient novelty. Keep a chronological test, training-only preprocessing, provenance checks for observed versus reconstructed values, and per-well/season evaluation. Predictive skill and SHAP/correlation do not prove physical causality. The immediate priority remains auditing one official Gujarat/Vadodara dataset; no project model has been trained on verified data.
