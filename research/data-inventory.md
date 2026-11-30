@@ -43,3 +43,16 @@ No model training should begin until at least one dataset has been obtained and 
 - Feasibility requirements: verified well coordinates, stable IDs, observation dates, an Earth Engine point sampling workflow, and a temporal join using the prior fully completed calendar year's embedding.
 - Do not join same-year annual embeddings to within-year target observations: annual composites can include satellite observations acquired after the groundwater measurement.
 - Status: documentation checked; no AEF pixels extracted and no model experiment run. This is an optional feature candidate, not yet a validated data source for the project.
+
+
+## Uploaded data audit (30 November 2026)
+
+See [full audit](dataset-audit-2026-11-30.md). Three CGWB Gujarat files and one India monthly ZIP were inspected.
+
+- 1991–2020-labelled CSV: 75,201 rows; actual dates 1996-01-05 to 2020-11-30; 1,617 station names; 440 duplicate rows under station-name + timestamp key; all RL_MSL values empty.
+- 2021–2025-labelled CSV: 6,704 rows; actual dates 2021-01-10 to 2023-08-30; 1,069 station names; 37 target values missing; 35 duplicate rows; all RL_MSL values empty.
+- 2026–2030-labelled CSV: zero observations (header only).
+- Vadodara across populated files: 4,470 rows, 79 station names, 70 distinct coordinate pairs; 1996-01-05 to 2023-05-30.
+- Monthly ZIP: 4,514 monthly well files, each 311 months from 1996–2021; mean `is_gapfilled` fraction ~70.9%, as described in the ZIP README's gap-filling and Chow–Lin disaggregation workflow.
+
+**Data decision:** raw quarterly CGWB observations are the primary target candidate; the reconstructed monthly series is not direct monthly observation data. Duplicate/conflicting station-date groups and station identity must be resolved before modelling. No model has been trained.
