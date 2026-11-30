@@ -115,3 +115,12 @@ The main temporal risk is post-outcome leakage: an annual composite for year Y c
 **Status:** official documentation reviewed; no well dataset audit, Earth Engine extraction, model training or empirical evaluation has been performed. AlphaEarth remains an optional hypothesis to test after groundwater data feasibility.
 
 Sources: https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL ; https://developers.google.com/earth-engine/guides/aef_on_gcs_readme ; https://arxiv.org/abs/2507.22291
+
+
+## 10. Uploaded dataset evidence (30 November 2026)
+
+The uploaded Gujarat CGWB files provide a stronger path to a real-data study than the previous catalogue-only reconnaissance. The populated quarterly files contain 81,905 rows in total, with actual date coverage 1996-01-05 to 2023-08-30. The nominal 2026–2030 CSV is empty. The Vadodara district subset has 4,470 rows across 79 station names and 70 distinct coordinate pairs, ending 2023-05-30. This makes Vadodara a plausible candidate, but not yet a confirmed modelling cohort: station identity, duplicate/conflicting station-date rows, and per-well temporal continuity require QC.
+
+The India monthly ZIP includes 4,514 monthly well files from 1996–2021. Its README explicitly documents gap-filling and Chow–Lin temporal disaggregation from quarterly CGWB observations. Each file has 311 months; the average fraction marked gap-filled is about 70.9%. Therefore this is a derived monthly product and must not be described as 311 months of direct monthly field measurements. A verified crosswalk to the separate Gujarat CGWB station names has not been established.
+
+**Decision:** use the raw quarterly Gujarat CGWB records as the primary target candidate, after duplicate and station identity resolution. Consider the monthly product only as a supplementary sensitivity dataset with explicit reconstructed-data labelling. Do not claim 1991–2025 coverage from the filenames: actual uploaded observations are 1996–2023. Full audit: [dataset-audit-2026-11-30.md](dataset-audit-2026-11-30.md).
