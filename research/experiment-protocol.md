@@ -39,3 +39,20 @@ SHAP explains model predictions, not physical causality. Check correlated featur
 ## Stop conditions
 
 Do not add advanced architectures, full MODFLOW or a dashboard until data access, units/frequency, a working naive baseline and leakage checks are established.
+
+
+## Optional extension: AlphaEarth annual embeddings (added 30 November 2026)
+
+Treat AlphaEarth as a separate optional spatial feature ablation, not a replacement for observed groundwater or hydro-climatic predictors.
+
+- Earth Engine collection: `GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL`; 64 learned dimensions per 10 m pixel (`A00`–`A63`). The dimensions form a joint latent vector and are not individually interpretable physical measurements.
+- For a target observation in calendar year Y, use the most recent fully completed annual embedding, normally Y−1. Do not use year Y's annual composite for an observation earlier in Y because it may contain post-observation satellite data.
+- Compare E3 (baseline plus verified hydrogeological/spatial attributes) with E4 (E3 plus all 64 AEF dimensions) on the same wells, rows, target horizon and chronological split. Report sample-coverage differences if rows are lost during extraction.
+- Keep the initial extraction simple: sample the 64 bands at verified well coordinates; preserve well ID, embedding year, CRS and retrieval metadata. Buffer aggregation is a later sensitivity experiment, not the default.
+- Report MAE/RMSE and per-well/season errors where feasible. If the well count is small, use feature reduction/regularization only within training folds and avoid overfitting.
+- AEF is not groundwater depth, pumping, recharge or soil moisture measurement. SHAP on an embedding dimension is not a physical causal explanation.
+- Check current collection years and Earth Engine access at run time. GCS documentation reports provider-pays; do not assume direct GCS access is zero-cost.
+
+**Execution status:** documentation/design only. No AEF pixels have been sampled and no model has been trained or evaluated.
+
+Official documentation: https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL ; https://developers.google.com/earth-engine/guides/aef_on_gcs_readme
