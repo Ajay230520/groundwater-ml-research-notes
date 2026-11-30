@@ -104,3 +104,14 @@ Priority candidates: official CGWB/NWDP Gujarat quarterly resources; the 2026 In
 ## Source quality note
 
 Paper summaries should be upgraded from publisher abstracts to full-text review before final thesis citation. The latest scan did not establish that the actual PDFs had been downloaded and uploaded. Only upload full text where access and redistribution are permitted and the tooling supports binary files.
+
+
+## 9. AlphaEarth Foundations as an optional spatial feature group (30 November 2026)
+
+Google's annual Satellite Embedding collection provides 10 m pixels represented by 64 learned dimensions. These dimensions summarize multi-source Earth-observation context and are not individually interpretable physical measurements. This may offer spatial context around wells, but it is not a groundwater measurement and does not directly measure pumping or recharge. The Earth Engine catalogue and GCS documentation should both be checked at extraction time because their displayed year coverage differs; GCS documentation states 2017–2025 inclusive, while the catalogue summary describes 2017–2024. The GCS bucket is provider-pays as of July 2026, so Earth Engine is the first access route to investigate.
+
+The main temporal risk is post-outcome leakage: an annual composite for year Y can include satellite observations acquired after a groundwater observation earlier in Y. Use the previous fully completed annual embedding (normally Y−1) for a target in year Y. Compare the same baseline with and without all 64 dimensions on identical observations and chronological splits; report missing-pixel coverage changes. SHAP on latent dimensions is model attribution and cannot identify physical drivers by itself.
+
+**Status:** official documentation reviewed; no well dataset audit, Earth Engine extraction, model training or empirical evaluation has been performed. AlphaEarth remains an optional hypothesis to test after groundwater data feasibility.
+
+Sources: https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL ; https://developers.google.com/earth-engine/guides/aef_on_gcs_readme ; https://arxiv.org/abs/2507.22291
