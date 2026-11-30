@@ -86,3 +86,18 @@ Do not average embeddings over arbitrary buffers without a reasoned spatial scal
 ## 8. Research integrity
 
 This update does not claim AlphaEarth improves groundwater forecasts. Embeddings are predictive covariates, not direct physical measurements. SHAP is model attribution, not causal proof. Annual embeddings must not introduce post-observation information. No real-data model has been trained in this update.
+
+
+## 11. Dataset audit update — uploaded files inspected (30 November 2026)
+
+Four files were uploaded and structurally audited: three Gujarat CGWB quarterly CSVs and one India monthly groundwater ZIP. Full findings are in [Dataset Audit — Uploaded CGWB Gujarat and India Monthly Files](../research/dataset-audit-2026-11-30.md).
+
+Key results:
+- The nominal 1991–2020 CSV has 75,201 rows and 1,617 station names, but actual observations start 5 January 1996 and end 30 November 2020.
+- The nominal 2021–2025 CSV has 6,704 rows and 1,069 station names, but actual observations end 30 August 2023; 37 target values are missing.
+- The nominal 2026–2030 CSV is empty (header only).
+- Across the two populated files, Vadodara has 4,470 records, 79 station names and 70 unique coordinate pairs, with observations from January 1996 to May 2023.
+- Duplicate station-date records require resolution: 440 duplicate rows in the older file and 35 in the newer file; many groups contain conflicting target values.
+- The India monthly ZIP contains 4,514 well-level monthly files with 311 rows each (1996–2021). The README documents gap-filling and Chow–Lin disaggregation; the mean gap-filled fraction is about 70.9%. It is derived data, not direct monthly monitoring at every month.
+
+**Decision:** CGWB quarterly observations are the primary target candidate; Vadodara is promising but needs station identity, duplicate and continuity audits. The monthly ZIP is supplementary/sensitivity-only until a reliable station crosswalk and provenance checks are established. No model was trained.
