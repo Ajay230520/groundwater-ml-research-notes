@@ -32,3 +32,14 @@ For every candidate file, record:
 ## Feasibility gate
 
 No model training should begin until at least one dataset has been obtained and its contents, provenance, units, coverage and temporal structure have been verified.
+
+
+## Optional spatial covariate: AlphaEarth Foundations (checked 30 November 2026)
+
+- Official Earth Engine collection: https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL
+- 10 m annual satellite embedding; each pixel has 64 learned dimensions (A00–A63). These dimensions are joint latent features, not individually interpretable physical variables and not direct groundwater observations.
+- Google GCS documentation: https://developers.google.com/earth-engine/guides/aef_on_gcs_readme. It states CC BY 4.0 and required attribution (“The AlphaEarth Foundations Satellite Embedding dataset is produced by Google and Google DeepMind.”); the GCS bucket is provider-pays as of July 2026. Prefer Earth Engine and verify account access/quotas.
+- Year availability differs between the current catalogue summary and GCS documentation; inspect the actual Earth Engine collection years at extraction time.
+- Feasibility requirements: verified well coordinates, stable IDs, observation dates, an Earth Engine point sampling workflow, and a temporal join using the prior fully completed calendar year's embedding.
+- Do not join same-year annual embeddings to within-year target observations: annual composites can include satellite observations acquired after the groundwater measurement.
+- Status: documentation checked; no AEF pixels extracted and no model experiment run. This is an optional feature candidate, not yet a validated data source for the project.
