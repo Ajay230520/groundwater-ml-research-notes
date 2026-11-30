@@ -40,3 +40,11 @@ The proposal title is **Spatio-Temporal Groundwater Level Forecasting Using Wave
 ## Current status (2026-10-15)
 
 Learning has covered groundwater basics, descriptive statistics, probability, random variables/distributions, covariance, correlation and a basic pandas example. No verified project dataset is documented and no model has been trained or evaluated on verified real observations. Wavelets and SHAP remain future learning/implementation topics.
+
+
+## Latest research update (30 November 2026)
+
+- [Research progress report — AlphaEarth feasibility and experiment plan](docs/research-progress-report-2026-11-30.md)
+- [AlphaEarth groundwater feasibility note](literature/alphaearth-groundwater-feasibility-2026-11-30.md)
+
+AlphaEarth is an optional 64-dimensional annual satellite-embedding feature group. Its usefulness for groundwater forecasting is untested. No groundwater dataset has yet been audited and no model results are available.
