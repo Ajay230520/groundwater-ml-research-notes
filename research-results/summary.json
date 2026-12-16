@@ -1,0 +1,8 @@
+{
+ "may_readings":546,"locations":45,"first":1994,"last":2025,
+ "rows":222,"train":160,"test":62,"test_locations":18,
+ "best":"Ridge|A: Temporal","best_rmse_m":2.88767677792142,
+ "best_nse":0.8747199434464764,"persistence_rmse_m":3.634049549611598,
+ "cluster_bootstrap_ci_rmse_difference_m":[-1.3342510702351311,0.001517167037130289],
+ "wavelet_stage":"NOT RUN","location_identity":"coordinate proxies, not confirmed CGWB wells"
+}
