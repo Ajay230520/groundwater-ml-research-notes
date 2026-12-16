@@ -48,3 +48,12 @@ Learning has covered groundwater basics, descriptive statistics, probability, ra
 - [AlphaEarth groundwater feasibility note](literature/alphaearth-groundwater-feasibility-2026-11-30.md)
 
 AlphaEarth is an optional 64-dimensional annual satellite-embedding feature group. Its usefulness for groundwater forecasting is untested. No groundwater dataset has yet been audited and no model results are available.
+
+
+## AQUAVISTA interactive explainer
+
+The interactive Vadodara groundwater explainer is published as [index.html](./index.html). It includes location/year exploration, a well-depth illustration, model comparison, a guessing activity and a quiz.
+
+Pilot results and limitations: [AQUAVISTA_FINAL_SUBMISSION.md](./AQUAVISTA_FINAL_SUBMISSION.md). The model results CSV and run summary are in [research-results](./research-results/).
+
+**Research caveats:** coordinate locations are proxies rather than confirmed CGWB well identities; PDF extraction needs visual verification; the wavelet stage was not run; the reported pilot advantage over persistence is not established by the location-clustered bootstrap interval. This explainer is educational, not an operational groundwater decision tool.
