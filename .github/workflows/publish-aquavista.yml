@@ -1,0 +1,26 @@
+name: Publish AQUAVISTA dashboard
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".dashboard/AQUAVISTA_Dashboard_Deploy.zip.b64"
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract dashboard into repository root
+        run: |
+          base64 -d .dashboard/AQUAVISTA_Dashboard_Deploy.zip.b64 > /tmp/aquavista.zip
+          mkdir -p /tmp/aquavista
+          unzip -oq /tmp/aquavista.zip -d /tmp/aquavista
+          cp /tmp/aquavista/aquavista-dashboard/index.html ./index.html
+          cp /tmp/aquavista/aquavista-dashboard/groundwater-data.js ./groundwater-data.js
+          rm .dashboard/AQUAVISTA_Dashboard_Deploy.zip.b64
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html groundwater-data.js .dashboard/AQUAVISTA_Dashboard_Deploy.zip.b64
+          git commit -m "Publish AQUAVISTA prediction dashboard"
+          git push
