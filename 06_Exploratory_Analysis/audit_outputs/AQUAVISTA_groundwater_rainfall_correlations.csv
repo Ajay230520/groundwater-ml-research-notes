@@ -1,0 +1,9 @@
+sample,feature,n_rows,pearson_r,spearman_rho,interpretation
+all_merged_rows_conflicts_retained,rainfall_7d_prior_mm,433,-0.1806550065287359,-0.24768826921275003,Descriptive association only; not causal evidence.
+all_merged_rows_conflicts_retained,rainfall_30d_prior_mm,433,-0.1986899505918983,-0.2054405042210144,Descriptive association only; not causal evidence.
+all_merged_rows_conflicts_retained,rainfall_60d_prior_mm,433,-0.18399887611977667,-0.20531115958081347,Descriptive association only; not causal evidence.
+all_merged_rows_conflicts_retained,rainfall_90d_prior_mm,433,-0.19147598970213248,-0.25283813159139257,Descriptive association only; not causal evidence.
+single_record_coordinate_dates_only,rainfall_7d_prior_mm,339,-0.16853681538856793,-0.2133700292291174,Descriptive association only; not causal evidence.
+single_record_coordinate_dates_only,rainfall_30d_prior_mm,339,-0.17915514192483978,-0.1755761835044869,Descriptive association only; not causal evidence.
+single_record_coordinate_dates_only,rainfall_60d_prior_mm,339,-0.15367990204811138,-0.15901973308938203,Descriptive association only; not causal evidence.
+single_record_coordinate_dates_only,rainfall_90d_prior_mm,339,-0.16511081757248877,-0.22223122187777156,Descriptive association only; not causal evidence.

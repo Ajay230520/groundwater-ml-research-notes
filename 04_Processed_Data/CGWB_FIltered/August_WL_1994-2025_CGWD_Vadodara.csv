@@ -1,0 +1,23 @@
+﻿state,district,block,village,latitude,longitude,observation_date,observation_date_raw,water_level_mbgl,source_pdf,name_parse_status,raw_extracted_line
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2025-08-30,30-08-25,2.06,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-08-25 2.06
+Gujarat,Vadodara,Dabhoi,Dhrampur,22.10166,73.4425,2025-08-30,30-08-25,6.1,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Dhrampur 22.10166 73.44250 30-08-25 6.10
+Gujarat,Vadodara,Dabhoi,Vanadra,22.2475,73.37277,2025-08-30,30-08-25,2.93,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vanadra 22.24750 73.37277 30-08-25 2.93
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2025-08-30,30-08-25,16.19,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-08-25 16.19
+Gujarat,Vadodara,Padra,Chokari,22.22115,72.93105,2025-08-30,30-08-25,14.26,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Padra Chokari 22.22115 72.93105 30-08-25 14.26
+Gujarat,Vadodara,Padra,Ghayaji,22.233,73.054,2025-08-30,30-08-25,13.96,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-08-25 13.96
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2025-08-30,30-08-25,23.95,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-08-25 23.95
+Gujarat,Vadodara,Savli,Juna Samalya,22.504,73.283,2025-08-30,30-08-25,7.81,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 30-08-25 7.81
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2025-08-30,30-08-25,19.83,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-08-25 19.83
+Gujarat,Vadodara,Savli,Savli,22.57548,73.22583,2025-08-30,30-08-25,5.45,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Savli 22.57548 73.22583 30-08-25 5.45
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2025-08-30,30-08-25,5.05,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-08-25 5.05
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2025-08-30,30-08-25,3.17,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-08-25 3.17
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2025-08-30,30-08-25,20.0,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-08-25 20.00
+Gujarat,Vadodara,Vadodara (City and Rural),Alhadpura,22.22833,73.25805,2025-08-30,30-08-25,6.6,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural) Alhadpura 22.22833 73.25805 30-08-25 6.60
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2025-08-30,30-08-25,23.6,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural) Sankarda 22.43889 73.12222 30-08-25 23.60
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.269,73.213,2025-08-30,30-08-25,3.8,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural) Vadodara 22.26900 73.21300 30-08-25 3.80
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2025-08-30,30-08-25,6.64,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural) Vadodara 22.30472 73.27167 30-08-25 6.64
+Gujarat,Vadodara,Waghodia,Bhaniyara,22.38916,73.27,2025-08-30,30-08-25,0.45,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Bhaniyara 22.38916 73.27000 30-08-25 0.45
+Gujarat,Vadodara,Waghodia,Chella Karamsiya,22.4,73.43,2025-08-30,30-08-25,1.31,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Chella Karamsiya 22.40000 73.43000 30-08-25 1.31
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2025-08-30,30-08-25,3.03,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-08-25 3.03
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2025-08-30,30-08-25,1.78,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-08-25 1.78
+Gujarat,Vadodara,Waghodia,Vaghodia,22.36,73.38,2025-08-30,30-08-25,3.15,August_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Vaghodia 22.36000 73.38000 30-08-25 3.15

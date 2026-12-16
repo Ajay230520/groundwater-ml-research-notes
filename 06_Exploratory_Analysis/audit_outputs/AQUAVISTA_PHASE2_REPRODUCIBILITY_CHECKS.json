@@ -1,0 +1,108 @@
+{
+  "run_date": "2026-12-09",
+  "assertions": {
+    "master_rows_802": {
+      "expected": 802,
+      "actual": 802,
+      "pass": true
+    },
+    "source_pdfs_9": {
+      "expected": 9,
+      "actual": 9,
+      "pass": true
+    },
+    "no_stable_id_column_in_master": {
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    "full_period_conflicting_coordinate_date_groups_77": {
+      "expected": 77,
+      "actual": 77,
+      "pass": true
+    },
+    "full_period_conflicting_rows_154": {
+      "expected": 154,
+      "actual": 154,
+      "pass": true
+    },
+    "2010_2025_rows_433": {
+      "expected": 433,
+      "actual": 433,
+      "pass": true
+    },
+    "2010_2025_coordinate_pairs_40": {
+      "expected": 40,
+      "actual": 40,
+      "pass": true
+    },
+    "2010_2025_conflicting_groups_47": {
+      "expected": 47,
+      "actual": 47,
+      "pass": true
+    },
+    "2010_2025_conflicting_rows_94": {
+      "expected": 94,
+      "actual": 94,
+      "pass": true
+    },
+    "coordinate_identity_rows_69": {
+      "expected": 69,
+      "actual": 69,
+      "pass": true
+    },
+    "pdf_page_log_rows_802": {
+      "expected": 802,
+      "actual": 802,
+      "pass": true
+    },
+    "all_154_conflicting_source_rows_have_pdf_page_candidates": {
+      "expected": 154,
+      "actual": 154,
+      "pass": true
+    },
+    "all_94_recent_conflicting_source_rows_have_pdf_page_candidates": {
+      "expected": 94,
+      "actual": 94,
+      "pass": true
+    },
+    "all_35_january_2026_rows_match_pages_108_109": {
+      "expected": 35,
+      "actual": 35,
+      "pass": true
+    },
+    "temporal_rows_69": {
+      "expected": 69,
+      "actual": 69,
+      "pass": true
+    },
+    "no_confirmed_well_ids_assigned": {
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    "manual_visual_verification_not_overclaimed": {
+      "expected": "all rows NOT_PERFORMED",
+      "actual": [
+        "NOT_PERFORMED"
+      ],
+      "pass": true
+    }
+  },
+  "assertions_all_pass": true,
+  "confirmed_well_count": 0,
+  "coordinate_proxy_count_full_period": 69,
+  "candidate_series_count_2010_2025_permissive_screen": 23,
+  "candidate_series_count_2010_2025_regular_annual_screen": 1,
+  "pdf_page_match_status_counts": {
+    "NOT_PAGE_SCANNED_NONCONFLICT_ROW": 598,
+    "UNIQUE_TOKEN_MATCH_REQUIRES_VISUAL_REVIEW": 118,
+    "UNIQUE_PDF_TEXT_MATCH_REQUIRES_VISUAL_REVIEW": 84,
+    "MULTIPLE_PDF_PAGE_CANDIDATES_REQUIRES_REVIEW": 2
+  },
+  "pdf_rows_with_unique_candidate_page": 202,
+  "conflicting_rows_with_any_page_candidate": 154,
+  "recent_conflicting_rows_with_any_page_candidate": 94,
+  "pdf_rows_without_candidate_page": 598,
+  "note": "PDF matches are machine-extracted text candidates. No PDF page was manually visually verified in this run."
+}

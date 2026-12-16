@@ -1,0 +1,6 @@
+﻿state,district,block,village,latitude,longitude,observation_date,observation_date_raw,water_level_mbgl,source_pdf,name_parse_status,raw_extracted_line
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2023-11-10,10-11-23,20.6,post-monsoon_wl_1994-2023_compressed_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 10-11-23 20.6
+Gujarat,Vadodara,Padra,Ghayaji,22.233,73.054,2023-11-10,10-11-23,21.6,post-monsoon_wl_1994-2023_compressed_CGWD.pdf,parsed,Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 10-11-23 21.6
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2023-11-10,10-11-23,20.4,post-monsoon_wl_1994-2023_compressed_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 10-11-23 20.4
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2023-11-10,10-11-23,19.1,post-monsoon_wl_1994-2023_compressed_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 10-11-23 19.1
+Gujarat,Vadodara,Waghodia,Chella Karamsiya,22.4,73.43,2023-11-10,10-11-23,2.2,post-monsoon_wl_1994-2023_compressed_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Chella Karamsiya 22.40000 73.43000 10-11-23 2.2

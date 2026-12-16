@@ -1,0 +1,40 @@
+AQUAVISTA Vadodara rows attributed to January_2026_CGWD.pdf
+Rows in curated master: 35
+Source PDF page numbers are not present in the curated master; these are not page-level transcriptions.
+
+state	district	block	village	latitude	longitude	observation_date	observation_date_raw	water_level_mbgl	source_pdf	name_parse_status	raw_extracted_line
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	2026-01-10	10-01-2026	2.15	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 10-01-2026 2.15
+Gujarat	Vadodara	Dabhoi	Dhrampur	22.10158	73.44241	2026-01-10	10-01-2026	6.15	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Dhrampur 22.10158 73.44241 10-01-2026 6.15
+Gujarat	Vadodara	Dabhoi	Vanadra	22.24761	73.37275	2026-01-10	10-01-2026	4.33	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vanadra 22.24761 73.37275 10-01-2026 4.33
+Gujarat	Vadodara	Dabhoi	Vega	22.159	73.413	2026-01-10	10-01-2026	3.75	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 10-01-2026 3.75
+Gujarat	Vadodara	Padra	Chansad	22.20783	73.13164	2026-01-10	10-01-2026	4.5	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Padra Chansad 22.20783 73.13164 10-01-2026 4.5
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	2026-01-10	10-01-2026	22.96	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 10-01-2026 22.96
+Gujarat	Vadodara	Savli	Sankheda	22.53889	73.175	2026-01-10	10-01-2026	17.9	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Savli Sankheda 22.53889 73.17500 10-01-2026 17.9
+Gujarat	Vadodara	Savli	Savli	22.57548	73.22583	2026-01-10	10-01-2026	4.25	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Savli Savli 22.57548 73.22583 10-01-2026 4.25
+Gujarat	Vadodara	Savli	Tundav	22.483	73.203	2026-01-10	10-01-2026	3.8	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Savli Tundav 22.48300 73.20300 10-01-2026 3.8
+Gujarat	Vadodara	Shinor	Sinor	21.9125	73.34167	2026-01-10	10-01-2026	19.7	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Shinor Sinor 21.91250 73.34167 10-01-2026 19.7
+Gujarat	Vadodara	Vadodara (City and Rural)	Alhadpura	22.22822	73.25808	2026-01-10	10-01-2026	6.01	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural) Alhadpura 22.22822 73.25808 10-01-2026 6.01
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.269	73.213	2026-01-10	10-01-2026	2.77	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural) Vadodara 22.26900 73.21300 10-01-2026 2.77
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.30472	73.27167	2026-01-10	10-01-2026	5.43	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural) Vadodara 22.30472 73.27167 10-01-2026 5.43
+Gujarat	Vadodara	Waghodia	Bhaniyara	22.38925	73.26997	2026-01-10	10-01-2026	4.0	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Bhaniyara 22.38925 73.26997 10-01-2026 4
+Gujarat	Vadodara	Waghodia	Chella Karamsiya	22.4	73.43	2026-01-10	10-01-2026	2.8	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Chella Karamsiya 22.40000 73.43000 10-01-2026 2.8
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	2026-01-10	10-01-2026	5.2	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 10-01-2026 5.2
+Gujarat	Vadodara	Waghodia	Saidal	22.283	73.503	2026-01-10	10-01-2026	1.21	January_2026_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 10-01-2026 1.21
+Gujarat	Vadodara			22.7031	73.3736	2026-01-10	10-01-2026	11.35	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.70310 73.37360 10-01-2026 11.35
+Gujarat	Vadodara			22.4453	73.3719	2026-01-10	10-01-2026	3.3	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.44530 73.37190 10-01-2026 3.3
+Gujarat	Vadodara			22.3889	73.2683	2026-01-10	10-01-2026	4.73	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.38890 73.26830 10-01-2026 4.73
+Gujarat	Vadodara			22.2894	73.3256	2026-01-10	10-01-2026	4.81	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.28940 73.32560 10-01-2026 4.81
+Gujarat	Vadodara			22.2383	73.0094	2026-01-10	10-01-2026	8.97	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.23830 73.00940 10-01-2026 8.97
+Gujarat	Vadodara			22.2128	73.3058	2026-01-10	10-01-2026	4.55	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.21280 73.30580 10-01-2026 4.55
+Gujarat	Vadodara			22.2081	73.4769	2026-01-10	10-01-2026	4.31	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.20810 73.47690 10-01-2026 4.31
+Gujarat	Vadodara			22.1689	73.0981	2026-01-10	10-01-2026	18.02	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.16890 73.09810 10-01-2026 18.02
+Gujarat	Vadodara			22.1292	73.4242	2026-01-10	10-01-2026	6.95	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.12920 73.42420 10-01-2026 6.95
+Gujarat	Vadodara			22.1014	73.1911	2026-01-10	10-01-2026	30.8	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.10140 73.19110 10-01-2026 30.8
+Gujarat	Vadodara			22.0619	73.0061	2026-01-10	10-01-2026	14.62	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.06190 73.00610 10-01-2026 14.62
+Gujarat	Vadodara			22.0614	73.4692	2026-01-10	10-01-2026	28.18	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.06140 73.46920 10-01-2026 28.18
+Gujarat	Vadodara			22.0511	73.1142	2026-01-10	10-01-2026	77.63	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.05110 73.11420 10-01-2026 77.63
+Gujarat	Vadodara			22.0158	73.3389	2026-01-10	10-01-2026	34.2	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 22.01580 73.33890 10-01-2026 34.2
+Gujarat	Vadodara			21.96	73.3711	2026-01-10	10-01-2026	29.84	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 21.96000 73.37110 10-01-2026 29.84
+Gujarat	Vadodara			21.9439	73.1506	2026-01-10	10-01-2026	19.51	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 21.94390 73.15060 10-01-2026 19.51
+Gujarat	Vadodara			21.9314	73.2939	2026-01-10	10-01-2026	44.92	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 21.93140 73.29390 10-01-2026 44.92
+Gujarat	Vadodara			21.8567	73.2303	2026-01-10	10-01-2026	28.05	January_2026_CGWD.pdf	block_and_village_missing	Gujarat Vadodara 21.85670 73.23030 10-01-2026 28.05

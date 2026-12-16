@@ -1,0 +1,5 @@
+window_days,feature,rows,missing,minimum_mm,median_mm,p95_mm,maximum_mm
+7,rainfall_7d_prior_mm,433,0,0.0,0.0,57.32767203199963,137.4948198
+30,rainfall_30d_prior_mm,433,0,0.0,0.0,92.14088519999994,240.629434
+60,rainfall_60d_prior_mm,433,0,0.0,0.0,359.117741197,671.3000426799999
+90,rainfall_90d_prior_mm,433,0,0.0,0.0,566.8565088400001,965.98002964

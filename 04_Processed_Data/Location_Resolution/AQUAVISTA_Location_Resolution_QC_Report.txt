@@ -1,0 +1,29 @@
+AQUAVISTA — Location Resolution Review v1
+Generated from user-uploaded Gujarat village boundary shapefile.
+
+Boundary layer:
+- Features: 19,824
+- CRS in source: EPSG:3395
+- District filter: VADODARA
+- Vadodara village polygons: 702
+- Metadata creation date: 2024-12-11 (from GUJARAT.shp.xml)
+- Fields used: District, Sub_dist, Vill_name, Vill_LGD, Subdis_LGD
+
+Groundwater observations:
+- Master rows: 802
+- Rows with missing block/village: 18
+- Point-in-polygon matches: 18
+- Within 100 m of matched polygon boundary: 1
+- Unmatched: 0
+
+IMPORTANT:
+These are provisional spatial assignments, not source-confirmed CGWB village/station names.
+Original block and village columns are preserved unchanged in the enriched file.
+The boundary dataset was transformed from EPSG:3395 to EPSG:4326 for point matching.
+Distances to polygon boundaries were calculated in UTM Zone 43N (EPSG:32643).
+The point coordinates are rounded to 4 decimal places in the supplied CGWB CSV; near-boundary
+matches require special review. One matched point is within 100 m of a boundary.
+Two matched polygons have names containing "WARD NO", indicating urban ward-level labels
+rather than ordinary village names; treat them as administrative spatial labels and verify.
+A spatial match does not prove the monitoring well's official station identity.
+Do not replace original CGWB fields or use these suggestions as confirmed labels until verified.

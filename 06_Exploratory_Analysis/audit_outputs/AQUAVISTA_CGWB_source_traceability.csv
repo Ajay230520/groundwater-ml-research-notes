@@ -1,0 +1,10 @@
+source_pdf,records,first_observation,last_observation,rows_missing_block,rows_missing_village,source_pdf_exists
+August_WL_1994-2025_CGWD.pdf,22,2025-08-30,2025-08-30,0,0,True
+January_2026_CGWD.pdf,35,2026-01-10,2026-01-10,18,18,True
+January_WL_1994-2025_CGWD.pdf,17,2025-01-10,2025-01-10,0,0,True
+Pre-monsoon_WL_1994-2025_CGWD.pdf,15,2025-05-30,2025-05-30,0,0,True
+august_wl_1994-2023_compressed_CGWD.pdf,15,2023-08-30,2023-08-30,0,0,True
+post-monsoon_wl_1994-2023_compressed_CGWD.pdf,5,2023-11-10,2023-11-10,0,0,True
+pre-monsoon_1994-2003_CGWD.pdf,198,1994-05-01,2003-05-30,0,0,True
+pre-monsoon_2004-2013_CGWD.pdf,223,2004-05-30,2013-05-30,0,0,True
+pre-monsoon_2014-2024_CGWD.pdf,272,2014-05-30,2024-05-10,0,0,True

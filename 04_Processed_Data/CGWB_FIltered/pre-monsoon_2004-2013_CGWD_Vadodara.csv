@@ -1,0 +1,224 @@
+﻿state,district,block,village,latitude,longitude,observation_date,observation_date_raw,water_level_mbgl,source_pdf,name_parse_status,raw_extracted_line
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2013-05-30,30-05-13,4.75,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-13 4.75
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2012-05-30,30-05-12,4.8,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-12 4.8
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2009-05-30,30-05-09,6.76,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-09 6.76
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2008-05-30,30-05-08,7.9,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-08 7.9
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2007-05-30,30-05-07,9.3,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-07 9.3
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2006-05-30,30-05-06,8.74,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-06 8.74
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2005-05-27,27-05-05,10.71,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 27-05-05 10.71
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2004-05-30,30-05-04,10.53,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-04 10.53
+Gujarat,Vadodara,Dabhoi,Dabhoi,22.1375,73.40694,2005-05-27,27-05-05,6.53,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Dabhoi 22.13750 73.40694 27-05-05 6.53
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2013-05-30,30-05-13,6.05,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-05-13 6.05
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2012-05-30,30-05-12,5.88,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-05-12 5.88
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2011-05-30,30-05-11,6.4,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-05-11 6.4
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2010-05-30,30-05-10,5.75,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-05-10 5.75
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2009-05-30,30-05-09,5.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-05-09 5.25
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2008-05-30,30-05-08,5.3,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-05-08 5.3
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2007-05-30,30-05-07,6.82,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-05-07 6.82
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2006-05-30,30-05-06,7.61,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-05-06 7.61
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2005-05-27,27-05-05,12.35,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 27-05-05 12.35
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2013-05-30,30-05-13,32.21,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-13 32.21
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2013-05-30,30-05-13,31.87,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-13 31.87
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2012-05-30,30-05-12,30.58,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-12 30.58
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2012-05-30,30-05-12,30.27,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-12 30.27
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2010-05-30,30-05-10,31.78,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-10 31.78
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2010-05-30,30-05-10,32.58,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-10 32.58
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2009-05-30,30-05-09,29.9,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-09 29.9
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2009-05-30,30-05-09,30.81,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-09 30.81
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2008-05-30,30-05-08,31.28,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-08 31.28
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2008-05-30,30-05-08,30.64,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-08 30.64
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2007-05-30,30-05-07,31.68,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-07 31.68
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2007-05-30,30-05-07,32.56,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-07 32.56
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2006-05-30,30-05-06,34.08,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-06 34.08
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2006-05-30,30-05-06,33.54,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-06 33.54
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2005-05-27,27-05-05,33.99,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 27-05-05 33.99
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2005-05-27,27-05-05,36.32,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 27-05-05 36.32
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2004-05-30,30-05-04,36.32,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-04 36.32
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,2004-05-30,30-05-04,33.35,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-04 33.35
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2013-05-30,30-05-13,27.0,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-13 27
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2012-05-30,30-05-12,26.02,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-12 26.02
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2010-05-30,30-05-10,30.77,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-10 30.77
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2009-05-30,30-05-09,25.86,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-09 25.86
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2008-05-30,30-05-08,26.42,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-08 26.42
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2007-05-30,30-05-07,29.46,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-07 29.46
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2006-05-30,30-05-06,29.28,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-06 29.28
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2005-05-27,27-05-05,33.58,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 27-05-05 33.58
+Gujarat,Vadodara,Padra,Chitral,22.18,72.95,2004-05-30,30-05-04,33.94,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-04 33.94
+Gujarat,Vadodara,Padra,Ghayaji,22.233,73.054,2013-05-30,30-05-13,29.15,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-05-13 29.15
+Gujarat,Vadodara,Padra,Ghayaji,22.233,73.054,2012-05-30,30-05-12,32.2,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-05-12 32.2
+Gujarat,Vadodara,Padra,Ghayaji,22.233,73.054,2010-05-30,30-05-10,33.75,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-05-10 33.75
+Gujarat,Vadodara,Padra,Ghayaji,22.233,73.054,2009-05-30,30-05-09,33.1,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-05-09 33.1
+Gujarat,Vadodara,Padra,Ghayaji,22.233,73.054,2006-05-30,30-05-06,35.2,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-05-06 35.2
+Gujarat,Vadodara,Padra,Ghayaji,22.233,73.054,2004-05-30,30-05-04,47.28,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-05-04 47.28
+Gujarat,Vadodara,Padra,Masor,22.14,72.91,2012-05-30,30-05-12,13.04,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Masor 22.14000 72.91000 30-05-12 13.04
+Gujarat,Vadodara,Padra,Masor,22.14,72.91,2011-05-30,30-05-11,14.0,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Masor 22.14000 72.91000 30-05-11 14
+Gujarat,Vadodara,Padra,Masor,22.14,72.91,2010-05-30,30-05-10,14.05,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Masor 22.14000 72.91000 30-05-10 14.05
+Gujarat,Vadodara,Padra,Masor,22.14,72.91,2009-05-30,30-05-09,13.4,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Masor 22.14000 72.91000 30-05-09 13.4
+Gujarat,Vadodara,Padra,Masor,22.14,72.91,2008-05-30,30-05-08,12.33,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Masor 22.14000 72.91000 30-05-08 12.33
+Gujarat,Vadodara,Padra,Masor,22.14,72.91,2007-05-30,30-05-07,12.43,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Masor 22.14000 72.91000 30-05-07 12.43
+Gujarat,Vadodara,Padra,Masor,22.14,72.91,2005-05-27,27-05-05,13.39,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Masor 22.14000 72.91000 27-05-05 13.39
+Gujarat,Vadodara,Padra,Masor,22.14,72.91,2004-05-30,30-05-04,13.03,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Padra Masor 22.14000 72.91000 30-05-04 13.03
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2013-05-30,30-05-13,13.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-13 13.25
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2012-05-30,30-05-12,20.75,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-12 20.75
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2011-05-30,30-05-11,22.65,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-11 22.65
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2010-05-30,30-05-10,22.39,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-10 22.39
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2009-05-30,30-05-09,19.7,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-09 19.7
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2008-05-30,30-05-08,19.64,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-08 19.64
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2007-05-30,30-05-07,17.05,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-07 17.05
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2006-05-30,30-05-06,22.31,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-06 22.31
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2005-05-27,27-05-05,28.08,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 27-05-05 28.08
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2004-05-30,30-05-04,25.27,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-04 25.27
+Gujarat,Vadodara,Savli,Gothada,22.54167,73.22222,2005-05-27,27-05-05,11.0,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Gothada 22.54167 73.22222 27-05-05 11
+Gujarat,Vadodara,Savli,Juna Samalya,22.504,73.283,2013-05-30,30-05-13,12.03,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 30-05-13 12.03
+Gujarat,Vadodara,Savli,Juna Samalya,22.504,73.283,2012-05-30,30-05-12,12.55,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 30-05-12 12.55
+Gujarat,Vadodara,Savli,Juna Samalya,22.504,73.283,2010-05-30,30-05-10,12.85,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 30-05-10 12.85
+Gujarat,Vadodara,Savli,Juna Samalya,22.504,73.283,2009-05-30,30-05-09,13.85,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 30-05-09 13.85
+Gujarat,Vadodara,Savli,Juna Samalya,22.504,73.283,2006-05-30,30-05-06,11.22,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 30-05-06 11.22
+Gujarat,Vadodara,Savli,Juna Samalya,22.504,73.283,2005-05-27,27-05-05,13.85,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 27-05-05 13.85
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2013-05-30,30-05-13,4.92,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-13 4.92
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2012-05-30,30-05-12,5.4,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-12 5.4
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2011-05-30,30-05-11,4.65,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-11 4.65
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2010-05-30,30-05-10,8.36,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-10 8.36
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2009-05-30,30-05-09,6.16,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-09 6.16
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2008-05-30,30-05-08,4.78,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-08 4.78
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2007-05-30,30-05-07,6.62,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-07 6.62
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2006-05-30,30-05-06,5.39,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-06 5.39
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2005-05-27,27-05-05,6.85,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 27-05-05 6.85
+Gujarat,Vadodara,Savli,Rasulpur,22.6,73.23333,2004-05-30,30-05-04,10.64,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-04 10.64
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2013-05-30,30-05-13,29.8,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-13 29.8
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2012-05-30,30-05-12,33.2,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-12 33.2
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2011-05-30,30-05-11,20.4,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-11 20.4
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2010-05-30,30-05-10,20.13,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-10 20.13
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2009-05-30,30-05-09,19.9,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-09 19.9
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2008-05-30,30-05-08,19.39,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-08 19.39
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2007-05-30,30-05-07,19.56,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-07 19.56
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2006-05-30,30-05-06,19.88,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-06 19.88
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2004-05-30,30-05-04,19.44,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-04 19.44
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2013-05-30,30-05-13,17.13,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-05-13 17.13
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2012-05-30,30-05-12,16.35,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-05-12 16.35
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2011-05-30,30-05-11,8.85,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-05-11 8.85
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2010-05-30,30-05-10,15.1,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-05-10 15.1
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2009-05-30,30-05-09,14.7,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-05-09 14.7
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2008-05-30,30-05-08,15.28,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-05-08 15.28
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2007-05-30,30-05-07,16.75,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-05-07 16.75
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2006-05-30,30-05-06,15.41,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-05-06 15.41
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2005-05-27,27-05-05,18.3,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.48300 73.20300 27-05-05 18.3
+Gujarat,Vadodara,Savli,Vadala,22.475,73.31667,2007-05-30,30-05-07,12.83,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vadala 22.47500 73.31667 30-05-07 12.83
+Gujarat,Vadodara,Savli,Vadala,22.475,73.31667,2006-05-30,30-05-06,12.27,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vadala 22.47500 73.31667 30-05-06 12.27
+Gujarat,Vadodara,Savli,Vadala,22.475,73.31667,2005-05-27,27-05-05,12.83,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vadala 22.47500 73.31667 27-05-05 12.83
+Gujarat,Vadodara,Savli,Vadala,22.475,73.31667,2004-05-30,30-05-04,12.74,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vadala 22.47500 73.31667 30-05-04 12.74
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2013-05-30,30-05-13,2.15,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-13 2.15
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2012-05-30,30-05-12,2.53,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-12 2.53
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2011-05-30,30-05-11,2.7,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-11 2.7
+Gujarat,Vadodara,Savli,Vejpur,22.74167,73.35417,2010-05-30,30-05-10,3.36,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74167 73.35417 30-05-10 3.36
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2010-05-30,30-05-10,3.34,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-10 3.34
+Gujarat,Vadodara,Savli,Vejpur,22.74167,73.35417,2009-05-30,30-05-09,2.9,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74167 73.35417 30-05-09 2.9
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2009-05-30,30-05-09,2.64,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-09 2.64
+Gujarat,Vadodara,Savli,Vejpur,22.74167,73.35417,2008-05-30,30-05-08,2.46,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74167 73.35417 30-05-08 2.46
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2008-05-30,30-05-08,2.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-08 2.25
+Gujarat,Vadodara,Savli,Vejpur,22.74167,73.35417,2007-05-30,30-05-07,2.88,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74167 73.35417 30-05-07 2.88
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2007-05-30,30-05-07,2.96,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-07 2.96
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2006-05-30,30-05-06,3.69,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-06 3.69
+Gujarat,Vadodara,Savli,Vejpur,22.74167,73.35417,2005-05-27,27-05-05,4.02,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74167 73.35417 27-05-05 4.02
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2005-05-27,27-05-05,6.16,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 27-05-05 6.16
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2004-05-30,30-05-04,5.97,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-04 5.97
+Gujarat,Vadodara,Savli,Wankaner,22.54,73.18,2012-05-30,30-05-12,39.87,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Savli Wankaner 22.54000 73.18000 30-05-12 39.87
+Gujarat,Vadodara,Shinor,Segwa Choukii,22.008,73.383,2013-05-30,30-05-13,39.2,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 30-05-13 39.2
+Gujarat,Vadodara,Shinor,Segwa Choukii,22.008,73.383,2009-05-30,30-05-09,40.44,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 30-05-09 40.44
+Gujarat,Vadodara,Shinor,Segwa Choukii,22.008,73.383,2007-05-30,30-05-07,42.32,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 30-05-07 42.32
+Gujarat,Vadodara,Shinor,Segwa Choukii,22.008,73.383,2006-05-30,30-05-06,44.51,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 30-05-06 44.51
+Gujarat,Vadodara,Shinor,Segwa Choukii,22.008,73.383,2005-05-27,27-05-05,52.17,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 27-05-05 52.17
+Gujarat,Vadodara,Shinor,Segwa Choukii,22.008,73.383,2004-05-30,30-05-04,45.86,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 30-05-04 45.86
+Gujarat,Vadodara,Shinor,Segwa Chowki,22.008,73.383,2013-05-30,30-05-13,39.1,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 30-05-13 39.1
+Gujarat,Vadodara,Shinor,Segwa Chowki,22.008,73.383,2012-05-30,30-05-12,37.6,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 30-05-12 37.6
+Gujarat,Vadodara,Shinor,Segwa Chowki,22.008,73.383,2010-05-30,30-05-10,40.39,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 30-05-10 40.39
+Gujarat,Vadodara,Shinor,Segwa Chowki,22.008,73.383,2009-05-30,30-05-09,39.47,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 30-05-09 39.47
+Gujarat,Vadodara,Shinor,Segwa Chowki,22.008,73.383,2007-05-30,30-05-07,42.58,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 30-05-07 42.58
+Gujarat,Vadodara,Shinor,Segwa Chowki,22.008,73.383,2006-05-30,30-05-06,45.45,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 30-05-06 45.45
+Gujarat,Vadodara,Shinor,Segwa Chowki,22.008,73.383,2004-05-30,30-05-04,47.65,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 30-05-04 47.65
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2013-05-30,30-05-13,25.2,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-13 25.2
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2012-05-30,30-05-12,23.2,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-12 23.2
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2011-05-30,30-05-11,23.1,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-11 23.1
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2010-05-30,30-05-10,23.9,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-10 23.9
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2009-05-30,30-05-09,23.55,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-09 23.55
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2008-05-30,30-05-08,23.45,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-08 23.45
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2007-05-30,30-05-07,23.66,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-07 23.66
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2006-05-30,30-05-06,23.96,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-06 23.96
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2005-05-27,27-05-05,26.05,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 27-05-05 26.05
+Gujarat,Vadodara,Shinor,Sinor,21.9125,73.34167,2004-05-30,30-05-04,25.21,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-04 25.21
+Gujarat,Vadodara,Vadodara (City and Rural),Asoj,22.41806,73.20833,2005-05-27,27-05-05,28.8,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Asoj 22.41806 73.20833 27-05-05 28.8
+Gujarat,Vadodara,Vadodara (City and Rural),Baroda,22.31667,73.21667,2005-05-27,27-05-05,19.4,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Baroda 22.31667 73.21667 27-05-05 19.4
+Gujarat,Vadodara,Vadodara (City and Rural),Raypura,22.28194,73.09028,2013-05-30,30-05-13,35.7,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 30-05-13 35.7
+Gujarat,Vadodara,Vadodara (City and Rural),Raypura,22.28194,73.09028,2012-05-30,30-05-12,15.5,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 30-05-12 15.5
+Gujarat,Vadodara,Vadodara (City and Rural),Raypura,22.28194,73.09028,2009-05-30,30-05-09,33.52,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 30-05-09 33.52
+Gujarat,Vadodara,Vadodara (City and Rural),Raypura,22.28194,73.09028,2008-05-30,30-05-08,32.93,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 30-05-08 32.93
+Gujarat,Vadodara,Vadodara (City and Rural),Raypura,22.28194,73.09028,2007-05-30,30-05-07,33.34,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 30-05-07 33.34
+Gujarat,Vadodara,Vadodara (City and Rural),Raypura,22.28194,73.09028,2006-05-30,30-05-06,35.18,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 30-05-06 35.18
+Gujarat,Vadodara,Vadodara (City and Rural),Raypura,22.28194,73.09028,2004-05-30,30-05-04,48.96,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 30-05-04 48.96
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2013-05-30,30-05-13,31.0,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-13 31
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2012-05-30,30-05-12,29.35,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-12 29.35
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2012-05-30,30-05-12,30.14,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-12 30.14
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2011-05-30,30-05-11,30.2,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-11 30.2
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2010-05-30,30-05-10,30.6,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-10 30.6
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2009-05-30,30-05-09,30.5,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-09 30.5
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2008-05-30,30-05-08,30.16,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-08 30.16
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2007-05-30,30-05-07,31.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-07 31.25
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2006-05-30,30-05-06,32.83,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-06 32.83
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2005-05-27,27-05-05,35.54,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 27-05-05 35.54
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2005-05-27,27-05-05,37.24,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 27-05-05 37.24
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2004-05-30,30-05-04,37.82,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-04 37.82
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,2004-05-30,30-05-04,35.67,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-04 35.67
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2013-05-30,30-05-13,25.4,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-13 25.4
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2013-05-30,30-05-13,8.18,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-13 8.18
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2012-05-30,30-05-12,22.3,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-12 22.3
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2012-05-30,30-05-12,6.95,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-12 6.95
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2011-05-30,30-05-11,21.0,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-11 21
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2011-05-30,30-05-11,6.85,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-11 6.85
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2010-05-30,30-05-10,7.55,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-10 7.55
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2010-05-30,30-05-10,22.85,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-10 22.85
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2009-05-30,30-05-09,21.46,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-09 21.46
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2009-05-30,30-05-09,6.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-09 6.25
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2008-05-30,30-05-08,20.7,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-08 20.7
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2008-05-30,30-05-08,6.27,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-08 6.27
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2007-05-30,30-05-07,22.99,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-07 22.99
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2007-05-30,30-05-07,6.7,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-07 6.7
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2006-05-30,30-05-06,27.81,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-06 27.81
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2006-05-30,30-05-06,8.37,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-06 8.37
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2005-05-27,27-05-05,36.31,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 27-05-05 36.31
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2005-05-27,27-05-05,11.2,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 27-05-05 11.2
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.30472,73.27167,2004-05-30,30-05-04,12.87,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-04 12.87
+Gujarat,Vadodara,Vadodara (City and Rural),Vadshala,22.163,73.169,2013-05-30,30-05-13,12.14,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadshala 22.16300 73.16900 30-05-13 12.14
+Gujarat,Vadodara,Vadodara (City and Rural),Vadshala,22.163,73.169,2012-05-30,30-05-12,31.3,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Vadshala 22.16300 73.16900 30-05-12 31.3
+Gujarat,Vadodara,Waghodia,Chella Karamsiya,22.4,73.43,2013-05-30,30-05-13,5.22,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Chella Karamsiya 22.40000 73.43000 30-05-13 5.22
+Gujarat,Vadodara,Waghodia,Chella Karamsiya,22.4,73.43,2012-05-30,30-05-12,3.73,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Chella Karamsiya 22.40000 73.43000 30-05-12 3.73
+Gujarat,Vadodara,Waghodia,Karamasiya,22.42083,73.41944,2013-05-30,30-05-13,12.78,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 30-05-13 12.78
+Gujarat,Vadodara,Waghodia,Karamasiya,22.42083,73.41944,2012-05-30,30-05-12,11.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 30-05-12 11.25
+Gujarat,Vadodara,Waghodia,Karamasiya,22.42083,73.41944,2011-05-30,30-05-11,9.35,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 30-05-11 9.35
+Gujarat,Vadodara,Waghodia,Karamasiya,22.42083,73.41944,2010-05-30,30-05-10,5.24,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 30-05-10 5.24
+Gujarat,Vadodara,Waghodia,Karamasiya,22.42083,73.41944,2009-05-30,30-05-09,11.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 30-05-09 11.25
+Gujarat,Vadodara,Waghodia,Karamasiya,22.42083,73.41944,2008-05-30,30-05-08,11.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 30-05-08 11.25
+Gujarat,Vadodara,Waghodia,Karamasiya,22.42083,73.41944,2007-05-30,30-05-07,11.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 30-05-07 11.25
+Gujarat,Vadodara,Waghodia,Karamasiya,22.42083,73.41944,2006-05-30,30-05-06,11.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 30-05-06 11.25
+Gujarat,Vadodara,Waghodia,Karamasiya,22.42083,73.41944,2005-05-27,27-05-05,11.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 27-05-05 11.25
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2013-05-30,30-05-13,8.5,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-13 8.5
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2012-05-30,30-05-12,7.4,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-12 7.4
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2011-05-30,30-05-11,7.35,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-11 7.35
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2010-05-30,30-05-10,8.54,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-10 8.54
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2009-05-30,30-05-09,7.16,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-09 7.16
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2008-05-30,30-05-08,7.27,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-08 7.27
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2007-05-30,30-05-07,7.78,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-07 7.78
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2006-05-30,30-05-06,7.67,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-06 7.67
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2005-05-27,27-05-05,8.44,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 27-05-05 8.44
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2004-05-30,30-05-04,8.3,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-04 8.3
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2013-05-30,30-05-13,3.08,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-13 3.08
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2012-05-30,30-05-12,3.32,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-12 3.32
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2011-05-30,30-05-11,3.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-11 3.25
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2010-05-30,30-05-10,3.34,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-10 3.34
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2009-05-30,30-05-09,2.51,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-09 2.51
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2008-05-30,30-05-08,3.98,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-08 3.98
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2007-05-30,30-05-07,3.32,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-07 3.32
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2006-05-30,30-05-06,4.25,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-06 4.25
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2005-05-27,27-05-05,6.44,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 27-05-05 6.44
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2004-05-30,30-05-04,7.36,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-04 7.36
+Gujarat,Vadodara,Waghodia,Vaghodia,22.36,73.38,2013-05-30,30-05-13,8.31,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Vaghodia 22.36000 73.38000 30-05-13 8.31
+Gujarat,Vadodara,Waghodia,Vaghodia,22.36,73.38,2012-05-30,30-05-12,6.71,pre-monsoon_2004-2013_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Vaghodia 22.36000 73.38000 30-05-12 6.71

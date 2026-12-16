@@ -1,0 +1,16 @@
+﻿state,district,block,village,latitude,longitude,observation_date,observation_date_raw,water_level_mbgl,source_pdf,name_parse_status,raw_extracted_line
+Gujarat,Vadodara,Dabhoi,Amreshwar,22.22827,73.47773,2025-05-30,30-05-25,1.35,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-25 1.35
+Gujarat,Vadodara,Dabhoi,Dhrampur,22.10158,73.44241,2025-05-30,30-05-25,10.0,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Dhrampur 22.10158 73.44241 30-05-25 10
+Gujarat,Vadodara,Dabhoi,Vanadra,22.24761,73.37275,2025-05-30,30-05-25,5.5,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vanadra 22.24761 73.37275 30-05-25 5.5
+Gujarat,Vadodara,Dabhoi,Vega,22.159,73.413,2025-05-30,30-05-25,5.15,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Dabhoi Vega 22.159 73.413 30-05-25 5.15
+Gujarat,Vadodara,Padra,Chansad,22.20783,73.13164,2025-05-30,30-05-25,3.0,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Padra Chansad 22.20783 73.13164 30-05-25 3
+Gujarat,Vadodara,Savli,Chhaliyar,22.69198,73.29089,2025-05-30,30-05-25,22.87,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-25 22.87
+Gujarat,Vadodara,Savli,Juna Samalya,22.504,73.283,2025-05-30,30-05-25,6.7,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Juna Samalya 22.504 73.283 30-05-25 6.7
+Gujarat,Vadodara,Savli,Sankheda,22.53889,73.175,2025-05-30,30-05-25,21.0,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Sankheda 22.53889 73.175 30-05-25 21
+Gujarat,Vadodara,Savli,Tundav,22.483,73.203,2025-05-30,30-05-25,5.0,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Tundav 22.483 73.203 30-05-25 5
+Gujarat,Vadodara,Savli,Vejpur,22.747,73.356,2025-05-30,30-05-25,2.8,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Savli Vejpur 22.747 73.356 30-05-25 2.8
+Gujarat,Vadodara,Vadodara (City and Rural),Alhadpura,22.22822,73.25808,2025-05-30,30-05-25,9.7,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural) Alhadpura 22.22822 73.25808 30-05-25 9.7
+Gujarat,Vadodara,Vadodara (City and Rural),Vadodara,22.269,73.213,2025-05-30,30-05-25,6.12,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural) Vadodara 22.269 73.213 30-05-25 6.12
+Gujarat,Vadodara,Waghodia,Bhaniyara,22.38925,73.26997,2025-05-30,30-05-25,1.35,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Bhaniyara 22.38925 73.26997 30-05-25 1.35
+Gujarat,Vadodara,Waghodia,Patiyapura,22.275,73.44167,2025-05-30,30-05-25,9.2,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Patiyapura 22.275 73.44167 30-05-25 9.2
+Gujarat,Vadodara,Waghodia,Saidal,22.283,73.503,2025-05-30,30-05-25,2.1,Pre-monsoon_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Waghodia Saidal 22.283 73.503 30-05-25 2.1

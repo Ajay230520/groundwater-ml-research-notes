@@ -1,0 +1,13 @@
+month,observation_count,median_depth_mbgl,mean_depth_mbgl,measurement_month
+1,52,5.335,12.370961538461538,January
+2,0,,,February
+3,0,,,March
+4,0,,,April
+5,708,13.825,18.00159604519774,May
+6,0,,,June
+7,0,,,July
+8,37,5.9,9.451891891891892,August
+9,0,,,September
+10,0,,,October
+11,5,20.4,16.78,November
+12,0,,,December

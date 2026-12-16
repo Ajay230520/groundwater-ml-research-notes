@@ -1,0 +1,203 @@
+AQUAVISTA Vadodara rows attributed to pre-monsoon_1994-2003_CGWD.pdf
+Rows in curated master: 198
+Source PDF page numbers are not present in the curated master; these are not page-level transcriptions.
+
+state	district	block	village	latitude	longitude	observation_date	observation_date_raw	water_level_mbgl	source_pdf	name_parse_status	raw_extracted_line
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	2003-05-30	30-05-03	11.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-03 11.8
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	2002-05-30	30-05-02	11.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-02 11.0
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	2001-05-30	30-05-01	11.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 30-05-01 11.8
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	2000-05-20	20-05-00	10.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 20-05-00 10.1
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	1999-05-01	01-05-99	9.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 01-05-99 9.9
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	1998-05-01	01-05-98	9.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 01-05-98 9.2
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	1997-05-01	01-05-97	9.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 01-05-97 9.7
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	1996-05-01	01-05-96	9.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 01-05-96 9.9
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	1995-05-01	01-05-95	9.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 01-05-95 9.2
+Gujarat	Vadodara	Dabhoi	Amreshwar	22.22827	73.47773	1994-05-01	01-05-94	10.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Amreshwar 22.22827 73.47773 01-05-94 10.3
+Gujarat	Vadodara	Dabhoi	Dabhoi	22.1375	73.40694	1998-05-01	01-05-98	4.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Dabhoi 22.13750 73.40694 01-05-98 4.0
+Gujarat	Vadodara	Dabhoi	Dabhoi	22.1375	73.40694	1997-05-01	01-05-97	7.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Dabhoi 22.13750 73.40694 01-05-97 7.5
+Gujarat	Vadodara	Dabhoi	Dabhoi	22.1375	73.40694	1996-05-01	01-05-96	4.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Dabhoi 22.13750 73.40694 01-05-96 4.9
+Gujarat	Vadodara	Dabhoi	Gamod	22.00417	73.43611	2001-05-30	30-05-01	37.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Gamod 22.00417 73.43611 30-05-01 37.4
+Gujarat	Vadodara	Dabhoi	Gamod	22.00417	73.43611	1997-05-01	01-05-97	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Gamod 22.00417 73.43611 01-05-97 7.0
+Gujarat	Vadodara	Dabhoi	Vadaj	22.06667	73.43333	1998-05-01	01-05-98	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vadaj 22.06667 73.43333 01-05-98 7.0
+Gujarat	Vadodara	Dabhoi	Vadaj	22.06667	73.43333	1997-05-01	01-05-97	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vadaj 22.06667 73.43333 01-05-97 7.0
+Gujarat	Vadodara	Dabhoi	Vega	22.159	73.413	2002-05-30	30-05-02	10.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-05-02 10.7
+Gujarat	Vadodara	Dabhoi	Vega	22.159	73.413	1999-05-01	01-05-99	7.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 01-05-99 7.6
+Gujarat	Vadodara	Dabhoi	Vega	22.159	73.413	1998-05-01	01-05-98	7.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 01-05-98 7.7
+Gujarat	Vadodara	Dabhoi	Vega	22.159	73.413	1997-05-01	01-05-97	13.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 01-05-97 13.1
+Gujarat	Vadodara	Dabhoi	Vega	22.159	73.413	1996-05-01	01-05-96	11.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 01-05-96 11.5
+Gujarat	Vadodara	Dabhoi	Vega	22.159	73.413	1995-05-01	01-05-95	10.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 01-05-95 10.8
+Gujarat	Vadodara	Dabhoi	Vega	22.159	73.413	1994-05-01	01-05-94	11.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 01-05-94 11.8
+Gujarat	Vadodara	Karjan	Handod	22.07361	73.04583	2003-05-30	30-05-03	32.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07361 73.04583 30-05-03 32.7
+Gujarat	Vadodara	Karjan	Handod	22.074	73.046	2003-05-30	30-05-03	35.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-03 35.6
+Gujarat	Vadodara	Karjan	Handod	22.074	73.046	2002-05-30	30-05-02	36.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-02 36.0
+Gujarat	Vadodara	Karjan	Handod	22.074	73.046	2002-05-30	30-05-02	31.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-02 31.6
+Gujarat	Vadodara	Karjan	Handod	22.074	73.046	2001-05-30	30-05-01	33.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-01 33.1
+Gujarat	Vadodara	Karjan	Handod	22.074	73.046	2001-05-30	30-05-01	31.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07400 73.04600 30-05-01 31.0
+Gujarat	Vadodara	Karjan	Handod	22.074	73.046	1999-05-01	01-05-99	30.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07400 73.04600 01-05-99 30.5
+Gujarat	Vadodara	Karjan	Handod	22.074	73.046	1999-05-01	01-05-99	28.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07400 73.04600 01-05-99 28.6
+Gujarat	Vadodara	Karjan	Handod	22.074	73.046	1996-05-01	01-05-96	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07400 73.04600 01-05-96 7.0
+Gujarat	Vadodara	Karjan	Handod	22.074	73.046	1996-05-01	01-05-96	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Handod 22.07400 73.04600 01-05-96 7.0
+Gujarat	Vadodara	Karjan	Kurali	22.02306	73.20417	1997-05-01	01-05-97	47.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Kurali 22.02306 73.20417 01-05-97 47.5
+Gujarat	Vadodara	Karjan	Kurali	22.02306	73.20417	1997-05-01	01-05-97	47.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Kurali 22.02306 73.20417 01-05-97 47.0
+Gujarat	Vadodara	Karjan	Kurali	22.02306	73.20417	1994-05-01	01-05-94	47.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Kurali 22.02306 73.20417 01-05-94 47.2
+Gujarat	Vadodara	Karjan	Kurali	22.02306	73.20417	1994-05-01	01-05-94	39.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Karjan Kurali 22.02306 73.20417 01-05-94 39.4
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	2003-05-30	30-05-03	33.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-03 33.7
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	2003-05-30	30-05-03	33.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-03 33.5
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	2002-05-30	30-05-02	33.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-02 33.5
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	2002-05-30	30-05-02	33.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-02 33.0
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	2001-05-30	30-05-01	31.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-05-01 31.8
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	1999-05-01	01-05-99	27.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 01-05-99 27.6
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	1999-05-01	01-05-99	27.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 01-05-99 27.9
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	1997-05-01	01-05-97	22.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 01-05-97 22.8
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	1996-05-01	01-05-96	27.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 01-05-96 27.0
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	1996-05-01	01-05-96	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 01-05-96 7.0
+Gujarat	Vadodara	Padra	Ghayaj	22.23333	73.05417	2003-05-20	20-05-03	48.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaj 22.23333 73.05417 20-05-03 48.0
+Gujarat	Vadodara	Padra	Ghayaj	22.23333	73.05417	2002-05-30	30-05-02	47.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaj 22.23333 73.05417 30-05-02 47.4
+Gujarat	Vadodara	Padra	Ghayaj	22.23333	73.05417	2001-05-30	30-05-01	45.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaj 22.23333 73.05417 30-05-01 45.0
+Gujarat	Vadodara	Padra	Ghayaj	22.23333	73.05417	2000-05-20	20-05-00	38.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaj 22.23333 73.05417 20-05-00 38.8
+Gujarat	Vadodara	Padra	Ghayaj	22.23333	73.05417	1999-05-01	01-05-99	37.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaj 22.23333 73.05417 01-05-99 37.8
+Gujarat	Vadodara	Padra	Ghayaj	22.23333	73.05417	1997-05-01	01-05-97	42.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaj 22.23333 73.05417 01-05-97 42.0
+Gujarat	Vadodara	Padra	Ghayaj	22.23333	73.05417	1996-05-01	01-05-96	41.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaj 22.23333 73.05417 01-05-96 41.7
+Gujarat	Vadodara	Padra	Ghayaj	22.23333	73.05417	1994-05-01	01-05-94	41.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaj 22.23333 73.05417 01-05-94 41.1
+Gujarat	Vadodara	Padra	Ghayaji	22.233	73.054	2003-05-30	30-05-03	48.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-05-03 48.0
+Gujarat	Vadodara	Padra	Ghayaji	22.233	73.054	2002-05-30	30-05-02	47.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-05-02 47.4
+Gujarat	Vadodara	Padra	Ghayaji	22.233	73.054	2001-05-30	30-05-01	45.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-05-01 45.0
+Gujarat	Vadodara	Padra	Masor	22.14	72.91	1999-05-01	01-05-99	16.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Masor 22.14000 72.91000 01-05-99 16.2
+Gujarat	Vadodara	Padra	Masor	22.14	72.91	1998-05-01	01-05-98	15.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Masor 22.14000 72.91000 01-05-98 15.4
+Gujarat	Vadodara	Padra	Masor	22.14	72.91	1997-05-01	01-05-97	16.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Masor 22.14000 72.91000 01-05-97 16.2
+Gujarat	Vadodara	Padra	Masor	22.14	72.91	1996-05-01	01-05-96	15.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Masor 22.14000 72.91000 01-05-96 15.6
+Gujarat	Vadodara	Padra	Masor	22.14	72.91	1994-05-01	01-05-94	15.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Padra Masor 22.14000 72.91000 01-05-94 15.0
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	2003-05-30	30-05-03	25.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-03 25.4
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	2002-05-30	30-05-02	26.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-02 26.9
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	2001-05-30	30-05-01	25.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-05-01 25.0
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	2000-05-20	20-05-00	24.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 20-05-00 24.9
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	1999-05-01	01-05-99	23.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 01-05-99 23.4
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	1998-05-01	01-05-98	22.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 01-05-98 22.8
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	1997-05-01	01-05-97	24.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 01-05-97 24.2
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	1996-05-01	01-05-96	25.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 01-05-96 25.3
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	1995-05-01	01-05-95	24.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 01-05-95 24.8
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	1994-05-01	01-05-94	25.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 01-05-94 25.1
+Gujarat	Vadodara	Savli	Gothada	22.54167	73.22222	1999-05-01	01-05-99	9.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Gothada 22.54167 73.22222 01-05-99 9.9
+Gujarat	Vadodara	Savli	Gothada	22.54167	73.22222	1998-05-01	01-05-98	11.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Gothada 22.54167 73.22222 01-05-98 11.1
+Gujarat	Vadodara	Savli	Gothada	22.54167	73.22222	1997-05-01	01-05-97	11.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Gothada 22.54167 73.22222 01-05-97 11.6
+Gujarat	Vadodara	Savli	Gothada	22.54167	73.22222	1996-05-01	01-05-96	11.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Gothada 22.54167 73.22222 01-05-96 11.6
+Gujarat	Vadodara	Savli	Gothada	22.54167	73.22222	1995-05-01	01-05-95	11.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Gothada 22.54167 73.22222 01-05-95 11.6
+Gujarat	Vadodara	Savli	Juna Samalya	22.504	73.283	2000-05-20	20-05-00	9.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 20-05-00 9.6
+Gujarat	Vadodara	Savli	Juna Samalya	22.504	73.283	1998-05-01	01-05-98	12.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 01-05-98 12.9
+Gujarat	Vadodara	Savli	Juna Samalya	22.504	73.283	1997-05-01	01-05-97	13.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 01-05-97 13.7
+Gujarat	Vadodara	Savli	Juna Samalya	22.504	73.283	1996-05-01	01-05-96	14.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 01-05-96 14.1
+Gujarat	Vadodara	Savli	Juna Samalya	22.504	73.283	1995-05-01	01-05-95	11.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 01-05-95 11.7
+Gujarat	Vadodara	Savli	Juna Samalya	22.504	73.283	1994-05-01	01-05-94	11.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 01-05-94 11.3
+Gujarat	Vadodara	Savli	Rasulpur	22.6	73.23333	2001-05-30	30-05-01	10.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 30-05-01 10.5
+Gujarat	Vadodara	Savli	Rasulpur	22.6	73.23333	2000-05-20	20-05-00	11.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 20-05-00 11.2
+Gujarat	Vadodara	Savli	Rasulpur	22.6	73.23333	1999-05-01	01-05-99	6.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 01-05-99 6.0
+Gujarat	Vadodara	Savli	Rasulpur	22.6	73.23333	1998-05-01	01-05-98	5.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 01-05-98 5.6
+Gujarat	Vadodara	Savli	Rasulpur	22.6	73.23333	1997-05-01	01-05-97	6.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 01-05-97 6.5
+Gujarat	Vadodara	Savli	Rasulpur	22.6	73.23333	1996-05-01	01-05-96	8.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 01-05-96 8.9
+Gujarat	Vadodara	Savli	Rasulpur	22.6	73.23333	1995-05-01	01-05-95	4.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 01-05-95 4.8
+Gujarat	Vadodara	Savli	Rasulpur	22.6	73.23333	1994-05-01	01-05-94	8.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Rasulpur 22.60000 73.23333 01-05-94 8.0
+Gujarat	Vadodara	Savli	Sankheda	22.53889	73.175	2003-05-30	30-05-03	20.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-05-03 20.6
+Gujarat	Vadodara	Savli	Sankheda	22.53889	73.175	2000-05-20	20-05-00	19.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Sankheda 22.53889 73.17500 20-05-00 19.4
+Gujarat	Vadodara	Savli	Tundav	22.483	73.203	2002-05-30	30-05-02	19.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-05-02 19.0
+Gujarat	Vadodara	Savli	Tundav	22.483	73.203	1999-05-01	01-05-99	13.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Tundav 22.48300 73.20300 01-05-99 13.6
+Gujarat	Vadodara	Savli	Tundav	22.483	73.203	1998-05-01	01-05-98	13.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Tundav 22.48300 73.20300 01-05-98 13.0
+Gujarat	Vadodara	Savli	Tundav	22.483	73.203	1997-05-01	01-05-97	12.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Tundav 22.48300 73.20300 01-05-97 12.9
+Gujarat	Vadodara	Savli	Tundav	22.483	73.203	1996-05-01	01-05-96	13.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Tundav 22.48300 73.20300 01-05-96 13.9
+Gujarat	Vadodara	Savli	Tundav	22.483	73.203	1995-05-01	01-05-95	14.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Tundav 22.48300 73.20300 01-05-95 14.0
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	2003-05-30	30-05-03	12.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 30-05-03 12.6
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	2002-05-30	30-05-02	12.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 30-05-02 12.1
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	2001-05-30	30-05-01	13.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 30-05-01 13.3
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	2000-05-20	20-05-00	13.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 20-05-00 13.3
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	1999-05-01	01-05-99	11.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 01-05-99 11.3
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	1998-05-01	01-05-98	12.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 01-05-98 12.7
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	1997-05-01	01-05-97	11.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 01-05-97 11.5
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	1996-05-01	01-05-96	12.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 01-05-96 12.9
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	1995-05-01	01-05-95	11.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 01-05-95 11.9
+Gujarat	Vadodara	Savli	Vadala	22.475	73.31667	1994-05-01	01-05-94	12.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vadala 22.47500 73.31667 01-05-94 12.2
+Gujarat	Vadodara	Savli	Vejpur	22.74167	73.35417	2003-05-30	30-05-03	15.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74167 73.35417 30-05-03 15.8
+Gujarat	Vadodara	Savli	Vejpur	22.74167	73.35417	2002-05-30	30-05-02	14.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74167 73.35417 30-05-02 14.6
+Gujarat	Vadodara	Savli	Vejpur	22.74167	73.35417	2001-05-30	30-05-01	10.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74167 73.35417 30-05-01 10.4
+Gujarat	Vadodara	Savli	Vejpur	22.747	73.356	2001-05-30	30-05-01	9.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-05-01 9.9
+Gujarat	Vadodara	Savli	Vejpur	22.747	73.356	2000-05-20	20-05-00	5.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74700 73.35600 20-05-00 5.0
+Gujarat	Vadodara	Savli	Vejpur	22.74167	73.35417	1999-05-01	01-05-99	5.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74167 73.35417 01-05-99 5.1
+Gujarat	Vadodara	Savli	Vejpur	22.747	73.356	1999-05-01	01-05-99	3.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74700 73.35600 01-05-99 3.8
+Gujarat	Vadodara	Savli	Vejpur	22.747	73.356	1998-05-01	01-05-98	3.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74700 73.35600 01-05-98 3.6
+Gujarat	Vadodara	Savli	Vejpur	22.747	73.356	1997-05-01	01-05-97	4.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74700 73.35600 01-05-97 4.0
+Gujarat	Vadodara	Savli	Vejpur	22.747	73.356	1996-05-01	01-05-96	5.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74700 73.35600 01-05-96 5.7
+Gujarat	Vadodara	Savli	Vejpur	22.747	73.356	1995-05-01	01-05-95	4.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74700 73.35600 01-05-95 4.4
+Gujarat	Vadodara	Savli	Vejpur	22.747	73.356	1994-05-01	01-05-94	6.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74700 73.35600 01-05-94 6.1
+Gujarat	Vadodara	Shinor	Segwa Choukii	22.008	73.383	2003-05-30	30-05-03	48.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 30-05-03 48.6
+Gujarat	Vadodara	Shinor	Segwa Choukii	22.008	73.383	2002-05-30	30-05-02	44.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 30-05-02 44.8
+Gujarat	Vadodara	Shinor	Segwa Choukii	22.008	73.383	1999-05-01	01-05-99	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 01-05-99 7.0
+Gujarat	Vadodara	Shinor	Segwa Choukii	22.008	73.383	1998-05-01	01-05-98	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 01-05-98 7.0
+Gujarat	Vadodara	Shinor	Segwa Choukii	22.008	73.383	1997-05-01	01-05-97	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 01-05-97 7.0
+Gujarat	Vadodara	Shinor	Segwa Choukii	22.008	73.383	1996-05-01	01-05-96	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 01-05-96 7.0
+Gujarat	Vadodara	Shinor	Segwa Choukii	22.008	73.383	1994-05-01	01-05-94	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Choukii 22.00800 73.38300 01-05-94 7.0
+Gujarat	Vadodara	Shinor	Segwa Chowki	22.008	73.383	2001-05-30	30-05-01	45.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 30-05-01 45.6
+Gujarat	Vadodara	Shinor	Segwa Chowki	22.008	73.383	1999-05-01	01-05-99	44.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 01-05-99 44.2
+Gujarat	Vadodara	Shinor	Segwa Chowki	22.008	73.383	1998-05-01	01-05-98	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 01-05-98 7.0
+Gujarat	Vadodara	Shinor	Segwa Chowki	22.008	73.383	1997-05-01	01-05-97	44.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 01-05-97 44.0
+Gujarat	Vadodara	Shinor	Segwa Chowki	22.008	73.383	1996-05-01	01-05-96	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 01-05-96 7.0
+Gujarat	Vadodara	Shinor	Segwa Chowki	22.008	73.383	1994-05-01	01-05-94	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Segwa Chowki 22.00800 73.38300 01-05-94 7.0
+Gujarat	Vadodara	Shinor	Sinor	21.9125	73.34167	2002-05-30	30-05-02	25.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-02 25.8
+Gujarat	Vadodara	Shinor	Sinor	21.9125	73.34167	2001-05-30	30-05-01	24.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-05-01 24.5
+Gujarat	Vadodara	Shinor	Sinor	21.9125	73.34167	1998-05-01	01-05-98	24.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Sinor 21.91250 73.34167 01-05-98 24.1
+Gujarat	Vadodara	Shinor	Sinor	21.9125	73.34167	1997-05-01	01-05-97	23.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Sinor 21.91250 73.34167 01-05-97 23.8
+Gujarat	Vadodara	Shinor	Sinor	21.9125	73.34167	1996-05-01	01-05-96	23.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Sinor 21.91250 73.34167 01-05-96 23.6
+Gujarat	Vadodara	Shinor	Sinor	21.9125	73.34167	1995-05-01	01-05-95	23.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Sinor 21.91250 73.34167 01-05-95 23.2
+Gujarat	Vadodara	Shinor	Sinor	21.9125	73.34167	1994-05-01	01-05-94	23.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Shinor Sinor 21.91250 73.34167 01-05-94 23.8
+Gujarat	Vadodara	Vadodara (City and Rural)	Asoj	22.41806	73.20833	1999-05-01	01-05-99	25.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Asoj 22.41806 73.20833 01-05-99 25.5
+Gujarat	Vadodara	Vadodara (City and Rural)	Asoj	22.41806	73.20833	1998-05-01	01-05-98	24.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Asoj 22.41806 73.20833 01-05-98 24.7
+Gujarat	Vadodara	Vadodara (City and Rural)	Asoj	22.41806	73.20833	1997-05-01	01-05-97	29.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Asoj 22.41806 73.20833 01-05-97 29.5
+Gujarat	Vadodara	Vadodara (City and Rural)	Asoj	22.41806	73.20833	1996-05-01	01-05-96	27.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Asoj 22.41806 73.20833 01-05-96 27.6
+Gujarat	Vadodara	Vadodara (City and Rural)	Asoj	22.41806	73.20833	1995-05-01	01-05-95	27.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Asoj 22.41806 73.20833 01-05-95 27.1
+Gujarat	Vadodara	Vadodara (City and Rural)	Asoj	22.41806	73.20833	1994-05-01	01-05-94	27.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Asoj 22.41806 73.20833 01-05-94 27.9
+Gujarat	Vadodara	Vadodara (City and Rural)	Baroda	22.28333	73.16889	1998-05-01	01-05-98	15.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Baroda 22.28333 73.16889 01-05-98 15.8
+Gujarat	Vadodara	Vadodara (City and Rural)	Baroda	22.31667	73.21667	1998-05-01	01-05-98	20.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Baroda 22.31667 73.21667 01-05-98 20.4
+Gujarat	Vadodara	Vadodara (City and Rural)	Baroda	22.28333	73.16889	1997-05-01	01-05-97	15.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Baroda 22.28333 73.16889 01-05-97 15.8
+Gujarat	Vadodara	Vadodara (City and Rural)	Baroda	22.28333	73.16889	1996-05-01	01-05-96	9.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Baroda 22.28333 73.16889 01-05-96 9.3
+Gujarat	Vadodara	Vadodara (City and Rural)	Baroda	22.28333	73.16889	1995-05-01	01-05-95	9.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Baroda 22.28333 73.16889 01-05-95 9.5
+Gujarat	Vadodara	Vadodara (City and Rural)	Baroda	22.28333	73.16889	1994-05-01	01-05-94	11.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Baroda 22.28333 73.16889 01-05-94 11.1
+Gujarat	Vadodara	Vadodara (City and Rural)	Raypura	22.28194	73.09028	2003-05-20	20-05-03	51.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 20-05-03 51.6
+Gujarat	Vadodara	Vadodara (City and Rural)	Raypura	22.28194	73.09028	2002-05-20	20-05-02	52.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 20-05-02 52.9
+Gujarat	Vadodara	Vadodara (City and Rural)	Raypura	22.28194	73.09028	2001-05-20	20-05-01	48.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 20-05-01 48.6
+Gujarat	Vadodara	Vadodara (City and Rural)	Raypura	22.28194	73.09028	1998-05-01	01-05-98	29.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 01-05-98 29.1
+Gujarat	Vadodara	Vadodara (City and Rural)	Raypura	22.28194	73.09028	1997-05-01	01-05-97	32.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 01-05-97 32.6
+Gujarat	Vadodara	Vadodara (City and Rural)	Raypura	22.28194	73.09028	1996-05-01	01-05-96	29.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 01-05-96 29.0
+Gujarat	Vadodara	Vadodara (City and Rural)	Raypura	22.28194	73.09028	1994-05-01	01-05-94	47.4	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Raypura 22.28194 73.09028 01-05-94 47.4
+Gujarat	Vadodara	Vadodara (City and Rural)	Sankarda	22.43889	73.12222	2003-05-30	30-05-03	35.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-03 35.5
+Gujarat	Vadodara	Vadodara (City and Rural)	Sankarda	22.43889	73.12222	2003-05-30	30-05-03	37.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 30-05-03 37.6
+Gujarat	Vadodara	Vadodara (City and Rural)	Sankarda	22.43889	73.12222	1999-05-01	01-05-99	30.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-99 30.8
+Gujarat	Vadodara	Vadodara (City and Rural)	Sankarda	22.43889	73.12222	1999-05-01	01-05-99	32.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-99 32.2
+Gujarat	Vadodara	Vadodara (City and Rural)	Sankarda	22.43889	73.12222	1998-05-01	01-05-98	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-98 7.0
+Gujarat	Vadodara	Vadodara (City and Rural)	Sankarda	22.43889	73.12222	1998-05-01	01-05-98	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-98 7.0
+Gujarat	Vadodara	Vadodara (City and Rural)	Sankarda	22.43889	73.12222	1996-05-01	01-05-96	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-96 7.0
+Gujarat	Vadodara	Vadodara (City and Rural)	Sankarda	22.43889	73.12222	1996-05-01	01-05-96	7.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-96 7.0
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.30472	73.27167	2003-05-30	30-05-03	13.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-03 13.7
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.30472	73.27167	2002-05-30	30-05-02	13.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-02 13.5
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.30472	73.27167	2001-05-30	30-05-01	43.5	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-01 43.5
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.30472	73.27167	2000-05-30	30-05-00	12.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-05-00 12.2
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.30472	73.27167	2000-05-20	20-05-00	40.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 20-05-00 40.8
+Gujarat	Vadodara	Waghodia	Karamasiya	22.42083	73.41944	2002-05-30	30-05-02	11.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 30-05-02 11.2
+Gujarat	Vadodara	Waghodia	Karamasiya	22.42083	73.41944	1999-05-01	01-05-99	9.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 01-05-99 9.2
+Gujarat	Vadodara	Waghodia	Karamasiya	22.42083	73.41944	1998-05-01	01-05-98	4.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 01-05-98 4.3
+Gujarat	Vadodara	Waghodia	Karamasiya	22.42083	73.41944	1997-05-01	01-05-97	10.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 01-05-97 10.2
+Gujarat	Vadodara	Waghodia	Karamasiya	22.42083	73.41944	1996-05-01	01-05-96	12.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 01-05-96 12.1
+Gujarat	Vadodara	Waghodia	Karamasiya	22.42083	73.41944	1995-05-01	01-05-95	13.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Karamasiya 22.42083 73.41944 01-05-95 13.8
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	2003-05-30	30-05-03	10.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-03 10.1
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	2002-05-30	30-05-02	9.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-02 9.7
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	2001-05-30	30-05-01	11.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-05-01 11.7
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	2000-05-20	20-05-00	9.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 20-05-00 9.8
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	1999-05-01	01-05-99	8.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 01-05-99 8.2
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	1998-05-01	01-05-98	9.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 01-05-98 9.0
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	1997-05-01	01-05-97	14.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 01-05-97 14.0
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	1996-05-01	01-05-96	9.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 01-05-96 9.3
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	1995-05-01	01-05-95	8.1	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 01-05-95 8.1
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	1994-05-01	01-05-94	10.2	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 01-05-94 10.2
+Gujarat	Vadodara	Waghodia	Saidal	22.283	73.503	2002-05-30	30-05-02	7.9	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 30-05-02 7.9
+Gujarat	Vadodara	Waghodia	Saidal	22.283	73.503	2000-05-20	20-05-00	7.3	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 20-05-00 7.3
+Gujarat	Vadodara	Waghodia	Saidal	22.283	73.503	1999-05-01	01-05-99	5.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 01-05-99 5.6
+Gujarat	Vadodara	Waghodia	Saidal	22.283	73.503	1998-05-01	01-05-98	5.6	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 01-05-98 5.6
+Gujarat	Vadodara	Waghodia	Saidal	22.283	73.503	1997-05-01	01-05-97	6.0	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 01-05-97 6.0
+Gujarat	Vadodara	Waghodia	Saidal	22.283	73.503	1996-05-01	01-05-96	6.8	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 01-05-96 6.8
+Gujarat	Vadodara	Waghodia	Saidal	22.283	73.503	1994-05-01	01-05-94	7.7	pre-monsoon_1994-2003_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Saidal 22.28300 73.50300 01-05-94 7.7

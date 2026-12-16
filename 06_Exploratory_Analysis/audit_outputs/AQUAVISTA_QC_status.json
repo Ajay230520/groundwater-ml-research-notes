@@ -1,0 +1,110 @@
+{
+  "platform": "AQUAVISTA \u2014 Groundwater Intelligence Platform",
+  "research_title": "SPATIO-TEMPORAL GROUNDWATER LEVEL FORECASTING USING WAVELET-ENHANCED GRADIENT BOOSTING AND EXPLAINABLE ARTIFICIAL INTELLIGENCE (XAI)",
+  "study_area": "Vadodara District, Gujarat, India",
+  "overall_status": "REQUIRES_REVIEW",
+  "source_data": {
+    "cgwb_pdf_files_expected": 9,
+    "cgwb_pdf_files_found": 9,
+    "cgwb_source_files_exist": true,
+    "cgwb_master_rows": 802,
+    "cgwb_coordinate_locations_full_period": 69,
+    "cgwb_rows_2010_2025": 433,
+    "cgwb_coordinate_locations_2010_2025": 40,
+    "cgwb_date_min": "1994-05-01",
+    "cgwb_date_max": "2026-01-10",
+    "cgwb_missing_block_or_village_rows": 18,
+    "cgwb_conflicting_coordinate_date_groups_full_period": 77,
+    "cgwb_conflicting_rows_full_period": 154,
+    "cgwb_conflicting_coordinate_date_groups_2010_2025": 47,
+    "cgwb_conflicting_rows_2010_2025": 94,
+    "cgwb_depth_min_mbgl": 0.45,
+    "cgwb_depth_max_mbgl": 77.63,
+    "invalid_parsed_dates_all_inputs": 0,
+    "invalid_wgs84_coordinates": 0
+  },
+  "rainfall": {
+    "netcdf_expected_files": 16,
+    "netcdf_file_checks_pass": true,
+    "extracted_rows": 403236,
+    "coordinate_locations": 69,
+    "all_master_coordinate_locations_mapped": true,
+    "unique_grid_cells": 12,
+    "unique_days": 5844,
+    "date_start": "2010-01-01",
+    "date_end": "2025-12-31",
+    "missing_daily_values": 0,
+    "negative_daily_values": 0,
+    "max_daily_rainfall_at_selected_grid_cells_mm": 294.66113,
+    "max_nearest_grid_distance_km": 17.378371255100735,
+    "geographic_nearest_grid_matches": 69,
+    "geographic_nearest_grid_locations_tested": 69,
+    "source_cell_year_series_matching": 192,
+    "source_cell_year_series_tested": 192
+  },
+  "integration": {
+    "merged_rows_2010_2025": 433,
+    "all_source_observations_retained_without_row_multiplication": true,
+    "all_observations_have_rainfall_mapping": true,
+    "antecedent_features_match_recomputed_prior_windows": true,
+    "antecedent_feature_checks": {
+      "rainfall_7d_prior_mm": {
+        "matched": 433,
+        "compared": 433,
+        "status": "VERIFIED"
+      },
+      "rainfall_30d_prior_mm": {
+        "matched": 433,
+        "compared": 433,
+        "status": "VERIFIED"
+      },
+      "rainfall_60d_prior_mm": {
+        "matched": 433,
+        "compared": 433,
+        "status": "VERIFIED"
+      },
+      "rainfall_90d_prior_mm": {
+        "matched": 433,
+        "compared": 433,
+        "status": "VERIFIED"
+      }
+    }
+  },
+  "location_screening": {
+    "provisional_baseline_screen": "At least 8 unambiguous single-record coordinate dates across at least 4 years; screening only, not a sufficient model sample size.",
+    "provisional_baseline_candidate_locations": 23,
+    "regular_annual_screen": "At least 8 unambiguous dates, one measurement month, and every inter-observation gap between 330 and 400 days.",
+    "provisional_regular_annual_candidate_locations": 1,
+    "confirmed_well_ids": 0
+  },
+  "location_resolution": {
+    "status": "PROVISIONAL",
+    "rows": 18,
+    "rows_with_suggested_village": 18,
+    "within_100m_of_boundary": 1,
+    "ward_label_suggestions": 2
+  },
+  "status_labels": {
+    "source_file_presence": "VERIFIED",
+    "cgwb_record_conflicts": "REQUIRES_REVIEW",
+    "cgwb_well_identity": "NOT_AVAILABLE",
+    "rainfall_source_extraction": "VERIFIED",
+    "rainfall_representativeness": "PROVISIONAL",
+    "merged_observation_retention": "VERIFIED",
+    "wavelet_modelling_readiness": "NOT_AVAILABLE",
+    "pdf_page_level_traceability": "REQUIRES_REVIEW"
+  },
+  "warnings": [
+    "Coordinate-based location identifiers are provisional and are not confirmed CGWB well IDs.",
+    "No conflicting groundwater readings were averaged or removed.",
+    "One 77.63 mbgl value exceeds the descriptive 1.5-IQR upper fence; it is retained for source review.",
+    "A supplemental visual-coordinate PDF extractor produced zero rows for January_2026_CGWD.pdf; use the curated master for the 35 attributed rows and verify source pages.",
+    "Rainfall daily values are duplicated across coordinate locations sharing one of 12 IMD grid cells; use unique grid-cell/date records for rainfall-only summaries.",
+    "The rainfall series carries daily date labels; the source metadata does not establish within-day timing of the accumulation."
+  ],
+  "project_inventory": {
+    "files_in_inventory": 95,
+    "empty_files": 0,
+    "byte_identical_file_groups": 13
+  }
+}

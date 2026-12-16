@@ -1,0 +1,48 @@
+AQUAVISTA — CGWB Vadodara data audit (v1)
+Generated from the two user-uploaded CSV files:
+- AQUAVISTA_CGWB_Vadodara_MASTER_raw.csv
+- AQUAVISTA_CGWB_QC_review.csv
+
+SCOPE AND LIMITATION
+This is a structural and consistency audit of the supplied CSV export. It is NOT a verification against the original CGWB PDF pages or an official CGWB station registry. The 802 rows are the records present in the uploaded master CSV, not a claim about the complete number of CGWB observations.
+
+RECORD COUNTS
+- Master rows: 802
+- Rows in supplied QC file: 30
+- Exact full-row duplicates in master: 3 (removed only from clean candidate)
+- Clean candidate rows: 799
+- Rows with missing block and village: 18
+- Coordinate/date duplicate groups: 83
+- Coordinate/date groups with differing water-level values: 77
+- Coordinate/date groups with repeated same water-level value: 6
+- Rows participating in coordinate/date duplicate groups: 166
+- Invalid numeric latitude/longitude ranges: 0
+- Water levels <= 0 m: 0
+- Water levels > 100 m: 0
+- Rows outside a broad screening bbox (21.5–22.8 N, 72.8–73.8 E): 1
+
+TEMPORAL COVERAGE
+- Parsed date range: 1994-05-01 to 2026-01-10
+- The records are seasonal/irregular observations, not a daily groundwater time series.
+- Do not interpolate daily groundwater labels from these rows.
+
+WATER-LEVEL RANGE
+- Minimum: 0.45 m
+- Median: 13.31 m
+- Maximum: 77.63 m
+- Interpret as depth below ground level (mbgl) only if the source PDF confirms this convention.
+
+IMPORTANT FINDINGS / ACTIONS
+1. Only 3 exact full-row duplicate copies were removed in the clean candidate. The original raw file is unchanged.
+2. Conflicting values at the same rounded latitude/longitude/date are NOT resolved. There are 77 such groups. They may represent multiple wells sharing rounded coordinates, source transcription issues, or identity collisions. Do not average or choose one without source/station verification.
+3. Eighteen January 2026 rows have coordinates and water-level values but missing block/village names. They are retained in the clean candidate and listed separately for review.
+4. One record lies outside the broad screening bounding box: Padra / Chokari, 23.22111 N, 72.93111 E, 2025-01-10, 15.02 m. This bbox is only a screening check, not an authoritative district boundary. Verify the original page and coordinate.
+5. No physically impossible numeric lat/lon values or water levels <=0 or >100 m were detected by these basic checks. This does not prove readings are correct.
+6. The supplied QC file contains 30 rows; it includes the 18 missing-name rows and 12 rows from a duplicate/identity issue in the 1994–2003 pre-monsoon source. The expanded duplicate review is based on the full master.
+
+RECOMMENDED USE
+- Treat clean_candidate as a provisional analysis input only, not a validated final dataset.
+- Keep source_pdf and raw_extracted_line for provenance.
+- Do not build a single long-term station time series from coordinates alone. First resolve station identity, especially repeated coordinates with multiple names/values.
+- Do not train daily prediction models from these seasonal/irregular labels. Define a next-observation or seasonal prediction target after station identities and observation cadence are validated.
+- Preserve the original raw CSV as immutable source data.

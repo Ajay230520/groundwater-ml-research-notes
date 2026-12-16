@@ -1,0 +1,2 @@
+state,district,block,village,latitude,longitude,observation_date,observation_date_raw,water_level_mbgl,source_pdf,name_parse_status,raw_extracted_line,observation_date_parsed
+Gujarat,Vadodara,Padra,Chokari,23.22111,72.93111,2025-01-10,10-01-25,15.02,January_WL_1994-2025_CGWD.pdf,parsed,Gujarat Vadodara Padra Chokari 23.22111 72.93111 10-01-25 15.02,2025-01-10

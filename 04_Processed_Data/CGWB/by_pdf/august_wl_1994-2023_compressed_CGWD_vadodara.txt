@@ -1,0 +1,20 @@
+AQUAVISTA Vadodara rows attributed to august_wl_1994-2023_compressed_CGWD.pdf
+Rows in curated master: 15
+Source PDF page numbers are not present in the curated master; these are not page-level transcriptions.
+
+state	district	block	village	latitude	longitude	observation_date	observation_date_raw	water_level_mbgl	source_pdf	name_parse_status	raw_extracted_line
+Gujarat	Vadodara	Dabhoi	Vega	22.159	73.413	2023-08-30	30-08-23	3.1	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Dabhoi Vega 22.15900 73.41300 30-08-23 3.1
+Gujarat	Vadodara	Padra	Chitral	22.18	72.95	2023-08-30	30-08-23	20.2	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Padra Chitral 22.18000 72.95000 30-08-23 20.2
+Gujarat	Vadodara	Padra	Ghayaji	22.233	73.054	2023-08-30	30-08-23	21.1	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Padra Ghayaji 22.23300 73.05400 30-08-23 21.1
+Gujarat	Vadodara	Savli	Chhaliyar	22.69198	73.29089	2023-08-30	30-08-23	5.9	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Savli Chhaliyar 22.69198 73.29089 30-08-23 5.9
+Gujarat	Vadodara	Savli	Juna Samalya	22.504	73.283	2023-08-30	30-08-23	12.7	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Savli Juna Samalya 22.50400 73.28300 30-08-23 12.7
+Gujarat	Vadodara	Savli	Sankheda	22.53889	73.175	2023-08-30	30-08-23	19.4	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Savli Sankheda 22.53889 73.17500 30-08-23 19.4
+Gujarat	Vadodara	Savli	Tundav	22.483	73.203	2023-08-30	30-08-23	12.1	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Savli Tundav 22.48300 73.20300 30-08-23 12.1
+Gujarat	Vadodara	Savli	Vejpur	22.747	73.356	2023-08-30	30-08-23	4.3	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Savli Vejpur 22.74700 73.35600 30-08-23 4.3
+Gujarat	Vadodara	Shinor	Sinor	21.9125	73.34167	2023-08-30	30-08-23	22.7	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Shinor Sinor 21.91250 73.34167 30-08-23 22.7
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.30472	73.27167	2023-08-30	30-08-23	5.5	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.30472 73.27167 30-08-23 5.5
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.293	73.198	2023-08-30	30-08-23	3.9	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.29300 73.19800 30-08-23 3.9
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadodara	22.269	73.213	2023-08-30	30-08-23	3.6	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Vadodara 22.26900 73.21300 30-08-23 3.6
+Gujarat	Vadodara	Vadodara (City and Rural)	Vadshala	22.163	73.169	2023-08-30	30-08-23	17.0	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Vadodara(City And Rural)Vadshala 22.16300 73.16900 30-08-23 17.0
+Gujarat	Vadodara	Waghodia	Chella Karamsiya	22.4	73.43	2023-08-30	30-08-23	2.0	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Chella Karamsiya 22.40000 73.43000 30-08-23 2.0
+Gujarat	Vadodara	Waghodia	Patiyapura	22.275	73.44167	2023-08-30	30-08-23	5.1	august_wl_1994-2023_compressed_CGWD.pdf	parsed	Gujarat Vadodara Waghodia Patiyapura 22.27500 73.44167 30-08-23 5.1

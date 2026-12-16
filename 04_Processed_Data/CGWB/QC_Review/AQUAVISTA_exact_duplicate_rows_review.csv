@@ -1,0 +1,7 @@
+state,district,block,village,latitude,longitude,observation_date,observation_date_raw,water_level_mbgl,source_pdf,name_parse_status,raw_extracted_line,observation_date_parsed
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,1996-05-01,01-05-96,7.0,pre-monsoon_1994-2003_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 01-05-96 7.0,1996-05-01
+Gujarat,Vadodara,Karjan,Handod,22.074,73.046,1996-05-01,01-05-96,7.0,pre-monsoon_1994-2003_CGWD.pdf,parsed,Gujarat Vadodara Karjan Handod 22.07400 73.04600 01-05-96 7.0,1996-05-01
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,1998-05-01,01-05-98,7.0,pre-monsoon_1994-2003_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-98 7.0,1998-05-01
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,1998-05-01,01-05-98,7.0,pre-monsoon_1994-2003_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-98 7.0,1998-05-01
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,1996-05-01,01-05-96,7.0,pre-monsoon_1994-2003_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-96 7.0,1996-05-01
+Gujarat,Vadodara,Vadodara (City and Rural),Sankarda,22.43889,73.12222,1996-05-01,01-05-96,7.0,pre-monsoon_1994-2003_CGWD.pdf,parsed,Gujarat Vadodara Vadodara(City And Rural)Sankarda 22.43889 73.12222 01-05-96 7.0,1996-05-01

@@ -1,0 +1,451 @@
+
+================================================================================
+FILE: August_WL_1994-2025_CGWD.pdf
+
+--- PDF PAGE 2148 ---
+                               August month Depth to Water Level (In mbgl) Data of Unconfined Aquifer
+STATE_UT             DISTRICT               BLOCK               VILLAGE_NA               LATITUDE  LONGITUDE        Date   WL(mbgl)
+Gujarat                 Tapi                     Valod                 Valod                      21.05000     73.26667    30-08-19          2.3
+Gujarat                 Tapi                      Vyara                  Bedchit                    20.95000     73.35100    30-08-19          2.3
+Gujarat                 Tapi                      Vyara                Chapawadi                 21.17602     73.38923    30-08-19          2.4
+Gujarat                 Tapi                      Vyara                   Karanjvel                   21.01278     73.45806    30-08-19          2.1
+Gujarat                 Tapi                      Vyara                 Motichher                  21.21250     73.36222    30-08-19          0.2
+Gujarat                 Tapi                      Vyara                 Vyara                      21.10800     73.39600    30-08-19          3.1
+Gujarat               Vadodara                Dabhoi              Amreshwar                 22.22827     73.47773    30-08-19          1.5
+Gujarat               Vadodara                Dabhoi               Vega                      22.15900     73.41300    30-08-19          2.8
+Gujarat               Vadodara                  Karjan               Handod                    22.07400     73.04600    30-08-19        34.5
+Gujarat               Vadodara                 Padra                     Chitral                     22.18000     72.95000    30-08-19        24.6
+Gujarat               Vadodara                 Padra                  Ghayaji                    22.23300     73.05400    30-08-19        21.4
+Gujarat               Vadodara                     Savli                    Chhaliyar                   22.69198     73.29089    30-08-19        24.2
+Gujarat               Vadodara                     Savli                  Juna Samalya               22.50400     73.28300    30-08-19        12.1
+Gujarat               Vadodara                     Savli                 Tundav                    22.48300     73.20300    30-08-19          6.3
+Gujarat               Vadodara                     Savli                   Vejpur                     22.74700     73.35600    30-08-19          0.8
+Gujarat               Vadodara                  Vadodara(City And Rural)Vadodara                  22.30472     73.27167    30-08-19          5.1
+Gujarat               Vadodara                  Vadodara(City And Rural)Vadodara                  22.29300     73.19800    30-08-19          2.7
+Gujarat               Vadodara                  Vadodara(City And Rural)Vadodara                  22.26900     73.21300    30-08-19          7.4
+Gujarat               Vadodara                  Vadodara(City And Rural)Vadodara                  22.26900     73.21300    30-08-19          2.4
+Gujarat               Vadodara               Waghodia               Chella Karamsiya            22.40000     73.43000    30-08-19          0.6
+Gujarat               Vadodara               Waghodia              Patiyapura                  22.27500     73.44167    30-08-19          2.4
+Gujarat               Vadodara               Waghodia               Saidal                      22.28300     73.50300    30-08-19          0.9
+Gujarat               Vadodara               Waghodia             Vaghodia                   22.36000     73.38000    30-08-19          0.1
+Gujarat                Valsad                  Dharampur          Awadha                    20.51667     73.28750    30-08-19          0.4
+Gujarat                Valsad                  Dharampur           Dharampur                 20.53083     73.16250    30-08-19        11.0
+Gujarat                Valsad                  Dharampur           Dharampur                 20.53600     73.17100    30-08-19          2.9
+Gujarat                Valsad                  Dharampur            Lakadmal                   20.47000     73.16000    30-08-19          1.9
+Gujarat                Valsad                   Kaprada               Chavshala                  20.32800     73.32600    30-08-19          0.6
+Gujarat                Valsad                   Kaprada                    Fali                        20.31300     73.37600    30-08-19          0.2
+Gujarat                Valsad                   Kaprada             Huda                      20.30748     73.40823    30-08-19          0.1
+Gujarat                Valsad                   Kaprada               Kaparda                    20.34167     73.21667    30-08-19          2.4
+Gujarat                Valsad                   Kaprada            Mandwa                   20.36667     73.17500    30-08-19          7.2
+Gujarat                Valsad                   Kaprada             Nanaponda                 20.41000     73.12000    30-08-19          2.9
+Gujarat                Valsad                      Pardi                Karwad                    20.36250     72.97500    30-08-19          1.0
+Gujarat                Valsad                      Pardi               Udwada                    20.46361     72.91806    30-08-19          0.5
+Gujarat                Valsad                      Pardi                  Vapi                       20.38687     72.90444    30-08-19          2.0
+Gujarat                Valsad                 Umbergaon             Dahli                      20.27441     72.88456    30-08-19          1.7
+Gujarat                Valsad                 Umbergaon           Kanadu                    20.32500     72.84167    30-08-19          1.6
+Gujarat                Valsad                 Umbergaon         Tumb                      20.21667     72.84167    30-08-19          2.0
+Gujarat                Valsad                 Umbergaon          Umargaon                  20.19167     72.75000    30-08-19          3.5
+Gujarat                Valsad                    Valsad                 Dungri                     20.68861     72.94944    30-08-19          1.7
+Gujarat                Valsad                    Valsad                 Muli                       20.63333     73.02500    30-08-19          1.4
+
+--- PDF PAGE 1567 ---
+                               August month Depth to Water Level (In mbgl) Data of Unconfined Aquifer
+STATE_UT             DISTRICT               BLOCK               VILLAGE_NA               LATITUDE  LONGITUDE        Date   WL(mbgl)
+Gujarat                 Tapi                     Valod                   Kelkui                      21.04194     73.32333    30-08-21          1.7
+Gujarat                 Tapi                     Valod                 Valod                      21.05000     73.26667    30-08-21          3.4
+Gujarat                 Tapi                      Vyara                  Bedchit                    20.95000     73.35100    30-08-21          3.7
+Gujarat                 Tapi                      Vyara                Chapawadi                 21.17602     73.38923    30-08-21          4.6
+Gujarat                 Tapi                      Vyara                   Karanjvel                   21.01278     73.45806    30-08-21          3.2
+Gujarat                 Tapi                      Vyara                 Motichher                  21.21250     73.36222    30-08-21          2.2
+Gujarat                 Tapi                      Vyara                 Vyara                      21.10800     73.39600    30-08-21          2.2
+Gujarat               Vadodara                Dabhoi              Amreshwar                 22.22827     73.47773    30-08-21          2.1
+Gujarat               Vadodara                Dabhoi               Vega                      22.15900     73.41300    30-08-21          5.9
+Gujarat               Vadodara                 Padra                     Chitral                     22.18000     72.95000    30-08-21        22.2
+Gujarat               Vadodara                 Padra                  Ghayaji                    22.23300     73.05400    30-08-21        20.9
+Gujarat               Vadodara                 Padra               Masor                     22.14000     72.91000    30-08-21        10.8
+Gujarat               Vadodara                     Savli                    Chhaliyar                   22.69198     73.29089    30-08-21        24.9
+Gujarat               Vadodara                     Savli                  Juna Samalya               22.50400     73.28300    30-08-21          9.0
+Gujarat               Vadodara                     Savli                 Sankheda                  22.53889     73.17500    30-08-21        22.1
+Gujarat               Vadodara                     Savli                 Tundav                    22.48300     73.20300    30-08-21          8.2
+Gujarat               Vadodara                     Savli                   Vejpur                     22.74700     73.35600    30-08-21          1.6
+Gujarat               Vadodara                  Shinor                  Sinor                      21.91250     73.34167    30-08-21        22.9
+Gujarat               Vadodara                  Vadodara(City And Rural)Vadodara                  22.30472     73.27167    30-08-21          6.8
+Gujarat               Vadodara                  Vadodara(City And Rural)Vadodara                  22.29300     73.19800    30-08-21          5.9
+Gujarat               Vadodara                  Vadodara(City And Rural)Vadodara                  22.26900     73.21300    30-08-21          6.4
+Gujarat               Vadodara                  Vadodara(City And Rural)Vadodara                  22.26900     73.21300    30-08-21          2.3
+Gujarat               Vadodara               Waghodia               Chella Karamsiya            22.40000     73.43000    30-08-21          2.0
+Gujarat               Vadodara               Waghodia              Patiyapura                  22.27500     73.44167    30-08-21          6.8
+Gujarat               Vadodara               Waghodia               Saidal                      22.28300     73.50300    30-08-21          0.7
+Gujarat                Valsad                  Dharampur          Awadha                    20.51667     73.28750    30-08-21          2.4
+Gujarat                Valsad                  Dharampur           Dharampur                 20.53083     73.16250    30-08-21          9.8
+Gujarat                Valsad                  Dharampur           Dharampur                 20.53600     73.17100    30-08-21          4.0
+Gujarat                Valsad                   Kaprada               Chavshala                  20.32800     73.32600    30-08-21          2.0
+Gujarat                Valsad                   Kaprada                    Fali                        20.31300     73.37600    30-08-21          0.4
+Gujarat                Valsad                   Kaprada               Kaparda                    20.34167     73.21667    30-08-21          2.3
+Gujarat                Valsad                   Kaprada            Mandwa                   20.36583     73.18000    30-08-21          3.6
+Gujarat                Valsad                   Kaprada             Nanaponda                 20.41000     73.12000    30-08-21          4.0
+Gujarat                Valsad                      Pardi                Karwad                    20.36250     72.97500    30-08-21          2.7
+Gujarat                Valsad                      Pardi               Udwada                    20.46361     72.91806    30-08-21          2.6
+Gujarat                Valsad                      Pardi                  Vapi                       20.38687     72.90444    30-08-21          2.3
+Gujarat                Valsad                 Umbergaon             Dahli                      20.27441     72.88456    30-08-21          1.8
+Gujarat                Valsad                 Umbergaon           Kanadu                    20.32500     72.84167    30-08-21          3.8
+Gujarat                Valsad                 Umbergaon         Tumb                      20.21667     72.84167    30-08-21          1.5
+Gujarat                Valsad                 Umbergaon          Umargaon                  20.19167     72.75000    30-08-21          1.9
+Gujarat                Valsad                    Valsad                 Dungri                     20.68861     72.94944    30-08-21          5.0
+Gujarat                Valsad                    Valsad                 Muli                       20.63333     73.02500    30-08-21          1.2
+
+================================================================================
+FILE: January_WL_1994-2025_CGWD.pdf
+
+--- PDF PAGE 2122 ---
+                                January month Depth to Water Level (In mbgl) Data of Unconfined Aquifer
+STATE_UT               DISTRICT              BLOCK              VILLAGE               LATITUDE   LONGITUDE     Date   WL(mbgl)
+Gujarat                   Tapi                     Vyara                  Karanjvel                   21.01278     73.45806  10-01-20           6.9
+Gujarat                   Tapi                     Vyara                Motichher                  21.21250     73.36222  10-01-20           1.9
+Gujarat                   Tapi                     Vyara                Vyara                      21.10800     73.39600  10-01-20           3.9
+Gujarat                Vadodara               Dabhoi             Amreshwar                 22.22827     73.47773  10-01-20           2.0
+Gujarat                Vadodara               Dabhoi              Vega                      22.15900     73.41300  10-01-20           4.6
+Gujarat                Vadodara                Padra                    Chitral                     22.18000     72.95000  10-01-20          24.9
+Gujarat                Vadodara                Padra                 Ghayaji                    22.23300     73.05400  10-01-20          24.0
+Gujarat                Vadodara                    Savli                   Chhaliyar                   22.69198     73.29089  10-01-20          24.7
+Gujarat                Vadodara                    Savli                 Juna Samalya               22.50400     73.28300  10-01-20          10.1
+Gujarat                Vadodara                    Savli                Tundav                    22.48300     73.20300  10-01-20           4.9
+Gujarat                Vadodara                    Savli                  Vejpur                     22.74700     73.35600  10-01-20           1.1
+Gujarat                Vadodara                 Vadodara(City And RuraSankarda                   22.43889     73.12222  10-01-20          27.1
+Gujarat                Vadodara                 Vadodara(City And RuraVadodara                  22.26900     73.21300  10-01-20           4.2
+Gujarat                Vadodara                 Vadodara(City And RuraVadodara                  22.29300     73.19800  10-01-20           3.6
+Gujarat                Vadodara                 Vadodara(City And RuraVadodara                  22.30472     73.27167  10-01-20           4.4
+Gujarat                Vadodara                 Vadodara(City And RuraVadodara                  22.26900     73.21300  10-01-20           0.4
+Gujarat                Vadodara              Waghodia              Chella Karamsiya            22.40000     73.43000  10-01-20           2.1
+Gujarat                Vadodara              Waghodia            Karamasiya                 22.42083     73.41944  10-01-20          13.2
+Gujarat                Vadodara              Waghodia             Patiyapura                 22.27500     73.44167  10-01-20           5.8
+Gujarat                Vadodara              Waghodia            Vaghodia                   22.36000     73.38000  10-01-20           3.5
+Gujarat                  Valsad                 Dharampur         Awadha                    20.51667     73.28750  10-01-20           1.9
+Gujarat                  Valsad                 Dharampur          Dharampur                 20.53083     73.16250  10-01-20          13.6
+Gujarat                  Valsad                 Dharampur          Dharampur                 20.53600     73.17100  10-01-20           6.6
+Gujarat                  Valsad                 Dharampur           Lakadmal                   20.47000     73.16000  10-01-20           4.7
+Gujarat                  Valsad                  Kaprada              Chavshala                  20.32800     73.32600  10-01-20           1.4
+Gujarat                  Valsad                  Kaprada                   Fali                        20.31300     73.37600  10-01-20           7.7
+Gujarat                  Valsad                  Kaprada            Huda                      20.30748     73.40823  10-01-20           1.1
+Gujarat                  Valsad                  Kaprada              Kaparda                    20.34167     73.21667  10-01-20           2.6
+Gujarat                  Valsad                  Kaprada            Nanaponda                 20.41000     73.12000  10-01-20           8.0
+Gujarat                  Valsad                     Pardi               Karwad                    20.36250     72.97500  10-01-20           4.3
+Gujarat                  Valsad                     Pardi              Udwada                    20.46361     72.91806  10-01-20           4.0
+Gujarat                  Valsad                     Pardi                 Vapi                       20.38687     72.90444  10-01-20           9.4
+Gujarat                  Valsad                Umbergaon            Dahli                      20.27441     72.88456  10-01-20           4.0
+Gujarat                  Valsad                Umbergaon          Kanadu                    20.32500     72.84167  10-01-20           6.7
+Gujarat                  Valsad                Umbergaon         Tumb                      20.21667     72.84167  10-01-20           2.7
+Gujarat                  Valsad                Umbergaon         Umargaon                  20.19167     72.75000  10-01-20           4.3
+Gujarat                  Valsad                   Valsad                Dungri                     20.68861     72.94944  10-01-20           6.8
+Gujarat                  Valsad                   Valsad                Muli                       20.63333     73.02500  10-01-20           2.9
+
+--- PDF PAGE 1715 ---
+                                January month Depth to Water Level (In mbgl) Data of Unconfined Aquifer
+STATE_UT               DISTRICT              BLOCK              VILLAGE               LATITUDE   LONGITUDE     Date   WL(mbgl)
+Gujarat                   Tapi                    Uchchhal             Uchchhal                   21.17194     73.76917  10-01-21           6.7
+Gujarat                   Tapi                    Uchchhal             Vadade-Khurd              21.25167     73.81694  10-01-21           0.9
+Gujarat                   Tapi                     Valod                  Kelkui                     21.04194     73.32333  10-01-21           2.8
+Gujarat                   Tapi                     Valod                Valod                      21.05000     73.26667  10-01-21           5.8
+Gujarat                   Tapi                     Vyara               Chapawadi                 21.17602     73.38923  10-01-21           3.1
+Gujarat                   Tapi                     Vyara                  Karanjvel                   21.01278     73.45806  10-01-21           7.1
+Gujarat                   Tapi                     Vyara                Motichher                  21.21250     73.36222  10-01-21           2.2
+Gujarat                   Tapi                     Vyara                Vyara                      21.10800     73.39600  10-01-21           4.0
+Gujarat                Vadodara               Dabhoi             Amreshwar                 22.22827     73.47773  10-01-21           1.5
+Gujarat                Vadodara               Dabhoi              Vega                      22.15900     73.41300  10-01-21           5.5
+Gujarat                Vadodara                Padra                    Chitral                     22.18000     72.95000  10-01-21          21.2
+Gujarat                Vadodara                Padra                 Ghayaji                    22.23300     73.05400  10-01-21          22.4
+Gujarat                Vadodara                Padra              Masor                     22.14000     72.91000  10-01-21           9.5
+Gujarat                Vadodara                    Savli                   Chhaliyar                   22.69198     73.29089  10-01-21          25.5
+Gujarat                Vadodara                    Savli                 Juna Samalya               22.50400     73.28300  10-01-21          12.4
+Gujarat                Vadodara                    Savli                Sankheda                  22.53889     73.17500  10-01-21          26.4
+Gujarat                Vadodara                    Savli                Tundav                    22.48300     73.20300  10-01-21           4.6
+Gujarat                Vadodara                    Savli                  Vejpur                     22.74700     73.35600  10-01-21           1.9
+Gujarat                Vadodara                 Shinor                 Sinor                      21.91250     73.34167  10-01-21          22.1
+Gujarat                Vadodara                 Vadodara(City And RuraVadodara                  22.26900     73.21300  10-01-21           5.4
+Gujarat                Vadodara                 Vadodara(City And RuraVadodara                  22.29300     73.19800  10-01-21           4.1
+Gujarat                Vadodara                 Vadodara(City And RuraVadodara                  22.30472     73.27167  10-01-21          12.5
+Gujarat                Vadodara                 Vadodara(City And RuraVadodara                  22.26900     73.21300  10-01-21           3.7
+Gujarat                Vadodara              Waghodia              Chella Karamsiya            22.40000     73.43000  10-01-21           1.7
+Gujarat                Vadodara              Waghodia            Karamasiya                 22.42083     73.41944  10-01-21          13.2
+Gujarat                Vadodara              Waghodia             Patiyapura                 22.27500     73.44167  10-01-21           5.2
+Gujarat                  Valsad                 Dharampur         Awadha                    20.51667     73.28750  10-01-21           1.1
+Gujarat                  Valsad                 Dharampur          Dharampur                 20.53083     73.16250  10-01-21           9.8
+Gujarat                  Valsad                 Dharampur          Dharampur                 20.53600     73.17100  10-01-21           4.9
+Gujarat                  Valsad                  Kaprada              Chavshala                  20.32800     73.32600  10-01-21           1.1
+Gujarat                  Valsad                  Kaprada                   Fali                        20.31300     73.37600  10-01-21           2.7
+Gujarat                  Valsad                  Kaprada              Kaparda                    20.34167     73.21667  10-01-21           2.7
+Gujarat                  Valsad                  Kaprada            Nanaponda                 20.41000     73.12000  10-01-21           7.8
+Gujarat                  Valsad                     Pardi               Karwad                    20.36250     72.97500  10-01-21           5.0
+Gujarat                  Valsad                     Pardi              Udwada                    20.46361     72.91806  10-01-21           3.0
+Gujarat                  Valsad                     Pardi                 Vapi                       20.38687     72.90444  10-01-21           9.2
+Gujarat                  Valsad                Umbergaon            Dahli                      20.27441     72.88456  10-01-21           2.9
+Gujarat                  Valsad                Umbergaon          Kanadu                    20.32500     72.84167  10-01-21           6.0
+
+================================================================================
+FILE: post-monsoon_wl_1994-2023_compressed_CGWD.pdf
+
+--- PDF PAGE 1 ---
+                                    Post-monsoon Depth to Water Level Data (in mbgl) of Unconfined Aquifer
+STATE_UT                     DISTRICT                    BLOCK              VILLAGE                   LATITUDE  LONGITUDE Date     WL (in mbgl)
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur             Durgapur                      13.27653   93.02364    30-11-23            0.7
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur              Keralapuram                   13.25880   93.01351    30-11-23            1.5
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur               Kishorinagar (Parangara)         13.16304   92.88391    30-11-23            0.8
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur              Laxmipur                      13.28734   92.96403    30-11-23            0.4
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur             Milangram                     13.31475   92.94309    30-11-23            0.4
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur            Mohanpur                     12.95416   92.83137    30-11-23            0.9
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur            Nabagram                     13.15547   92.94909    30-11-23            0.6
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur               Rest Camp                     12.83283   92.85931    30-11-23            0.2
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur              Shibpur                       13.24783   93.04183    30-11-23            0.5
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur               Sitanagar                      13.22610   92.93593    30-11-23            1.6
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur               Srinagar                       13.13992   92.86877    30-11-23            0.6
+Andaman And Nicobar Islands    North And Middle Andaman        Diglipur             Subhasgram                   13.24321   92.96616    30-11-23            0.7
+Andaman And Nicobar Islands    North And Middle Andaman      Mayabunder          Basantipur                     12.75785   92.87368    30-11-23            0.5
+Andaman And Nicobar Islands    North And Middle Andaman      Mayabunder         Dhobidera (Mayabunder)        12.90992   92.89924    30-11-23            0.8
+Andaman And Nicobar Islands    North And Middle Andaman      Mayabunder          Haribay                       13.00225   92.84416    30-11-23            0.9
+Andaman And Nicobar Islands    North And Middle Andaman      Mayabunder          Joypur                        12.69821   92.88089    30-11-23            0.5
+Andaman And Nicobar Islands    North And Middle Andaman      Mayabunder         Pahalgaon                     12.83927   92.85315    30-11-23            2.4
+Andaman And Nicobar Islands    North And Middle Andaman      Mayabunder         Swadeshnagar                  12.65080   92.89235    30-11-23            0.6
+Andaman And Nicobar Islands    North And Middle Andaman      Mayabunder         Tugapur No. 8                  12.81959   92.82239    30-11-23            0.3
+Andaman And Nicobar Islands    North And Middle Andaman      Mayabunder        Webi (Debipur)                 12.86690   92.87203    30-11-23            0.0
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat                Bakultala                      12.50434   92.85770    30-11-23            0.1
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat               Baratang (Nilambur)             12.16828   92.76700    30-11-23            0.5
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat               Betapur                       12.61894   92.94165    30-11-23            0.4
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat              Kadamtala                     12.34875   92.77499    30-11-23            0.2
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat               Kausalyanagar                  12.52843   92.81888    30-11-23            0.8
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat              Long Island                    12.36533   92.92480    30-11-23            1.7
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat              Long Island                    12.36440   92.92368    30-11-23            0.0
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat              Long Island (Forest Area)         12.36674   92.92314    30-11-23            1.3
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat              Long Island (Secon.School        12.36705   92.91762    30-11-23            0.3
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat              Nimbutala                     12.49458   92.95422    30-11-23            0.8
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat             Padmanavapuram              12.60627   92.94925    30-11-23            0.5
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat               Parnashala                     12.52436   92.90434    30-11-23            0.1
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat                Phooltala Basti                 12.41179   92.76292    30-11-23            0.3
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat                Porlobjig5                     12.49596   92.78128    30-11-23            1.8
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat              Rangat                        12.50574   92.91081    30-11-23            0.5
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat              South Creek (Sundergarh)        12.18687   92.79193    30-11-23            1.6
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat                Tikadera                       12.52278   92.81395    30-11-23            2.2
+Andaman And Nicobar Islands    North And Middle Andaman      Rangat                Uttara                         12.32802   92.79011    30-11-23            0.1
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Annikat                       11.70746   92.64822    30-11-23            1.2
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Bindraban                     11.72202   92.66738    30-11-23            0.6
+
+--- PDF PAGE 2 ---
+                                    Post-monsoon Depth to Water Level Data (in mbgl) of Unconfined Aquifer
+STATE_UT                     DISTRICT                    BLOCK              VILLAGE                   LATITUDE  LONGITUDE Date     WL (in mbgl)
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Burmanala                     11.55795   92.72936    30-11-23            1.3
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Chouldari 1                    11.63123   92.66697    30-11-23            1.4
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Dhannikhari                    11.61261   92.66714    30-11-23            0.7
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj             Ferrarganj                     11.71748   92.65310    30-11-23            0.4
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Garacharma                    11.61367   92.70953    30-11-23            1.5
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Gupta Para                    11.55985   92.65871    30-11-23            3.1
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Hasmatabad                   11.59441   92.64553    30-11-23            0.9
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Herbertabad                   11.70821   92.61507    30-11-23            0.7
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj          Hope Town (Maremon Temple)   11.69808   92.72716    30-11-23            1.6
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj          Knoppuram                    11.73669   92.70692    30-11-23            0.6
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj         Mamyo                       11.59790   92.63302    30-11-23            1.1
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Manglutan                     11.57139   92.66021    30-11-23            1.2
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Manjeri                       11.53932   92.65018    30-11-23            1.7
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Mannarghat                   11.76847   92.70612    30-11-23            1.7
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Mile Tilak                      11.79471   92.65571    30-11-23            0.6
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Mithakhari                     11.66814   92.67338    30-11-23            0.6
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj          Mount Harriyat                 11.71938   92.73260    30-11-23            2.7
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj          Namunagar                    11.69051   92.68016    30-11-23            0.9
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Nayashahar                    11.57903   92.67667    30-11-23            1.1
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Ograbraj                       11.65549   92.66119    30-11-23            0.9
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj             Port Mout                     11.64332   92.65986    30-11-23            1.5
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Shoal Bay 12 No.                11.84722   92.73028    30-11-23            0.4
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Shoal Bay 15 No.                11.86563   92.73643    30-11-23            0.6
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Shoal Bay 8 No.                 11.81333   92.71722    30-11-23            0.6
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj            Stuwartganj                    11.72419   92.70971    30-11-23            0.6
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj              Tirur                          11.73380   92.61555    30-11-23            0.9
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Tushnabad                     11.67910   92.63615    30-11-23            0.4
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj          Wandur 2                      11.58775   92.61657    30-11-23            1.3
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Wimberleyganj                 11.74035   92.70723    30-11-23            1.7
+Andaman And Nicobar Islands    South Andamans                  Ferrargunj           Wrightmyo                    11.77928   92.70872    30-11-23            1.7
+Andaman And Nicobar Islands    South Andamans                 Prothrapur          6 No. Forest Camp              12.00802   92.96710    30-11-23            1.8
+Andaman And Nicobar Islands    South Andamans                 Prothrapur            Austinabad(Port Blair)           11.63509   92.73469    30-11-23            0.3
+Andaman And Nicobar Islands    South Andamans                 Prothrapur           Bambooflat                    11.70551   92.71503    30-11-23            0.8
+Andaman And Nicobar Islands    South Andamans                 Prothrapur           Bharatpur                     11.83322   93.04705    30-11-23            2.0
+Andaman And Nicobar Islands    South Andamans                 Prothrapur           Bharatpur                     11.83035   93.03839    30-11-23            1.2
+Andaman And Nicobar Islands    South Andamans                 Prothrapur            Brichganj                      11.61501   92.73770    30-11-23            1.4
+Andaman And Nicobar Islands    South Andamans                 Prothrapur           Brookshabad (Port Blair)         11.63799   92.74037    30-11-23            0.2
+Andaman And Nicobar Islands    South Andamans                 Prothrapur             Calicut                        11.60738   92.72644    30-11-23            1.3
+Andaman And Nicobar Islands    South Andamans                 Prothrapur            Chidiyatapu                    11.50331   92.70186    30-11-23            2.2
+Andaman And Nicobar Islands    South Andamans                 Prothrapur           Corbyn'S Cove (Port Blair)        11.64253   92.74598    30-11-23            0.3
+
+================================================================================
+FILE: pre-monsoon_1994-2003_CGWD.pdf
+
+--- PDF PAGE 1 ---
+                     Depth to Water Level (in mbgl) of unconfind data Pre-Monsoon 1994-2003
+STATE_UT                    DISTRICT                    BLOCK              VILLAGE                 LATITUDE    LONGITUDE     Date     DTWL
+Andaman & Nicobar Islands     North And Middle Andaman        Diglipur               Rest Camp                     12.83283        92.85931   30-04-03        1.7
+Andaman & Nicobar Islands     North And Middle Andaman        Diglipur               Rest Camp                     12.83283        92.85931   30-04-01        1.9
+Andaman & Nicobar Islands     North And Middle Andaman        Diglipur               Rest Camp                     12.83283        92.85931   30-04-00        0.2
+Andaman & Nicobar Islands     North And Middle Andaman      Mayabunder          Dhobidera (Mayabunder)        12.90992        92.89924   30-04-03        2.9
+Andaman & Nicobar Islands     North And Middle Andaman      Mayabunder          Dhobidera (Mayabunder)        12.90992        92.89924   30-04-01        3.8
+Andaman & Nicobar Islands     North And Middle Andaman      Mayabunder          Dhobidera (Mayabunder)        12.90992        92.89924   30-04-00        3.4
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat                 Bakultala                      12.50434        92.85770   30-04-03        0.8
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat                 Bakultala                      12.50434        92.85770   30-04-01        1.0
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat                 Bakultala                      12.50434        92.85770   30-04-00        0.7
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat               Kausalyanagar                 12.52843        92.81888   30-04-03        1.9
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat               Kausalyanagar                 12.52843        92.81888   30-04-01        2.0
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat               Kausalyanagar                 12.52843        92.81888   30-04-00        2.1
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat               Nimbutala                     12.49458        92.95422   30-04-03        1.2
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat               Nimbutala                     12.49458        92.95422   30-04-01        2.8
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat               Nimbutala                     12.49458        92.95422   30-04-00        1.4
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat             Padmanavapuram              12.60627        92.94925   30-04-03        3.6
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat             Padmanavapuram              12.60627        92.94925   30-04-01        4.3
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat             Padmanavapuram              12.60627        92.94925   30-04-00        4.1
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat               Rangat                        12.50574        92.91081   30-04-03        1.7
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat               Rangat                        12.50574        92.91081   30-04-01        3.0
+Andaman & Nicobar Islands     North And Middle Andaman       Rangat               Rangat                        12.50574        92.91081   30-04-00        1.0
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Burmanala                     11.55795        92.72936   30-04-03        2.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Burmanala                     11.55795        92.72936   30-04-02        2.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Burmanala                     11.55795        92.72936   30-04-01        2.6
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Burmanala                     11.55795        92.72936   30-04-00        1.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Garacharma                   11.61367        92.70953   30-04-03        0.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Garacharma                   11.61367        92.70953   30-04-02        0.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Garacharma                   11.61367        92.70953   30-04-01        0.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Garacharma                   11.61367        92.70953   30-04-00        0.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Gupta Para                    11.55985        92.65871   30-04-03        3.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Gupta Para                    11.55985        92.65871   30-04-01        1.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Gupta Para                    11.55985        92.65871   30-04-00        1.7
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Hasmatabad                   11.59441        92.64553   30-04-03        1.9
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Hasmatabad                   11.59441        92.64553   30-04-01        2.8
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj           Hasmatabad                   11.59441        92.64553   30-04-00        0.6
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj            Ograbraj                      11.65549        92.66119   30-04-03        1.8
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj            Ograbraj                      11.65549        92.66119   30-04-02        1.8
+
+
+                                                                          1
+
+--- PDF PAGE 2 ---
+                     Depth to Water Level (in mbgl) of unconfind data Pre-Monsoon 1994-2003
+STATE_UT                    DISTRICT                    BLOCK              VILLAGE                 LATITUDE    LONGITUDE     Date     DTWL
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj            Ograbraj                      11.65549        92.66119   30-04-01        2.8
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj            Ograbraj                      11.65549        92.66119   30-04-00        1.3
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj            Wimberleyganj                 11.74035        92.70723   30-04-03        3.1
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj            Wimberleyganj                 11.74035        92.70723   30-04-01        3.0
+Andaman & Nicobar Islands     South Andamans                  Ferrargunj            Wimberleyganj                 11.74035        92.70723   30-04-00        1.3
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Austinabad(Port Blair)           11.63509        92.73469   30-04-03        1.7
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Austinabad(Port Blair)           11.63509        92.73469   30-04-01        1.3
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Austinabad(Port Blair)           11.63509        92.73469   30-04-00        0.8
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Bambooflat                    11.70551        92.71503   30-04-03        2.8
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Bambooflat                    11.70551        92.71503   30-04-02        2.8
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Bambooflat                    11.70551        92.71503   30-04-01        1.0
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Bambooflat                    11.70551        92.71503   30-04-00        0.5
+Andaman & Nicobar Islands     South Andamans                 Prothrapur             Brichganj                      11.61501        92.73770   30-04-03        3.5
+Andaman & Nicobar Islands     South Andamans                 Prothrapur             Brichganj                      11.61501        92.73770   30-04-01        2.8
+Andaman & Nicobar Islands     South Andamans                 Prothrapur             Brichganj                      11.61501        92.73770   30-04-00        1.0
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Brookshabad (Port Blair)         11.63799        92.74037   30-04-03        3.7
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Brookshabad (Port Blair)         11.63799        92.74037   30-04-02        3.7
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Brookshabad (Port Blair)         11.63799        92.74037   30-04-01        1.3
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Brookshabad (Port Blair)         11.63799        92.74037   30-04-00        0.8
+Andaman & Nicobar Islands     South Andamans                 Prothrapur              Calicut                        11.60738        92.72644   30-04-03        1.6
+Andaman & Nicobar Islands     South Andamans                 Prothrapur              Calicut                        11.60738        92.72644   30-04-02        1.6
+Andaman & Nicobar Islands     South Andamans                 Prothrapur              Calicut                        11.60738        92.72644   30-04-00        1.0
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Chidiyatapu                    11.50331        92.70186   30-04-03        3.6
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Chidiyatapu                    11.50331        92.70186   30-04-02        3.6
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Chidiyatapu                    11.50331        92.70186   30-04-01        1.9
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Chidiyatapu                    11.50331        92.70186   30-04-00        0.7
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Corbyn'S Cove (Port Blair)        11.64253        92.74598   30-04-03        2.6
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Corbyn'S Cove (Port Blair)        11.64253        92.74598   30-04-02        2.6
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Corbyn'S Cove (Port Blair)        11.64253        92.74598   30-04-01        2.6
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Corbyn'S Cove (Port Blair)        11.64253        92.74598   30-04-00        1.0
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Dandaspoint                   11.66796        92.71671   30-04-03        9.1
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Dandaspoint                   11.66796        92.71671   30-04-02        9.1
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Dandaspoint                   11.66796        92.71671   30-04-01        6.5
+Andaman & Nicobar Islands     South Andamans                 Prothrapur           Dandaspoint                   11.66796        92.71671   30-04-00        6.8
+Andaman & Nicobar Islands     South Andamans                 Prothrapur             Junglighat (V I P Road)           11.65760        92.73523   30-04-01        0.2
+Andaman & Nicobar Islands     South Andamans                 Prothrapur             Junglighat (V I P Road)           11.65760        92.73523   30-04-00        0.2
+Andaman & Nicobar Islands     South Andamans                 Prothrapur            Kodiaghat                     11.54522        92.72770   30-04-03        2.7
+
+
+                                                                          2
+
+================================================================================
+FILE: January_2026_CGWD.pdf
+
+--- PDF PAGE 1 ---
+                             DEPTH TO WATER LEVEL (in mbgl) of unconfindent data Pre-Monsoon January - 2026
+      STATE_UT                DISTRICT               BLOCK                VILLAGE         LATITUDE  LONGITUDE     DATE      DTWL
+Andhra Pradesh           Alluri Sitharama Raju        Addateegala             Addateegala              17.46330    82.02710    10-01-2026       7.58
+Andhra Pradesh           Alluri Sitharama Raju        Addateegala            Mallavaram Mammilu      17.50320    82.01240    10-01-2026       4.21
+Andhra Pradesh           Alluri Sitharama Raju         Ananthagiri              Kottur                    18.20740    83.07430    10-01-2026       3.73
+Andhra Pradesh           Alluri Sitharama Raju        Araku Valley            Araku                    18.32070    82.88140    10-01-2026       4.55
+Andhra Pradesh           Alluri Sitharama Raju        Araku Valley            Aruku                    18.32500    82.87930    10-01-2026       7.93
+Andhra Pradesh           Alluri Sitharama Raju        Araku Valley            Sunkarametta             18.27850    82.96694    10-01-2026       2.55
+Andhra Pradesh           Alluri Sitharama Raju         Chintapalle              Lambasingi               17.80710    82.49590    10-01-2026       1.21
+Andhra Pradesh           Alluri Sitharama Raju         Chintapalle             Lotugadda                17.85540    82.43610    10-01-2026       0.66
+Andhra Pradesh           Alluri Sitharama Raju         Chintoor                 Chintoor                  17.75600    81.38700    10-01-2026       5.61
+Andhra Pradesh           Alluri Sitharama Raju         Chintoor                    Chirevalli                 17.59458    81.08560    10-01-2026       2.69
+Andhra Pradesh           Alluri Sitharama Raju         Chintoor                   Edugarallapalli             17.74267    81.17827    10-01-2026         4.5
+Andhra Pradesh           Alluri Sitharama Raju         Chintoor             Mothugudem             17.82787    81.63193    10-01-2026         1.7
+Andhra Pradesh           Alluri Sitharama Raju         Chintoor                   Sarivela                  17.78168    81.28287    10-01-2026         2.7
+Andhra Pradesh           Alluri Sitharama Raju      Gudem Kotha Veedhi     Chaprati                  17.76430    82.28963    10-01-2026       5.06
+Andhra Pradesh           Alluri Sitharama Raju       Hukumpeta              Kontela                  18.13860    82.68780    10-01-2026       3.15
+Andhra Pradesh           Alluri Sitharama Raju        Koyyuru                Koyyuru                  17.65990    82.21940    10-01-2026       0.67
+Andhra Pradesh           Alluri Sitharama Raju        Maredumilli             Maredumilli               17.59610    81.71548    10-01-2026       4.09
+Andhra Pradesh           Alluri Sitharama Raju         Nellipaka              Lakshmipuram             17.71967    81.04836    10-01-2026         4.6
+Andhra Pradesh           Alluri Sitharama Raju        Paderu                 Minimuluru               18.03690    82.69990    10-01-2026         8.8
+Andhra Pradesh           Alluri Sitharama Raju        Paderu                 Paderu                   18.07950    82.67350    10-01-2026       8.35
+Andhra Pradesh           Alluri Sitharama Raju        Paderu                 Vontlamamidi             17.97460    82.73340    10-01-2026       2.42
+Andhra Pradesh           Alluri Sitharama Raju       Peda Bayalu            Gamparai                 18.18250    82.63740    10-01-2026       2.61
+Andhra Pradesh           Alluri Sitharama Raju        Rajavommangi           Jaddangi                  17.48550    82.15820    10-01-2026       4.61
+Andhra Pradesh           Alluri Sitharama Raju        Rajavommangi            Lagarai                   17.57350    82.19220    10-01-2026       3.16
+Andhra Pradesh           Alluri Sitharama Raju        Rajavommangi          Rajavommangi            17.54080    82.22290    10-01-2026       1.89
+Andhra Pradesh           Alluri Sitharama Raju       Rampachodavaram       Chelakaveedhi             17.46130    81.67100    10-01-2026       4.19
+Andhra Pradesh           Alluri Sitharama Raju       Rampachodavaram       Folkspeta                 17.31390    81.83980    10-01-2026       2.12
+Andhra Pradesh           Alluri Sitharama Raju       Rampachodavaram      Rampachodavaram         17.44020    81.78050    10-01-2026       8.07
+Andhra Pradesh           Alluri Sitharama Raju          Y. Ramavaram             Chaviti Tibalu              17.61830    81.98540    10-01-2026       1.06
+Andhra Pradesh           Alluri Sitharama Raju          Y. Ramavaram             P. Yerragonda             17.65830    81.94920    10-01-2026       3.97
+Andhra Pradesh         Anakapalli                  Anakapalle               Anakapalli                17.68095    82.98170    10-01-2026       2.18
+Andhra Pradesh         Anakapalli                 Butchayyapeta           L.Singavaram              17.81936    82.83775    10-01-2026       1.76
+Andhra Pradesh         Anakapalli                Chodavaram           Chodavaram              17.82420    82.94320    10-01-2026       0.85
+Andhra Pradesh         Anakapalli                Golugonda             Mallampet                17.67405    82.44868    10-01-2026         0.9
+Andhra Pradesh         Anakapalli                Golugonda              Pata K.D.Peta             17.67230    82.36190    10-01-2026       1.43
+Andhra Pradesh         Anakapalli                 Narsipatnam            Narsipatnam              17.67606    82.59564    10-01-2026         1.5
+Andhra Pradesh         Anakapalli                 Paravada              Dharmarayudupeta        17.77990    83.21590    10-01-2026         4.5
+Andhra Pradesh         Anakapalli                    Rambilli               Pudimadaka               17.49280    83.00237    10-01-2026       2.45
+
+--- PDF PAGE 2 ---
+                             DEPTH TO WATER LEVEL (in mbgl) of unconfindent data Pre-Monsoon January - 2026
+      STATE_UT                DISTRICT               BLOCK                VILLAGE         LATITUDE  LONGITUDE     DATE      DTWL
+Andhra Pradesh         Anakapalli                Ravikamatham           Kothakota                17.75620    82.70510    10-01-2026         5
+Andhra Pradesh         Anakapalli                Ravikamatham          Medivoda                17.78451    82.77914    10-01-2026       3.04
+Andhra Pradesh         Anakapalli                 Rolugunta               Rolugunta                17.71290    82.66680    10-01-2026       2.51
+Andhra Pradesh         Anakapalli                 S.Rayavaram             Gurrajupeta               17.40054    82.76798    10-01-2026       2.11
+Andhra Pradesh         Anakapalli                 S.Rayavaram           Rayavaram                17.45476    82.80249    10-01-2026       1.53
+Andhra Pradesh         Anakapalli                Sabbavaram            Sabbavaram               17.79210    83.12990    10-01-2026       3.45
+Andhra Pradesh         Anakapalli                   Yelamanchili             Yelamanchili              17.54635    82.85566    10-01-2026       4.02
+Andhra Pradesh       ANANTAPUR                                                              14.24310    78.26250    10-01-2026      10.78
+Andhra Pradesh        Ananthapuramu           Atmakur                 Waddipalli                14.67769    77.45620    10-01-2026       3.69
+Andhra Pradesh        Ananthapuramu            Beluguppa            Ramasagram              14.72320    77.25600    10-01-2026       5.45
+Andhra Pradesh        Ananthapuramu            Beluguppa            Ramasagram              14.72320    77.25600    10-01-2026         6
+Andhra Pradesh        Ananthapuramu           Bukkarayasamudram     Regadikotturu             14.76639    77.62333    10-01-2026       2.95
+Andhra Pradesh        Ananthapuramu           Gooty                   Brahmanapalli             15.06780    77.54240    10-01-2026         1.7
+Andhra Pradesh        Ananthapuramu           Gooty                 Gooty                    15.11320    77.61550    10-01-2026       2.93
+Andhra Pradesh        Ananthapuramu           Gooty                 Gooty                    15.11790    77.64000    10-01-2026       2.67
+Andhra Pradesh        Ananthapuramu           Gummagatta          Gummagatta              14.56944    76.86694    10-01-2026       1.33
+Andhra Pradesh        Ananthapuramu            Guntakal                Guntakal                 15.15571    77.38370    10-01-2026       1.13
+Andhra Pradesh        Ananthapuramu            Kalyandrug              Kalyandurg               14.54830    77.10710    10-01-2026         3
+Andhra Pradesh        Ananthapuramu           Kambadur                Yeguvapalli               14.48850    77.27180    10-01-2026       2.78
+Andhra Pradesh        Ananthapuramu            Kundurpi                 Bodapalli                 14.39900    77.07700    10-01-2026      19.57
+Andhra Pradesh        Ananthapuramu            Narpala                 Nayanapalle               14.80200    77.81370    10-01-2026         7.1
+Andhra Pradesh        Ananthapuramu              Putlur               Kummanamala            14.72583    77.94139    10-01-2026      13.78
+Andhra Pradesh        Ananthapuramu              Putlur                    Putlur                    14.80788    77.96548    10-01-2026      20.05
+Andhra Pradesh        Ananthapuramu            Rayadurg               Rayadurg                 14.70540    76.84840    10-01-2026       4.95
+Andhra Pradesh        Ananthapuramu              Settur                   Chinnampalli              14.47016    77.06235    10-01-2026      14.01
+Andhra Pradesh        Ananthapuramu            Singanamala            Sivapuram                14.77880    77.72690    10-01-2026       7.53
+Andhra Pradesh        Ananthapuramu            Singanamala            Sivapuram                14.77880    77.72690    10-01-2026       7.81
+Andhra Pradesh        Ananthapuramu              Tadipatri               Venkatareddy Palli         14.97250    78.02680    10-01-2026      15.97
+Andhra Pradesh        Ananthapuramu             Vajrakarur                Vajrakarur                15.02230    77.38250    10-01-2026      11.79
+Andhra Pradesh        Ananthapuramu             Vajrakarur                Vajrakarur                15.03043    77.38311    10-01-2026       5.52
+Andhra Pradesh        Ananthapuramu              Yadiki                   N. Chekkepalli             15.05600    77.92160    10-01-2026      18.56
+Andhra Pradesh        Ananthapuramu              Yadiki                 Peddapeta                15.05460    77.83720    10-01-2026      27.59
+Andhra Pradesh        Ananthapuramu              Yadiki                     Yadiki                    15.04820    77.86780    10-01-2026      10.67
+Andhra Pradesh        Ananthapuramu              Yellanur                  Kalluru                   14.61188    78.04130    10-01-2026       0.05
+Andhra Pradesh        Ananthapuramu              Yellanur                  Kalluru                   14.61188    78.04130    10-01-2026         0.5
+Andhra Pradesh       Annamayya                 B.Kothakota            Kandlamadugu            13.66631    78.41837    10-01-2026       0.32
+Andhra Pradesh       Annamayya              Chinnamandem        Chinnamandyam           13.94948    78.68845    10-01-2026       3.56
+Andhra Pradesh       Annamayya              Chinnamandem         Keshapuram              13.89779    78.65647    10-01-2026       5.63
