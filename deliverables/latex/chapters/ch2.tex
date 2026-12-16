@@ -2,16 +2,16 @@
 \section{Background Methods}
 Reviews describe wavelet--AI hybrids as an established family in hydrology \cite{nourani2014}. Random forests \cite{breiman2001}, XGBoost \cite{chen2016}, CatBoost \cite{prokhorenkova2018} and SHAP \cite{lundberg2017} are the standard tools used here.
 \section{Recent Studies (2026)}
-\begin{table}[H]\centering\small\caption{Recent work and its bearing on this study}
-\begin{tabularx}{\textwidth}{p{4.2cm}XX}\toprule Study & Focus & Lesson for this work\\\midrule
-Zeydalinejad et al. \cite{zeydalinejad2026} & ML and wavelet variants, 11 UK wells & Wavelets did not consistently help\\
-Hiran Basin \cite{hiran2026} & Seasonal levels in India with SHAP & ML with SHAP alone is not novel\\
-Jadhav et al. \cite{jadhav2026} & AI models, Surat District & Nearby regional comparison\\
-Gupta and Peterson \cite{gupta2026} & North Gujarat hydroclimate drivers (preprint) & Long quarterly records matter\\
-Kumar et al. \cite{kumar2026} & Anand District geostatistics & Spatial heterogeneity is strong\\
-Stacking framework \cite{stacking2026} & Stacked ML with SHAP & Single models may transfer poorly\\
-Physics--ML coupling \cite{coupled2026} & MODFLOW with LSTM & Physics can add structure\\
-India monthly dataset \cite{indiadata2026} & National well series & Separate observed from reconstructed values\\
+The entries below were checked against publisher, repository or index pages. The comparison uses the information available there, not a full-text systematic review. Error values are not compared across studies because targets, sampling and splits differ.
+\begin{table}[H]\centering\footnotesize\caption{Verified recent studies}\begin{tabularx}{\textwidth}{XXX}\toprule Study; region and data & Method and finding & Limitation; relevance\\\midrule
+Zeydalinejad et al. (2026) \cite{zeydalinejad2026}. Lower River Otter, UK; 11 wells; hydro-climatic. & Four ML models. Performance varies by well and season. & Different hydrogeology. Report errors by time and place.\\\addlinespace
+Ali et al. (2026) \cite{hiran2026}. Hiran Basin, India; 33 wells; rainfall, temperature, past levels. & Six ML models with SHAP. Rainfall and past levels most important. & Seasonal data, richer than ours. ML with SHAP is established.\\\addlinespace
+Jadhav et al. (2026) \cite{jadhav2026}. Surat, Gujarat; 1995--2025; climatic and past levels. & Five AI models against persistence. All beat persistence; best model differs by season. & Results specific to Surat. Persistence is a required baseline.\\\addlinespace
+Stacking study (2026) \cite{stacking2026}. Monthly series, 2001--2024. & Stacked ensemble including ANN and RF. Combining learners is proposed for short records. & Monthly data. Ensembles need separate validation.\\\addlinespace
+Solanki et al. (2026) \cite{indiadata2026}. India; 4514 wells; 1996--2021. & Gap filling and monthly reconstruction. Public monthly well dataset. & Monthly values are partly reconstructed. Route to longer records; keep observed values separate.\\\addlinespace
 \bottomrule\end{tabularx}\end{table}
+\section{Implications for Method}
+Wavelet features suit long, regularly sampled series; applied to short, irregular records they would mostly encode gap filling. Flexible models have no guaranteed advantage when training samples are few, so simple baselines are needed. Chronological and location-aware evaluation prevents later information or neighbouring records from flattering a model. SHAP describes a fitted model and not the aquifer. Lithology, elevation and pumping data could explain spatial differences that coordinates cannot. The national dataset is a possible extension, provided reconstructed values are not treated as observations.
+
 \section{Research Gap}
 Overlap with existing work means that combining wavelets, boosting and SHAP is not by itself a contribution. A more defensible one is a transparent, leakage-safe test of what sparse public district records can support. This gap is provisional and has not been established by a systematic review.

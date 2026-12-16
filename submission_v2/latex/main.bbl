@@ -36,7 +36,8 @@ N.~Zeydalinejad, A.~A. Javadi, M.~Jacob, and J.~L. Webber.
 \newblock doi: 10.1007/s41748-026-01281-6.
 
 \bibitem{hiran2026}
-Comparative assessment of machine learning models for seasonal
+I.~M. Ali, M.~A. Hussein, S.~Tiwari, and R.~Bhatla.
+\newblock Comparative assessment of machine learning models for seasonal
   groundwater-level prediction in the {Hiran Basin, India}.
 \newblock {\em Discover Sustainability}, 7, 2026.
 \newblock art. 2098, doi: 10.1007/s43621-026-04584-w.
@@ -49,34 +50,17 @@ P.~P. Jadhav, V.~L. Manekar, and J.~N. Patel.
 \newblock {\em Progress in Artificial Intelligence}, 2026.
 \newblock doi: 10.1007/s13748-026-00492-2.
 
-\bibitem{gupta2026}
-M.~Gupta and T.~Peterson.
-\newblock Advancing identification of drivers of groundwater head change using
-  commonly available observed hydroclimate data, 2026.
-\newblock EGUsphere preprint, doi: 10.5194/egusphere-2026-3346.
-
-\bibitem{kumar2026}
-A.~Kumar, D.~K. Singh, M.~Hasan, S.~S. Mali, and A.~Kumar.
-\newblock Spatio-temporal dynamics of groundwater levels using geostatistical
-  approaches in alluvial aquifers of {Anand District, Gujarat, India}.
-\newblock {\em International Journal of Environment and Climate Change},
-  16(4):588--597, 2026.
-
 \bibitem{stacking2026}
 Refined simulation of groundwater level dynamics based on a machine learning
   stacking framework.
 \newblock {\em Frontiers in Water}, 2026.
 \newblock doi: 10.3389/frwa.2026.1913490.
 
-\bibitem{coupled2026}
-Accurate groundwater level predictions: integration of physics-driven and
-  machine learning approaches.
-\newblock {\em Applied Water Science}, 16, 2026.
-\newblock art. 203, doi: 10.1007/s13201-026-02862-6.
-
 \bibitem{indiadata2026}
-Development of a monthly groundwater well observation dataset in {India}.
-\newblock {\em Scientific Data}, 2026.
+Hiren Solanki et~al.
+\newblock Development of a monthly groundwater well observation dataset in
+  {India}.
+\newblock {\em Scientific Data}, 13:1752, 2026.
 \newblock doi: 10.1038/s41597-026-08089-z.
 
 \end{thebibliography}

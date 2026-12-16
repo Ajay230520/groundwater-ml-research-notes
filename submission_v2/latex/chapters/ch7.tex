@@ -41,3 +41,5 @@ CatBoost & D & 2.62 & 3.54 & 0.812\\
 \bottomrule\end{tabular}\end{table}
 \section{Prediction dashboard}
 The fitted ridge model is exported as imputation values, scaling constants and coefficients, so the dashboard computes forecasts in the browser without a server. A user selects a coordinate location, sees its May history and obtains the next pre-monsoon estimate with the empirical band. The dashboard model is refitted on all samples, so its own accuracy has not been separately tested. Locations are coordinate proxies, and the output is for research demonstration, not for well design or water allocation.
+\begin{figure}[H]\centering\includegraphics[width=.9\textwidth]{dashboard}\caption{Forecast dashboard running locally (exploratory ridge model, coordinate proxy)}\end{figure}
+The screenshot shows the location selector, the May depth history, the forecast point and its empirical band. It is a demonstration and not an operational prediction.

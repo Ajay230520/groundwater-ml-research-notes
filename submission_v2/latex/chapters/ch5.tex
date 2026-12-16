@@ -6,6 +6,19 @@
 
 Ridge set A reduced RMSE from 3.63 m (persistence) to 2.89 m. The bootstrap interval [-1.33, 0.002] m includes zero. Because the best configuration was picked from 16 configurations using test scores, this figure is also optimistic.
 
+\section{Selection Without Test Scores}
+\begin{table}[H]\centering\caption{Best six configurations on validation years 2016--2020}\begin{tabular}{llr}\toprule Model & Set & RMSE (m)\\\midrule
+Random Forest & C & 3.954\\
+Ridge & C & 3.978\\
+Ridge & A & 3.981\\
+Random Forest & A & 3.987\\
+Random Forest & D & 4.042\\
+XGBoost & C & 4.057\\
+\bottomrule\end{tabular}\end{table}
+Validation selected Random Forest C (RMSE 3.95~m; persistence 4.10~m; 88 samples). On the 62 test samples it gave MAE 2.27~m, RMSE 3.34~m and NSE 0.833, against a persistence RMSE of 3.63~m. The 95\% interval of the RMSE difference is [-1.00, 0.62]~m and includes zero. This is the headline result of the report. The ridge value of 2.89~m is retained as exploratory because it was chosen using test scores. The validation scores of the leading configurations differ by only a few centimetres, so the identity of the selected model is unstable and should not be read as evidence that one family is superior.
+\begin{figure}[H]\centering\includegraphics[width=.8\textwidth]{residuals}\caption{Residuals of the validation-selected model, 2021--2025}\end{figure}
+\section{Why Ridge Was Competitive}
+With 160 training samples dominated by past depth, the target is close to a smooth function of history. A regularised linear model has few parameters to estimate and can extrapolate, while tree ensembles predict within the range of training targets. This is a likely explanation, not one tested here.
 \section{Ablation}
 Within each model family, adding rainfall (A to B) or location (A to C) did not produce a meaningful reduction in RMSE. This does not show that rainfall is unimportant for recharge: the lag used here is about one year, the gridded product is coarse and the sample is small.
 \section{SHAP Attribution}
@@ -16,7 +29,7 @@ Previous readings and the historical mean dominate, followed by longitude. Corre
 \item Wavelet benefit: not testable with these records.
 \item Spatial features: no benefit seen from coordinates alone; other layers were not tested.
 \item Seasonal contribution: not testable with May-only targets.
-\item Boosting: did not outperform the linear model.
+\item Boosting: was not selected and did not beat ridge on test.
 \item SHAP consistency: persistence dominance is plausible; hydrogeological validation by the domain expert is pending.
 \end{itemize}
 \section{Limitations}

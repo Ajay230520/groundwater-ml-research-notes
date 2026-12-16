@@ -16,3 +16,32 @@ Uncertainty of the RMSE difference uses 2000 bootstrap resamples of locations.
 A discrete wavelet transform assumes a reasonably long, regularly sampled series. The records are short, irregular and of uncertain identity, so no wavelet model was trained. The causal wavelet stage remains planned work, conditional on station-identified quarterly or monthly data.
 \section{Explainability}
 SHAP values are computed for a CatBoost model with feature set D. They describe that model's behaviour, not physical causes.
+\section{Model Selection Protocol}
+The pilot picked its best configuration from test scores. To remove that step, each of the 16 configurations was refitted year by year for 2016--2020 using only earlier samples, and the one with the lowest pooled RMSE was selected. It was then refitted year by year for 2021--2025. Imputation and scaling sit inside each model pipeline. Hyperparameters stayed fixed. The test years had already been seen during the pilot, so this corrects the selection rule but is not a fully untouched test.
+\begin{figure}[H]\centering\begin{tikzpicture}[every node/.style={draw,rounded corners,align=center,font=\footnotesize,text width=9cm},>={Stealth}]
+\node(n0){Samples with target year 2012--2015: initial history};
+\node(n1)[below=4mm of n0]{Validation 2016--2020: rolling origin, select one of 16};
+\node(n2)[below=4mm of n1]{Test 2021--2025: rolling origin, selected configuration only};
+\node(n3)[below=4mm of n2]{Location-clustered bootstrap against persistence};
+\draw[->](n0)--(n1);
+\draw[->](n1)--(n2);
+\draw[->](n2)--(n3);
+\end{tikzpicture}\caption{Selection and evaluation}\end{figure}
+\begin{figure}[H]\centering\begin{tikzpicture}[every node/.style={draw,rounded corners,align=center,font=\footnotesize,text width=9cm},>={Stealth}]
+\node(n0){May readings up to the origin year};
+\node(n1)[below=4mm of n0]{Lag 1, lag 2, change, historical mean, gap};
+\node(n2)[below=4mm of n1]{Monsoon rainfall preceding the origin; coordinates};
+\node(n3)[below=4mm of n2]{Target: May depth one or two years ahead};
+\draw[->](n0)--(n1);
+\draw[->](n1)--(n2);
+\draw[->](n2)--(n3);
+\end{tikzpicture}\caption{Temporal feature construction}\end{figure}
+\begin{figure}[H]\centering\begin{tikzpicture}[every node/.style={draw,rounded corners,align=center,font=\footnotesize,text width=9cm},>={Stealth}]
+\node(n0){Python: audit, features, model fitting};
+\node(n1)[below=4mm of n0]{JSON export: coefficients, histories, metrics};
+\node(n2)[below=4mm of n1]{Static web page: forecast computed in the browser};
+\draw[->](n0)--(n1);
+\draw[->](n1)--(n2);
+\end{tikzpicture}\caption{Dashboard architecture and prediction flow}\end{figure}
+\section{Conditions for a Wavelet Experiment}
+As a working criterion for this project, not a general standard: station-identified series, at least quarterly sampling, roughly ten or more years without long gaps, and decomposition computed only on data up to each forecast origin.

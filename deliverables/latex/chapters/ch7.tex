@@ -1,0 +1,45 @@
+\chapter{Extended Evaluation and Prediction System}
+\section{Rolling-origin validation}
+A single chronological split depends on one choice of cut-off year. As a second check, ridge regression on the temporal features was refitted for every year from 2016 to 2025 using only earlier samples. This analysis was added after the pilot, and the model family had already been selected on 2021--2025 scores, so it is a robustness check and not an independent test.
+Across 150 forecasts, ridge obtained an RMSE of 3.56~m against 3.91~m for persistence.
+\begin{table}[H]\centering\caption{Rolling-origin error by year}\begin{tabular}{rrrr}\toprule Year & Samples & Ridge MAE (m) & Persistence MAE (m)\\\midrule
+2016 & 19 & 1.77 & 2.11\\
+2017 & 19 & 2.66 & 2.63\\
+2018 & 16 & 2.68 & 1.36\\
+2019 & 16 & 3.75 & 3.26\\
+2020 & 18 & 2.82 & 3.58\\
+2021 & 11 & 2.72 & 3.37\\
+2022 & 14 & 2.40 & 1.97\\
+2023 & 12 & 1.79 & 2.25\\
+2024 & 15 & 1.37 & 2.01\\
+2025 & 10 & 1.92 & 1.65\\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[H]\centering\includegraphics[width=.9\linewidth]{rolling}\caption{Yearly mean absolute error}\end{figure}
+\section{Empirical prediction interval}
+The 90th percentile of absolute rolling errors before 2021 is 6.33~m. The band prediction $\pm$ 6.33~m covered 94\% of the 2021--2025 observations. It is an empirical band, with no formal coverage guarantee for dependent, spatial data.
+\section{Complete model comparison}
+Feature sets: A temporal, B temporal and rainfall, C temporal and location, D all.
+\begin{table}[H]\centering\caption{All baseline and model runs, test years 2021--2025}\begin{tabular}{llrrr}\toprule Model & Set & MAE & RMSE & NSE\\\midrule
+Persistence & history only & 2.23 & 3.63 & 0.802\\
+Location mean & history only & 2.98 & 4.07 & 0.751\\
+Ridge & A & 2.01 & 2.89 & 0.875\\
+Random Forest & A & 2.38 & 3.47 & 0.819\\
+XGBoost & A & 2.68 & 3.78 & 0.785\\
+CatBoost & A & 2.58 & 3.54 & 0.812\\
+Ridge & B & 2.11 & 2.99 & 0.865\\
+Random Forest & B & 2.43 & 3.52 & 0.813\\
+XGBoost & B & 2.85 & 3.99 & 0.761\\
+CatBoost & B & 2.63 & 3.53 & 0.813\\
+Ridge & C & 2.04 & 2.91 & 0.873\\
+Random Forest & C & 2.40 & 3.47 & 0.819\\
+XGBoost & C & 2.75 & 3.90 & 0.772\\
+CatBoost & C & 2.62 & 3.53 & 0.813\\
+Ridge & D & 2.14 & 3.04 & 0.862\\
+Random Forest & D & 2.43 & 3.53 & 0.813\\
+XGBoost & D & 2.85 & 4.10 & 0.748\\
+CatBoost & D & 2.62 & 3.54 & 0.812\\
+\bottomrule\end{tabular}\end{table}
+\section{Prediction dashboard}
+The fitted ridge model is exported as imputation values, scaling constants and coefficients, so the dashboard computes forecasts in the browser without a server. A user selects a coordinate location, sees its May history and obtains the next pre-monsoon estimate with the empirical band. The dashboard model is refitted on all samples, so its own accuracy has not been separately tested. Locations are coordinate proxies, and the output is for research demonstration, not for well design or water allocation.
+\begin{figure}[H]\centering\includegraphics[width=.9\textwidth]{dashboard}\caption{Forecast dashboard running locally (exploratory ridge model, coordinate proxy)}\end{figure}
+The screenshot shows the location selector, the May depth history, the forecast point and its empirical band. It is a demonstration and not an operational prediction.
