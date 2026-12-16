@@ -1,0 +1,23 @@
+\chapter{Results and Discussion}
+\section{Model Comparison}
+\begin{table}[H]\centering\small\caption{Test results, 2021--2025}\input{results_table}\end{table}
+\begin{figure}[H]\centering\includegraphics[width=.8\textwidth]{model_comparison}\caption{Baselines and set A models}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.6\textwidth]{obs_vs_pred}\caption{Observed against predicted depth, ridge set A}\end{figure}
+
+Ridge set A reduced RMSE from 3.63 m (persistence) to 2.89 m. The bootstrap interval [-1.33, 0.002] m includes zero. Because the best configuration was picked from 16 configurations using test scores, this figure is also optimistic.
+
+\section{Ablation}
+Within each model family, adding rainfall (A to B) or location (A to C) did not produce a meaningful reduction in RMSE. This does not show that rainfall is unimportant for recharge: the lag used here is about one year, the gridded product is coarse and the sample is small.
+\section{SHAP Attribution}
+\begin{figure}[H]\centering\includegraphics[width=.8\textwidth]{shap_importance}\caption{Mean absolute SHAP values}\end{figure}
+Previous readings and the historical mean dominate, followed by longitude. Correlated features share attribution, so the ranking among them should not be over-read.
+\section{Answers to the Research Questions}
+\begin{itemize}
+\item Wavelet benefit: not testable with these records.
+\item Spatial features: no benefit seen from coordinates alone; other layers were not tested.
+\item Seasonal contribution: not testable with May-only targets.
+\item Boosting: did not outperform the linear model.
+\item SHAP consistency: persistence dominance is plausible; hydrogeological validation by the domain expert is pending.
+\end{itemize}
+\section{Limitations}
+Coordinate proxies, small and unbalanced sample, unverified PDF extraction, May-only target, no extraction (pumping) data, no lithology or elevation, ARIMA and LSTM omitted because series are too short, and no external test district.
