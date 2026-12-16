@@ -1,0 +1,36 @@
+\documentclass[14pt]{extarticle}
+\usepackage[a2paper,margin=12mm]{geometry}
+\usepackage{mathptmx,graphicx,booktabs,xcolor,multicol,enumitem,amsmath}
+\usepackage[most]{tcolorbox}
+\definecolor{navy}{HTML}{0B3954}\definecolor{teal}{HTML}{1F6F8B}
+\newtcolorbox{pb}[1]{title={#1},colback=white,colframe=teal,fonttitle=\bfseries\large,boxrule=1pt,left=2mm,right=2mm,before skip=3mm,after skip=0pt}
+\graphicspath{{../latex/figures/}}\pagestyle{empty}\setlength{\parindent}{0pt}\setlist{nosep,leftmargin=*}
+\newcommand{\fig}[2][1]{\par\centering\includegraphics[width=#1\linewidth]{#2}\par\raggedright}
+\begin{document}
+\begin{tcolorbox}[colback=navy,colframe=navy,coltext=white,halign=center]
+{\Huge\bfseries Spatio-Temporal Groundwater-Level Forecasting and Model Evaluation\\[2mm] Using Machine Learning: A Pilot Study in Vadodara District, Gujarat\par}\medskip
+{\Large Ajay Muniya (261190501375) \quad Guide: Prof. Tushar Champaneria \quad Domain Expert: Akash Singh\\ M.E. Software Engineering, L.D. College of Engineering, Ahmedabad (GTU), 2026--27}
+\end{tcolorbox}
+\begin{multicols}{3}
+\begin{pb}{1. Problem}Groundwater depth in Vadodara varies with rainfall, pumping, geology and terrain. Numerical models need parameters that public data do not give. Can machine learning forecast next May's depth to water from sparse public records without using future information?\end{pb}
+\begin{pb}{2. Objectives}\begin{itemize}\item Audit CGWB and IMD data\item Forecast next pre-monsoon depth\item Compare boosting with simple baselines\item Test rainfall and location features\item Explain predictions with SHAP\item Check whether wavelets are feasible\end{itemize}\end{pb}
+\begin{pb}{3. Related research}\begin{itemize}
+\item Zeydalinejad et al. 2026 (UK, 11 wells): performance varies by well and season.
+\item Ali et al. 2026 (Hiran Basin, 33 wells): rainfall and past levels most important in SHAP.
+\item Jadhav et al. 2026 (Surat, 1995--2025): AI models beat persistence.
+\item Stacking study 2026 (\textit{Frontiers in Water}): ensembles for short records.
+\item Solanki et al. 2026: monthly India well data, partly reconstructed.
+\end{itemize}\textbf{Gap (provisional):} what can sparse district records actually support?\end{pb}
+\begin{pb}{4. Data}\begin{itemize}\item CGWB: 546 May readings, 45 coordinate locations, 1994--2025\item IMD $0.25^\circ$ daily rainfall, 2010--2025\item 222 samples (target years 2012--2025)\item Conflicting readings and duplicate copies excluded\item No confirmed well IDs\end{itemize}\fig[.9]{locations}\fig{annual_depth}{\footnotesize Set of locations changes by year; not a trend estimate.}\end{pb}
+\begin{pb}{5. Features and target}Target: depth below ground (m), one or two years ahead.\begin{itemize}\item Temporal: lag 1, lag 2, change, historical mean, gap\item Rainfall: monsoon total preceding the origin, and anomaly\item Location: latitude, longitude\end{itemize}Sets: A temporal; B adds rain; C adds location; D all.\end{pb}
+\begin{pb}{6. Evaluation protocol}\begin{itemize}\item 16 configurations: Ridge, Random Forest, XGBoost, CatBoost $\times$ A--D\item Baselines: persistence, location mean\item Select on rolling origin 2016--2020 only\item Score the selected model on 2021--2025 (62 samples, 18 locations)\item Bootstrap by location, 2000 resamples\end{itemize}
+\[\mathrm{RMSE}=\sqrt{\tfrac1N\sum(y-\hat y)^2},\quad \mathrm{NSE}=1-\frac{\sum(y-\hat y)^2}{\sum(y-\bar y)^2}\]\end{pb}
+\begin{pb}{7. Main result}\centering\begin{tabular}{lrrr}\toprule Model&MAE&RMSE&NSE\\\midrule Random Forest C&2.27&\textbf{3.34}&0.833\\Persistence&2.23&3.63&0.802\\\bottomrule\end{tabular}\par\smallskip\raggedright Chosen on validation data. 95\% interval of RMSE difference: $[-1.00, 0.62]$ m. It includes zero, so \textbf{no gain over persistence is established}. Persistence has the slightly lower MAE. Validation scores of the leading models are nearly tied.\fig{residuals}\end{pb}
+\begin{pb}{8. Exploratory comparison (chosen on test scores)}\centering\footnotesize\resizebox{.95\linewidth}{!}{\input{../latex/results_table}}\par\raggedright Ridge A reaches 2.89 m, but this is optimistic.\fig{model_comparison}\fig[.75]{obs_vs_pred}{\footnotesize Exploratory ridge, set A.}\end{pb}
+\begin{pb}{9. Rolling origin and uncertainty}Exploratory ridge, 2016--2025, 150 forecasts: RMSE 3.56 m vs 3.91 m persistence. A band of $\pm6.33$ m covered 94\% of 2021--2025 values; it is wide and has no formal guarantee.\fig{rolling}\end{pb}
+\begin{pb}{10. Explainability}\fig{shap_importance}SHAP on CatBoost (set D), not on the selected model: past depth dominates, then longitude. Attribution is not physical causation; correlated features share credit.\end{pb}
+\begin{pb}{11. Dashboard}Browser page: choose a location, see May history and an exploratory ridge forecast with its band. Demonstration only.\fig{dashboard}\end{pb}
+\begin{pb}{12. Conclusions and limits}\begin{itemize}\item Reproducible baseline with corrected model selection\item Added complexity not supported by these data\item Wavelets not run: series short and irregular\item Test years had been seen before the selection rule was fixed\item PDF extraction not visually verified\item No pumping, lithology or elevation data\end{itemize}\end{pb}
+\begin{pb}{13. Future work}\begin{itemize}\item Station-identified quarterly records\item Verify source readings\item Add geology, elevation and land use\item Test causal wavelets\item Evaluate on other districts\end{itemize}\end{pb}
+\end{multicols}
+\end{document}
