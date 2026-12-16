@@ -1,0 +1,16 @@
+\chapter{Introduction}
+\section{Background}
+Groundwater supports irrigation and domestic supply in much of India. Its level responds to rainfall, extraction, aquifer properties and terrain, which vary in space and time. Data-driven models are widely used where the parameters needed by numerical models such as MODFLOW are unavailable.
+\section{Problem Statement}
+The proposal identifies three challenges: temporal non-stationarity, spatial heterogeneity and limited interpretability of models. A fourth emerged during the work: public records for the study area may not support the planned model complexity.
+\section{Objectives}
+\begin{enumerate}
+\item Audit and prepare CGWB groundwater and IMD rainfall data for Vadodara.
+\item Forecast the next pre-monsoon depth to water without using future information.
+\item Compare gradient boosting with persistence, location-mean, linear and random-forest baselines.
+\item Test whether rainfall and location features add predictive value.
+\item Interpret feature attributions with SHAP.
+\item Assess whether wavelet decomposition is feasible.
+\end{enumerate}
+\section{Scope}
+This is a regional pilot. Locations are coordinate proxies, not confirmed wells. Elevation, lithology, drainage and land-use layers were not integrated.

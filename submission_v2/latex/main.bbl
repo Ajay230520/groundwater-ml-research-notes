@@ -1,0 +1,82 @@
+\begin{thebibliography}{10}
+
+\bibitem{nourani2014}
+V.~Nourani, A.~H. Baghanam, J.~Adamowski, and O.~Kisi.
+\newblock Applications of hybrid wavelet--artificial intelligence models in
+  hydrology: A review.
+\newblock {\em Journal of Hydrology}, 514:358--377, 2014.
+
+\bibitem{breiman2001}
+L.~Breiman.
+\newblock Random forests.
+\newblock {\em Machine Learning}, 45:5--32, 2001.
+
+\bibitem{chen2016}
+T.~Chen and C.~Guestrin.
+\newblock {XGBoost}: A scalable tree boosting system.
+\newblock In {\em Proc. ACM SIGKDD}, pages 785--794, 2016.
+
+\bibitem{prokhorenkova2018}
+L.~Prokhorenkova, G.~Gusev, A.~Vorobev, A.~V. Dorogush, and A.~Gulin.
+\newblock {CatBoost}: Unbiased boosting with categorical features.
+\newblock In {\em Advances in Neural Information Processing Systems},
+  volume~31, 2018.
+
+\bibitem{lundberg2017}
+S.~M. Lundberg and S.-I. Lee.
+\newblock A unified approach to interpreting model predictions.
+\newblock In {\em Advances in Neural Information Processing Systems},
+  volume~30, 2017.
+
+\bibitem{zeydalinejad2026}
+N.~Zeydalinejad, A.~A. Javadi, M.~Jacob, and J.~L. Webber.
+\newblock Performance and limitations of machine learning models for
+  groundwater level prediction using hydro-climatic variables.
+\newblock {\em Earth Systems and Environment}, 10:13477--13515, 2026.
+\newblock doi: 10.1007/s41748-026-01281-6.
+
+\bibitem{hiran2026}
+Comparative assessment of machine learning models for seasonal
+  groundwater-level prediction in the {Hiran Basin, India}.
+\newblock {\em Discover Sustainability}, 7, 2026.
+\newblock art. 2098, doi: 10.1007/s43621-026-04584-w.
+
+\bibitem{jadhav2026}
+P.~P. Jadhav, V.~L. Manekar, and J.~N. Patel.
+\newblock Comparative evaluation of artificial intelligence models for
+  simulating and predicting seasonal groundwater levels using climatic
+  variables in {Surat District, India}.
+\newblock {\em Progress in Artificial Intelligence}, 2026.
+\newblock doi: 10.1007/s13748-026-00492-2.
+
+\bibitem{gupta2026}
+M.~Gupta and T.~Peterson.
+\newblock Advancing identification of drivers of groundwater head change using
+  commonly available observed hydroclimate data, 2026.
+\newblock EGUsphere preprint, doi: 10.5194/egusphere-2026-3346.
+
+\bibitem{kumar2026}
+A.~Kumar, D.~K. Singh, M.~Hasan, S.~S. Mali, and A.~Kumar.
+\newblock Spatio-temporal dynamics of groundwater levels using geostatistical
+  approaches in alluvial aquifers of {Anand District, Gujarat, India}.
+\newblock {\em International Journal of Environment and Climate Change},
+  16(4):588--597, 2026.
+
+\bibitem{stacking2026}
+Refined simulation of groundwater level dynamics based on a machine learning
+  stacking framework.
+\newblock {\em Frontiers in Water}, 2026.
+\newblock doi: 10.3389/frwa.2026.1913490.
+
+\bibitem{coupled2026}
+Accurate groundwater level predictions: integration of physics-driven and
+  machine learning approaches.
+\newblock {\em Applied Water Science}, 16, 2026.
+\newblock art. 203, doi: 10.1007/s13201-026-02862-6.
+
+\bibitem{indiadata2026}
+Development of a monthly groundwater well observation dataset in {India}.
+\newblock {\em Scientific Data}, 2026.
+\newblock doi: 10.1038/s41597-026-08089-z.
+
+\end{thebibliography}

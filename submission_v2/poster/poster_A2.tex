@@ -1,0 +1,25 @@
+\documentclass[17pt]{extarticle}
+\usepackage[a2paper,margin=16mm]{geometry}
+\usepackage{mathptmx,graphicx,booktabs,xcolor,multicol,enumitem}
+\usepackage[most]{tcolorbox}
+\definecolor{navy}{HTML}{0B3954}\definecolor{teal}{HTML}{1F6F8B}
+\newtcolorbox{blk}[1]{title={#1},colback=white,colframe=teal,fonttitle=\bfseries\Large,boxrule=1.5pt,before skip=5mm,after skip=0pt}
+\graphicspath{{../latex/figures/}}\pagestyle{empty}\setlength{\parindent}{0pt}\setlist{nosep,leftmargin=*}
+\begin{document}
+\begin{tcolorbox}[colback=navy,colframe=navy,coltext=white,halign=center]
+{\Huge\bfseries Groundwater Level Forecasting in Vadodara:\\[2mm] What Can Sparse Public Records Support?\par}\medskip
+{\large Ajay Muniya (261190501375) \quad Guide: Prof. Tushar Champaneria \quad Domain Expert: Akash Singh\\ M.E. Software Engineering, L.D. College of Engineering, Ahmedabad (GTU), 2026--27}
+\end{tcolorbox}
+\begin{multicols}{2}\raggedcolumns
+\begin{blk}{Problem and aim}Forecast next pre-monsoon (May) depth to water without future information, and test whether boosting, rainfall and location improve on simple baselines. The proposal planned causal wavelet features with gradient boosting and SHAP.\end{blk}
+\begin{blk}{Data}\begin{itemize}\item CGWB: 546 May readings, 45 coordinate locations, 1994--2025\item IMD $0.25^\circ$ daily rainfall, 2010--2025\item 160 training and 62 test samples (2021--2025)\item No confirmed well IDs; conflicting readings excluded\end{itemize}\centering\includegraphics[width=.82\linewidth]{locations}\end{blk}
+\begin{blk}{Method}Lagged readings + preceding monsoon rainfall + coordinates; chronological split; persistence, mean, ridge, random forest, XGBoost, CatBoost; four-way ablation; SHAP. \textbf{Wavelets not run:} series too short and irregular.\end{blk}
+\begin{blk}{Results (test)}\centering\footnotesize\resizebox{.9\linewidth}{!}{\input{../latex/results_table}}\par\smallskip\normalsize Sets: A temporal, B +rain, C +location, D all.\end{blk}
+\columnbreak
+\begin{blk}{Model comparison}\centering\includegraphics[width=\linewidth]{model_comparison}\par\includegraphics[width=.62\linewidth]{obs_vs_pred}\end{blk}
+\begin{blk}{SHAP attribution (CatBoost, set D)}\includegraphics[width=\linewidth]{shap_importance}\end{blk}
+\begin{blk}{Conclusions}\begin{itemize}\item Ridge on history: RMSE 2.89 m vs 3.63 m persistence; 95\% CI of difference [-1.33, 0.002] includes 0\item Boosting, rainfall and coordinates gave no gain\item Rolling origin 2016--2025: ridge 3.56 m vs persistence 3.91 m RMSE; 90\% band $\pm$6.3 m
+\item SHAP shows attribution, not causation\item Best model chosen on test scores, so optimistic\end{itemize}\end{blk}
+\begin{blk}{Next steps}Station-identified quarterly data; verify extraction; add DEM, lithology, land use; then test causal wavelets.\end{blk}
+\end{multicols}
+\end{document}

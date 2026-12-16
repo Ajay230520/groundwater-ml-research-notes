@@ -1,0 +1,11 @@
+\chapter{Study Area and Data}
+\section{Study Area}
+Vadodara district lies in central Gujarat. Monitoring locations used here are shown in Fig.~\ref{fig:loc}.
+\begin{figure}[H]\centering\includegraphics[width=.75\textwidth]{locations}\caption{Coordinate locations coloured by median May depth (not a geological map)}\label{fig:loc}\end{figure}
+\section{Sources}
+Groundwater depth (metres below ground level) was extracted from CGWB PDF tables. Daily gridded rainfall ($0.25^\circ$) is from IMD for 2010--2025, sampled at the nearest grid cell.
+\section{Quality Audit}
+The curated master has 802 rows from nine source PDFs. It has no station identifier. There are 77 coordinate--date groups (154 rows) with conflicting readings; these were excluded, not averaged. Exact duplicate copies were removed. PDF page matches are text-based candidates and have not been visually verified.
+\section{Temporal Coverage}
+Observations are dominated by May. Only one 2010--2025 coordinate series passed the regular annual screen (13 readings).
+\begin{figure}[H]\centering\includegraphics[width=.85\textwidth]{annual_depth}\caption{Median May depth by year. The set of locations changes between years, so this is not a trend estimate.}\end{figure}

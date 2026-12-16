@@ -1,0 +1,15 @@
+{
+ "may_readings": 546,
+ "locations": 45,
+ "first": 1994,
+ "last": 2025,
+ "rows": 222,
+ "train": 160,
+ "test": 62,
+ "test_locations": 18,
+ "best": "Ridge|A: Temporal",
+ "ci": [
+  -1.3342510702351311,
+  0.001517167037130289
+ ]
+}

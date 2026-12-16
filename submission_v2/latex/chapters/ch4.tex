@@ -1,0 +1,18 @@
+\chapter{Methodology}
+\section{Workflow}
+\begin{figure}[H]\centering
+\begin{tikzpicture}[node distance=5mm,every node/.style={draw,rounded corners,minimum width=8cm,align=center,font=\small},>={Stealth}]
+\node(a){CGWB PDFs and IMD NetCDF};\node(b)[below=of a]{Extraction and quality control};\node(c)[below=of b]{Causal lag and rainfall features};\node(d)[below=of c]{Chronological train/test split};\node(e)[below=of d]{Baselines, boosting, ablation, SHAP};
+\foreach \x/\y in {a/b,b/c,c/d,d/e}\draw[->](\x)--(\y);
+\end{tikzpicture}\caption{Pilot workflow}\end{figure}
+\section{Forecasting Task}
+For location $s$ with origin May reading $t$, the target is the next May reading at $t+h$, $h\in\{1,2\}$ years: $\hat y_{s,t+h}=f(T_{s,t},M_{s,t},S_s)$. Temporal features $T$ are the last two readings, their change, the historical mean and the gap. Rainfall $M$ is the June--September total of the monsoon preceding the origin, and its anomaly from the district mean up to that year. $S$ is latitude and longitude. No information after the origin is used.
+\section{Split and Models}
+Target years 2012--2020 form the training set and 2021--2025 the test set. Test forecasts may use observed readings from earlier test years, as in one-step operational forecasting. Models: persistence, location mean, ridge regression, random forest, XGBoost and CatBoost. Hyperparameters were fixed in advance of the reported run and not tuned on a validation set. Stochastic models are averaged over five seeds. Feature sets: A temporal; B adds rainfall; C adds location; D adds both.
+\section{Metrics}
+\begin{equation}RMSE=\sqrt{\tfrac1N\sum(y_i-\hat y_i)^2},\quad MAE=\tfrac1N\sum|y_i-\hat y_i|,\quad NSE=1-\frac{\sum(y_i-\hat y_i)^2}{\sum(y_i-\bar y)^2}\end{equation}
+Uncertainty of the RMSE difference uses 2000 bootstrap resamples of locations.
+\section{Wavelet Feasibility}
+A discrete wavelet transform assumes a reasonably long, regularly sampled series. The records are short, irregular and of uncertain identity, so no wavelet model was trained. The causal wavelet stage remains planned work, conditional on station-identified quarterly or monthly data.
+\section{Explainability}
+SHAP values are computed for a CatBoost model with feature set D. They describe that model's behaviour, not physical causes.
