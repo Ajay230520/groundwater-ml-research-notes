@@ -8,6 +8,8 @@
 .presentation-section{margin-top:15px;scroll-margin-top:94px}.presentation-intro{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;margin-bottom:16px}.presentation-intro h2{font-size:16px;margin:0 0 5px}.presentation-intro p{margin:0;color:var(--muted);font-size:12px;max-width:700px}.presentation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.presentation-card{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:var(--shadow);min-width:0}.presentation-card-head{padding:16px 17px 13px}.presentation-type{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--teal);font-weight:750}.presentation-card h3{font-size:14px;margin:5px 0 4px;letter-spacing:-.02em}.presentation-card p{font-size:11px;color:var(--muted);margin:0;min-height:34px}.presentation-preview{height:228px;background:#edf3f1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;overflow:hidden}.presentation-preview iframe{display:block;width:100%;height:100%;border:0;background:#fff}.presentation-preview .ppt-preview{width:100%;height:100%;border:0}.presentation-preview .preview-placeholder{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#6b8188;padding:20px;text-align:center}.preview-icon{font-size:34px;line-height:1}.preview-placeholder b{font-size:12px;color:var(--ink)}.preview-placeholder span{font-size:10px}.presentation-actions{display:flex;gap:8px;flex-wrap:wrap;padding:12px 15px}.presentation-actions a{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:7px;padding:8px 10px;text-decoration:none;font-size:10px;font-weight:650;border:1px solid var(--line);color:var(--ink);background:#fff}.presentation-actions a.primary{background:var(--navy2);color:white;border-color:var(--navy2)}.presentation-actions a:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(20,49,58,.1)}.source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.source-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 15px;background:#f7faf9;border:1px solid var(--line);border-radius:10px;min-width:0}.source-item strong{display:block;font-size:11px}.source-item small{display:block;font-size:10px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}.source-item a{font-size:10px;font-weight:650;color:#147c73;text-decoration:none;white-space:nowrap}.presentation-note{padding:12px 14px;border:1px solid #e3ece8;background:#f6faf8;color:#61777c;border-radius:9px;font-size:10px;margin-top:14px}.presentation-note strong{color:#35575a}
 @media(max-width:1050px){.presentation-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.presentation-grid,.source-list{grid-template-columns:1fr}.presentation-preview{height:260px}.presentation-card p{min-height:0}}
+
+.document-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 12px}.document-tab{border:1px solid var(--line);background:#f7faf9;color:#526a70;border-radius:8px;padding:9px 13px;font-size:11px;font-weight:650}.document-tab small{display:block;font-size:9px;font-weight:500;color:#8b9a9e;margin-top:2px}.document-tab.active{background:var(--navy2);border-color:var(--navy2);color:#fff}.document-tab.active small{color:#c3d8d9}.document-viewer{border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#edf3f1}.document-viewer-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 15px;background:#fff;border-bottom:1px solid var(--line)}.document-viewer-head strong{display:block;font-size:12px}.document-viewer-head small{display:block;color:var(--muted);font-size:10px;margin-top:2px}.document-viewer iframe{display:block;width:100%;height:min(78vh,850px);min-height:540px;border:0;background:white}.document-fallback{padding:8px 12px;background:#fff;border-top:1px solid var(--line);font-size:10px;color:#809196}@media(max-width:760px){.document-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.document-tab{width:100%}.document-viewer iframe{height:70vh;min-height:420px}}
 </style></head><body><div class="app">
 <aside class="side"><div class="brand"><div class="mark">≈</div><div><strong>AQUAVISTA</strong><small>GROUNDWATER INTELLIGENCE</small></div></div><div class="nav"><div class="navlabel">Workspace</div><a class="active" href="#overview"><span class="ico">◫</span>Overview</a><a href="#explorer"><span class="ico">⌁</span>Prediction explorer</a><a href="#models"><span class="ico">▥</span>Model evaluation</a><a href="#locations"><span class="ico">⌖</span>Location coverage</a><a href="#method"><span class="ico">◷</span>Method & limitations</a><a href="#presentations"><span class="ico">▧</span>Presentations</a></div><div class="sidefoot"><b>RESEARCH PILOT · 2026</b>Vadodara District, Gujarat<br>Academic research interface<br><br>LD College of Engineering</div></aside>
 <div class="main"><header class="top"><div class="crumb">Research / <b>Groundwater dashboard</b></div><div class="topright"><div class="status"><i class="dot"></i> Pilot results · static dataset</div><div class="avatar">AM</div></div></header>
@@ -18,65 +20,29 @@
 <section class="bottomgrid" id="models"><div class="card panel"><div class="panelhead"><div><h2>Model performance comparison</h2><div class="sub">Test-set RMSE · metres · lower is better</div></div><span class="tag">62 test samples</span></div><div class="bars" id="modelBars"></div><div class="mutedline" style="margin-top:14px">Ridge temporal-only achieved the lowest reported RMSE (2.888 m).</div></div><div class="card panel"><div class="panelhead"><div><h2>Feature importance snapshot</h2><div class="sub">Reported pilot importance values · relative scale</div></div><span class="tag">Driver analysis</span></div><div class="bars" id="driverBars"></div><div class="mutedline" style="margin-top:14px">Importance indicates model reliance, not proof of physical causation.</div></div></section>
 <section class="bottomgrid" id="locations"><div class="card panel"><div class="panelhead"><div><h2>Spatial coverage</h2><div class="sub">45 coordinate proxies across the study area</div></div><span class="tag">Schematic plot</span></div><div class="mapbox"><svg id="mapPlot" viewBox="0 0 500 190" role="img" aria-label="Schematic distribution of coordinate locations"></svg></div><div class="mutedline" style="margin-top:8px">Coordinates are plotted from the supplied HTML dataset; they are not confirmed CGWB well identifiers.</div></div><div class="card panel"><div class="panelhead"><div><h2>Location directory</h2><div class="sub">Search and select a coordinate record</div></div><span class="tag" id="locationCount">45 locations</span></div><input id="locationSearch" class="search" placeholder="Search a place name…" aria-label="Search locations"><div class="location-list" id="locationList"></div></div></section>
 
+
 <section class="card panel presentation-section" id="presentations">
   <div class="presentation-intro">
     <div>
-      <div class="eyebrow">Research archive · Final deliverables</div>
-      <h2>Presentations & documents</h2>
-      <p>Read the final research report, view the presentation slides and inspect the A2 poster. Each item includes an in-page preview where supported, along with direct open and download links.</p>
+      <div class="eyebrow">Research archive · In-site document viewer</div>
+      <h2>All research documents</h2>
+      <p>Select any document below to preview it here. Reports, presentation slides, poster and editable LaTeX sources are available without navigating away from this website.</p>
     </div>
-    <span class="tag">Final work · 2026</span>
+    <span class="tag">5 documents</span>
   </div>
-  <div class="presentation-grid">
-    <article class="presentation-card">
-      <div class="presentation-card-head">
-        <div class="presentation-type">01 · Research report</div>
-        <h3>Final Research Report</h3>
-        <p>Complete project report in PDF format.</p>
-      </div>
-      <div class="presentation-preview">
-        <iframe src="https://github.com/Ajay230520/ML_Final_work/raw/refs/heads/main/report/Final_Report.pdf#view=FitH" title="Final research report PDF preview" loading="lazy"></iframe>
-      </div>
-      <div class="presentation-actions">
-        <a class="primary" href="https://github.com/Ajay230520/ML_Final_work/blob/main/report/Final_Report.pdf" target="_blank" rel="noopener">↗ Open PDF</a>
-        <a href="https://github.com/Ajay230520/ML_Final_work/raw/refs/heads/main/report/Final_Report.pdf" target="_blank" rel="noopener" download>↓ Download</a>
-      </div>
-    </article>
-    <article class="presentation-card">
-      <div class="presentation-card-head">
-        <div class="presentation-type">02 · Oral presentation</div>
-        <h3>Research Presentation</h3>
-        <p>PowerPoint slides prepared for the research presentation.</p>
-      </div>
-      <div class="presentation-preview">
-        <iframe class="ppt-preview" src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FAjay230520%2FML_Final_work%2Fmain%2Fpresentation%2FGroundwater_Research.pptx" title="Research presentation PowerPoint preview" loading="lazy" allowfullscreen></iframe>
-      </div>
-      <div class="presentation-actions">
-        <a class="primary" href="https://github.com/Ajay230520/ML_Final_work/blob/main/presentation/Groundwater_Research.pptx" target="_blank" rel="noopener">↗ Open PPT</a>
-        <a href="https://github.com/Ajay230520/ML_Final_work/raw/refs/heads/main/presentation/Groundwater_Research.pptx" target="_blank" rel="noopener" download>↓ Download</a>
-      </div>
-    </article>
-    <article class="presentation-card">
-      <div class="presentation-card-head">
-        <div class="presentation-type">03 · A2 poster</div>
-        <h3>Research Poster</h3>
-        <p>Horizontal A2 poster summarising the study and results.</p>
-      </div>
-      <div class="presentation-preview">
-        <iframe src="https://github.com/Ajay230520/ML_Final_work/raw/refs/heads/main/poster/poster.pdf#view=FitH" title="A2 research poster PDF preview" loading="lazy"></iframe>
-      </div>
-      <div class="presentation-actions">
-        <a class="primary" href="https://github.com/Ajay230520/ML_Final_work/blob/main/poster/poster.pdf" target="_blank" rel="noopener">↗ Open Poster</a>
-        <a href="https://github.com/Ajay230520/ML_Final_work/raw/refs/heads/main/poster/poster.pdf" target="_blank" rel="noopener" download>↓ Download</a>
-      </div>
-    </article>
+  <div class="document-tabs" role="tablist" aria-label="Research documents">
+    <button class="document-tab active" role="tab" aria-selected="true" data-doc="report">Final report <small>PDF</small></button>
+    <button class="document-tab" role="tab" aria-selected="false" data-doc="slides">Presentation <small>PPTX</small></button>
+    <button class="document-tab" role="tab" aria-selected="false" data-doc="poster">A2 poster <small>PDF</small></button>
+    <button class="document-tab" role="tab" aria-selected="false" data-doc="report-source">Report source <small>LaTeX</small></button>
+    <button class="document-tab" role="tab" aria-selected="false" data-doc="poster-source">Poster source <small>LaTeX</small></button>
   </div>
-  <div class="panelhead" style="margin:19px 0 9px"><div><h2>LaTeX source files</h2><div class="sub">Editable source files used to prepare the report and poster.</div></div><span class="tag">.tex source</span></div>
-  <div class="source-list">
-    <div class="source-item"><div><strong>Report source · main.tex</strong><small>report/main.tex</small></div><a href="https://github.com/Ajay230520/ML_Final_work/blob/main/report/main.tex" target="_blank" rel="noopener">View source ↗</a></div>
-    <div class="source-item"><div><strong>Poster source · poster.tex</strong><small>poster/poster.tex</small></div><a href="https://github.com/Ajay230520/ML_Final_work/blob/main/poster/poster.tex" target="_blank" rel="noopener">View source ↗</a></div>
+  <div class="document-viewer">
+    <div class="document-viewer-head"><div><strong id="documentTitle">Final Research Report</strong><small id="documentDescription">Complete final report · PDF document</small></div><span class="tag" id="documentFormat">PDF</span></div>
+    <iframe id="documentFrame" title="Selected research document preview" src="https://github.com/Ajay230520/ML_Final_work/raw/refs/heads/main/report/Final_Report.pdf#view=FitH" loading="lazy"></iframe>
+    <div class="document-fallback" id="documentFallback">If a preview does not load in your browser, the source document is still available in the linked research repository.</div>
   </div>
-  <div class="presentation-note"><strong>Preview note:</strong> PDF previews use the browser's built-in PDF viewer. The PowerPoint preview uses Microsoft Office for the web and may take a moment to load; use Download PPT if the embedded preview is unavailable.</div>
+  <div class="presentation-note"><strong>Viewer:</strong> Documents are displayed in this page. PDF files use the browser PDF viewer; PowerPoint uses an embedded Office viewer; LaTeX files are displayed as source text. No separate document page is required.</div>
 </section>
 
 <section class="card panel" id="method"><div class="panelhead"><div><h2>Research snapshot & limitations</h2><span class="tag">Pilot experiment</span></div></div><div class="bottomgrid" style="margin-bottom:0"><div><p style="font-size:12px;color:#536970;margin-top:0">The pilot experiment reports 222 forecasting samples, split into 160 training and 62 test samples. Test coverage spans 18 locations. The best reported model was Ridge using temporal features only, with RMSE 2.8877 m and NSE 0.8747. Persistence baseline RMSE was 3.6340 m.</p><p style="font-size:12px;color:#536970">Adding rainfall or coordinate features did not improve the Ridge result in this experiment. The 95% location-clustered bootstrap interval for the RMSE difference includes zero, so the apparent gain over persistence is not conclusive.</p></div><div><ul style="margin:0;padding-left:18px;color:#687b81;font-size:11px;line-height:2"><li>Wavelet stage was not run.</li><li>Coordinates are proxies, not verified official well identities.</li><li>PDF-extracted readings have not been visually verified.</li><li>Not suitable for borewell siting, pumping or water-resource decisions.</li><li>Historical pilot estimates end in 2025; no current 2026 prediction is available.</li></ul></div></div></section>
@@ -93,4 +59,7 @@ function bars(id,arr,max,color){$(id).innerHTML=arr.map(([n,v])=>`<div class="ba
 function listLocations(){let q=$('locationSearch').value.toLowerCase();$('locationList').innerHTML=DATA.map((d,i)=>({d,i})).filter(x=>x.d.n.toLowerCase().includes(q)).map(({d,i})=>`<button data-i="${i}" class="${i===selected?'sel':''}">${d.n}<span style="float:right;color:#91a1a4">${d.h.length} obs.</span></button>`).join('')||'<div class="empty">No matching locations</div>';document.querySelectorAll('.location-list button').forEach(b=>b.onclick=()=>{selected=+b.dataset.i;render()})}$('locationSearch').oninput=listLocations;
 function map(){let lats=DATA.map(d=>d.a),lons=DATA.map(d=>d.o),a=Math.min(...lats),b=Math.max(...lats),c=Math.min(...lons),e=Math.max(...lons);let s='<path d="M20 150 Q120 115 180 125 T300 95 T480 65" fill="none" stroke="#d9e6e2" stroke-width="2" stroke-dasharray="4 5"/>';DATA.forEach((d,i)=>{let x=25+(d.o-c)/(e-c||1)*450,y=165-(d.a-a)/(b-a||1)*135;s+=`<circle cx="${x}" cy="${y}" r="${i===selected?6:3.5}" fill="${i===selected?'#e99a52':'#139c90'}" opacity="${i===selected?1:.72}" stroke="white" stroke-width="1.5"><title>${d.n}</title></circle>`});$('mapPlot').innerHTML=s}map();
 render();listLocations();
+
+const researchDocuments={report:{title:'Final Research Report',description:'Complete final report · PDF document',format:'PDF',url:'https://github.com/Ajay230520/ML_Final_work/raw/refs/heads/main/report/Final_Report.pdf#view=FitH'},slides:{title:'Research Presentation',description:'Presentation slides · PowerPoint document',format:'PPTX',url:'https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FAjay230520%2FML_Final_work%2Fmain%2Fpresentation%2FGroundwater_Research.pptx'},poster:{title:'A2 Research Poster',description:'Horizontal A2 research poster · PDF document',format:'PDF',url:'https://github.com/Ajay230520/ML_Final_work/raw/refs/heads/main/poster/poster.pdf#view=FitH'},'report-source':{title:'Report LaTeX Source',description:'Main report source · report/main.tex',format:'TEX',url:'https://raw.githubusercontent.com/Ajay230520/ML_Final_work/main/report/main.tex'},'poster-source':{title:'Poster LaTeX Source',description:'Poster source · poster/poster.tex',format:'TEX',url:'https://raw.githubusercontent.com/Ajay230520/ML_Final_work/main/poster/poster.tex'}};
+document.querySelectorAll('.document-tab').forEach(tab=>tab.addEventListener('click',()=>{const doc=researchDocuments[tab.dataset.doc];if(!doc)return;document.querySelectorAll('.document-tab').forEach(t=>{const active=t===tab;t.classList.toggle('active',active);t.setAttribute('aria-selected',String(active))});$('documentTitle').textContent=doc.title;$('documentDescription').textContent=doc.description;$('documentFormat').textContent=doc.format;$('documentFrame').src=doc.url;$('documentFrame').title=doc.title+' preview';}));
 </script></body></html>
